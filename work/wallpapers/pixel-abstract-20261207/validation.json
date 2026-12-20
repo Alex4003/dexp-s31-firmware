@@ -1,0 +1,22 @@
+[
+  {
+    "file": "sleep.bmp",
+    "width": 758,
+    "height": 1024,
+    "bits_per_pixel": 8,
+    "compression": "BI_RGB (uncompressed)",
+    "grayscale_palette": true,
+    "bytes": 779318,
+    "sha256": "666e5c405c937f814d0589d47ba1b8c592927f22469f6ef362baa42302037090"
+  },
+  {
+    "file": "poweroff.bmp",
+    "width": 758,
+    "height": 1024,
+    "bits_per_pixel": 8,
+    "compression": "BI_RGB (uncompressed)",
+    "grayscale_palette": true,
+    "bytes": 779318,
+    "sha256": "2a9e26cf942d42343824019ccf2fbc26949f28b63bc0c2b7afe556aba68fd6d7"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "SYSTEM": {
+    "base_sha256": "b51773ee82154d391f8fd2b77f80697c8ca9b832b33eba38ce411e467c502b5a",
+    "cases": {
+      "lists": 251,
+      "refinements": 123,
+      "reader": 491,
+      "context": 152,
+      "rotation": 57
+    },
+    "arm_cases": 1074,
+    "legacy_view_restores_only": [
+      {
+        "address": 1610783488,
+        "before": 3912060400,
+        "after": 3926073832,
+        "adapter": 1611604648
+      },
+      {
+        "address": 1610771076,
+        "before": 3912060920,
+        "after": 3926076824,
+        "adapter": 1611604204
+      }
+    ]
+  },
+  "SYSTEM00": {
+    "base_sha256": "2aac930dafa04a84e017da4e910f346714614669f77bf6fbcbc2768247c28595",
+    "cases": {
+      "lists": 251,
+      "refinements": 123,
+      "reader": 491,
+      "context": 152,
+      "rotation": 57
+    },
+    "arm_cases": 1074,
+    "legacy_view_restores_only": [
+      {
+        "address": 1610783476,
+        "before": 3912060400,
+        "after": 3926073980,
+        "adapter": 1611605228
+      },
+      {
+        "address": 1610771064,
+        "before": 3912060920,
+        "after": 3926076972,
+        "adapter": 1611604784
+      }
+    ]
+  }
+}

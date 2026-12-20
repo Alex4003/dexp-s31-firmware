@@ -1,0 +1,18 @@
+[
+  {
+    "variant": "SYSTEM",
+    "rabin2": {
+      "returncode": 0,
+      "stdout": "nth vaddr bind type lib name\n――――――――――――――――――――――――――――\nbinsz    4272428\nbits     64\ncanary   false\ninjprot  false\ncrypto   false\nendian   little\nhavecode false\n",
+      "stderr": ""
+    }
+  },
+  {
+    "variant": "SYSTEM00",
+    "rabin2": {
+      "returncode": 0,
+      "stdout": "nth vaddr bind type lib name\n――――――――――――――――――――――――――――\nbinsz    4273516\nbits     64\ncanary   false\ninjprot  false\ncrypto   false\nendian   little\nhavecode false\n",
+      "stderr": ""
+    }
+  }
+]

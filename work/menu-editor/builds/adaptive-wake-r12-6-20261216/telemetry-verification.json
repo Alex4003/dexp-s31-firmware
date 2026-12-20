@@ -1,0 +1,216 @@
+{
+  "passed": true,
+  "methods": 7,
+  "files": {
+    "SYSTEM": "5f7c35d50706906b6cd73095d35f47bf9a71912be9dfe91410bcc1004d182ae0",
+    "SYSTEM00": "b94a166b2764659dec6f1db8f357ccb9a7148cc44c52fa883f727f071608cecc"
+  },
+  "fixtures": [
+    "RTC transport",
+    "SCU return",
+    "cached ADC",
+    "draw call boundary",
+    "locks and external I/O"
+  ],
+  "hardware_tested": false,
+  "observations": {
+    "SYSTEM": {
+      "panel": [
+        "S0 F0 P0 A0 T0 C0 W00:00",
+        "S2 F1 P21 A628 T300 C612 W09:05",
+        "S65535 F65535 PFFFFFFFF A1023 T300 C1023 W23:59",
+        "S65535 F65535 PFFFFFFFF A65535 T300 C65535 W23:59"
+      ],
+      "panel_rect": [
+        123,
+        412,
+        512,
+        14
+      ],
+      "background_and_labels": [
+        [
+          99,
+          284,
+          46168
+        ],
+        {
+          "41407": [
+            123,
+            364
+          ],
+          "41406": [
+            123,
+            434
+          ],
+          "41441": [
+            123,
+            504
+          ],
+          "41442": [
+            123,
+            574
+          ],
+          "41309": [
+            127,
+            670
+          ],
+          "41683": [
+            117,
+            302
+          ]
+        }
+      ],
+      "manual": [
+        2,
+        1,
+        628,
+        300,
+        33
+      ],
+      "auto": [
+        2,
+        1,
+        628,
+        300,
+        33
+      ],
+      "first_tick_after_full_resume": {
+        "page": 1,
+        "wallpaper": 9,
+        "reload": 9
+      },
+      "overnight_simulated": "S4 F0 P0 A643 T300 C643 W09:45",
+      "same_timer_different_return": [
+        {
+          "panel": "S1 F0 P0 A643 T55 C638 W14:53",
+          "events": [
+            206
+          ],
+          "rtc": [
+            [
+              "alarm_min",
+              5
+            ],
+            [
+              "alarm_min",
+              55
+            ]
+          ]
+        },
+        {
+          "panel": "S1 F0 P0 A643 T55 C638 W09:45",
+          "events": [],
+          "rtc": [
+            [
+              "alarm_min",
+              5
+            ],
+            [
+              "alarm_min",
+              55
+            ]
+          ]
+        }
+      ]
+    },
+    "SYSTEM00": {
+      "panel": [
+        "S0 F0 P0 A0 T0 C0 W00:00",
+        "S2 F1 P21 A628 T300 C612 W09:05",
+        "S65535 F65535 PFFFFFFFF A1023 T300 C1023 W23:59",
+        "S65535 F65535 PFFFFFFFF A65535 T300 C65535 W23:59"
+      ],
+      "panel_rect": [
+        123,
+        412,
+        512,
+        14
+      ],
+      "background_and_labels": [
+        [
+          99,
+          284,
+          46168
+        ],
+        {
+          "41407": [
+            123,
+            364
+          ],
+          "41406": [
+            123,
+            434
+          ],
+          "41441": [
+            123,
+            504
+          ],
+          "41442": [
+            123,
+            574
+          ],
+          "41309": [
+            127,
+            670
+          ],
+          "41683": [
+            117,
+            302
+          ]
+        }
+      ],
+      "manual": [
+        2,
+        1,
+        628,
+        300,
+        33
+      ],
+      "auto": [
+        2,
+        1,
+        628,
+        300,
+        33
+      ],
+      "first_tick_after_full_resume": {
+        "page": 1,
+        "wallpaper": 9,
+        "reload": 9
+      },
+      "overnight_simulated": "S4 F0 P0 A643 T300 C643 W09:45",
+      "same_timer_different_return": [
+        {
+          "panel": "S1 F0 P0 A643 T55 C638 W14:53",
+          "events": [
+            206
+          ],
+          "rtc": [
+            [
+              "alarm_min",
+              5
+            ],
+            [
+              "alarm_min",
+              55
+            ]
+          ]
+        },
+        {
+          "panel": "S1 F0 P0 A643 T55 C638 W09:45",
+          "events": [],
+          "rtc": [
+            [
+              "alarm_min",
+              5
+            ],
+            [
+              "alarm_min",
+              55
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

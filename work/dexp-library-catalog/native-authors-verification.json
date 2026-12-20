@@ -1,0 +1,383 @@
+{
+  "passed": true,
+  "native_grouping_cases": 14,
+  "native_clamp_cases": 8,
+  "cpu": "ARM926EJ-S",
+  "physical_device_tested": false,
+  "fixtures": [
+    "OS allocator/free and its heap bounds",
+    "cancellation polling"
+  ],
+  "variants": {
+    "SYSTEM": {
+      "sha256": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+      "cases": [
+        {
+          "result": 1,
+          "group_count": 3,
+          "unknown_count": 1,
+          "groups": [
+            [
+              102
+            ],
+            [
+              101,
+              103
+            ],
+            [
+              104
+            ]
+          ],
+          "flat": [
+            102,
+            4294967295,
+            101,
+            103,
+            4294967295,
+            104,
+            4294967295
+          ],
+          "authors": [
+            "Толстой",
+            "Лем",
+            "Толстой",
+            ""
+          ]
+        },
+        {
+          "result": 1,
+          "group_count": 2,
+          "unknown_count": 0,
+          "groups": [
+            [
+              101
+            ],
+            [
+              102
+            ]
+          ],
+          "flat": [
+            101,
+            4294967295,
+            102,
+            4294967295
+          ],
+          "authors": [
+            "Лем",
+            "Лемур"
+          ]
+        },
+        {
+          "result": 1,
+          "group_count": 1,
+          "unknown_count": 0,
+          "groups": [
+            [
+              101,
+              102
+            ]
+          ],
+          "flat": [
+            101,
+            102,
+            4294967295
+          ],
+          "authors": [
+            "Лемур",
+            "Лем"
+          ]
+        },
+        {
+          "result": 1,
+          "group_count": 2,
+          "unknown_count": 0,
+          "groups": [
+            [
+              101
+            ],
+            [
+              102
+            ]
+          ],
+          "flat": [
+            101,
+            4294967295,
+            102,
+            4294967295
+          ],
+          "authors": [
+            "Лем",
+            "лем"
+          ]
+        },
+        {
+          "result": 1,
+          "group_count": 2,
+          "unknown_count": 0,
+          "groups": [
+            [
+              101
+            ],
+            [
+              102
+            ]
+          ],
+          "flat": [
+            101,
+            4294967295,
+            102,
+            4294967295
+          ],
+          "authors": [
+            "Лем",
+            "Лем "
+          ]
+        },
+        {
+          "result": 1,
+          "group_count": 1,
+          "unknown_count": 2,
+          "groups": [
+            [
+              101,
+              102
+            ]
+          ],
+          "flat": [
+            101,
+            102,
+            4294967295
+          ],
+          "authors": [
+            "",
+            ""
+          ]
+        },
+        {
+          "result": 1,
+          "group_count": 1,
+          "unknown_count": 0,
+          "groups": [
+            [
+              101,
+              102
+            ]
+          ],
+          "flat": [
+            101,
+            102,
+            4294967295
+          ],
+          "authors": [
+            "Пушкин; Гоголь",
+            "Пушкин"
+          ]
+        }
+      ],
+      "native_cache_count_clamp": [
+        {
+          "before": 0,
+          "after": 0
+        },
+        {
+          "before": 4096,
+          "after": 4096
+        },
+        {
+          "before": 4097,
+          "after": 4096
+        },
+        {
+          "before": 10000,
+          "after": 4096
+        }
+      ],
+      "arm_calls": 7
+    },
+    "SYSTEM00": {
+      "sha256": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3",
+      "cases": [
+        {
+          "result": 1,
+          "group_count": 3,
+          "unknown_count": 1,
+          "groups": [
+            [
+              102
+            ],
+            [
+              101,
+              103
+            ],
+            [
+              104
+            ]
+          ],
+          "flat": [
+            102,
+            4294967295,
+            101,
+            103,
+            4294967295,
+            104,
+            4294967295
+          ],
+          "authors": [
+            "Толстой",
+            "Лем",
+            "Толстой",
+            ""
+          ]
+        },
+        {
+          "result": 1,
+          "group_count": 2,
+          "unknown_count": 0,
+          "groups": [
+            [
+              101
+            ],
+            [
+              102
+            ]
+          ],
+          "flat": [
+            101,
+            4294967295,
+            102,
+            4294967295
+          ],
+          "authors": [
+            "Лем",
+            "Лемур"
+          ]
+        },
+        {
+          "result": 1,
+          "group_count": 1,
+          "unknown_count": 0,
+          "groups": [
+            [
+              101,
+              102
+            ]
+          ],
+          "flat": [
+            101,
+            102,
+            4294967295
+          ],
+          "authors": [
+            "Лемур",
+            "Лем"
+          ]
+        },
+        {
+          "result": 1,
+          "group_count": 2,
+          "unknown_count": 0,
+          "groups": [
+            [
+              101
+            ],
+            [
+              102
+            ]
+          ],
+          "flat": [
+            101,
+            4294967295,
+            102,
+            4294967295
+          ],
+          "authors": [
+            "Лем",
+            "лем"
+          ]
+        },
+        {
+          "result": 1,
+          "group_count": 2,
+          "unknown_count": 0,
+          "groups": [
+            [
+              101
+            ],
+            [
+              102
+            ]
+          ],
+          "flat": [
+            101,
+            4294967295,
+            102,
+            4294967295
+          ],
+          "authors": [
+            "Лем",
+            "Лем "
+          ]
+        },
+        {
+          "result": 1,
+          "group_count": 1,
+          "unknown_count": 2,
+          "groups": [
+            [
+              101,
+              102
+            ]
+          ],
+          "flat": [
+            101,
+            102,
+            4294967295
+          ],
+          "authors": [
+            "",
+            ""
+          ]
+        },
+        {
+          "result": 1,
+          "group_count": 1,
+          "unknown_count": 0,
+          "groups": [
+            [
+              101,
+              102
+            ]
+          ],
+          "flat": [
+            101,
+            102,
+            4294967295
+          ],
+          "authors": [
+            "Пушкин; Гоголь",
+            "Пушкин"
+          ]
+        }
+      ],
+      "native_cache_count_clamp": [
+        {
+          "before": 0,
+          "after": 0
+        },
+        {
+          "before": 4096,
+          "after": 4096
+        },
+        {
+          "before": 4097,
+          "after": 4096
+        },
+        {
+          "before": 10000,
+          "after": 4096
+        }
+      ],
+      "arm_calls": 7
+    }
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "variant": "SYSTEM",
+    "image": "r10.1",
+    "mode_after_main_focus": 0,
+    "window": 0,
+    "rtc": [
+      "timer",
+      28
+    ]
+  },
+  {
+    "variant": "SYSTEM",
+    "image": "previous_sleep_patch",
+    "mode_after_main_focus": 0,
+    "window": 0,
+    "rtc": [
+      "alarm",
+      5
+    ]
+  },
+  {
+    "variant": "SYSTEM00",
+    "image": "r10.1",
+    "mode_after_main_focus": 0,
+    "window": 0,
+    "rtc": [
+      "timer",
+      28
+    ]
+  },
+  {
+    "variant": "SYSTEM00",
+    "image": "previous_sleep_patch",
+    "mode_after_main_focus": 0,
+    "window": 0,
+    "rtc": [
+      "alarm",
+      5
+    ]
+  }
+]

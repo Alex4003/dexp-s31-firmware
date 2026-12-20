@@ -1,0 +1,11 @@
+SYSTEM lists 251
+SYSTEM refinements 123
+SYSTEM reader 491
+SYSTEM context 152
+SYSTEM rotation 57
+SYSTEM00 lists 251
+SYSTEM00 refinements 123
+SYSTEM00 reader 491
+SYSTEM00 context 152
+SYSTEM00 rotation 57
+{"SYSTEM": {"base_sha256": "0b9d275786da2b77140175906e10c9f9218d40ef93c77ca2c8dbeef3d961642d", "arm_cases": 1074, "crc": true, "allocations_nonoverlapping": true, "new_window_ids_unused": true}, "SYSTEM00": {"base_sha256": "1867fe9638d82c3050b1cf3bd36d8776722d752624d1d7da4c990d3d1b6ea3e1", "arm_cases": 1074, "crc": true, "allocations_nonoverlapping": true, "new_window_ids_unused": true}}

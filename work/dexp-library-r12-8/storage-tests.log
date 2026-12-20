@@ -1,0 +1,9 @@
+test_allocation_failure (test_storage.Quantities.test_allocation_failure) ... ok
+test_before_and_after (test_storage.Quantities.test_before_and_after) ... ok
+test_non_russian_dispatch (test_storage.Quantities.test_non_russian_dispatch) ... ok
+test_rounding_and_large_cards (test_storage.Quantities.test_rounding_and_large_cards) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.142s
+
+OK

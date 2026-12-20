@@ -1,0 +1,23 @@
+{
+  "2026-12-07_reverse-dexp-sleep-timers-report.md": "4154320725a60036b0e4de6ff6dd9ccafabd91bfd93f92b4f351655a42ba4744",
+  "DEXP-S31-sleep-timers-r10-20261207.img": "5ec0d16d229241eb94c4cd13ebbd5e6170cb28caa77c539d2e9f18f605bff2ad",
+  "E-imports.md": "ec42a818d83ea64109145bbb3d756913dd008a722f754d2ad7d046db9ba1ed3c",
+  "manifest.json": "478920c0186557a906d7df17d24a9d953aebd3f568fa009b478b27a78384f666",
+  "preparation.json": "57031aa152b5d2c1d25b5769ec7a42cf9ee1cd423cae8d73ea54a637b7b0260b",
+  "README.md": "2dab910091019e3ed91fa6bd315415a49209c1108985cdd662a8a4e44d6934ab",
+  "scope.md": "b3baaa84364be2b0bd5ee4dffa10ec6a744358285769b405d4136205c62ff814",
+  "sleep-tests.log": "f9852a11617d0595a413b7ad4474595184297b5a16883fda738006cfac49e55a",
+  "sleep-verification.json": "1c3b9ac571581865df678db0df37e9f743f8ac1c35358f56b83cea9dec50900f",
+  "survey.json": "d94059857ef5b584a69321888090b441a26d50153bca172d66677934585b6708",
+  "SYSTEM-patch-plan.json": "19de32bf28198f10b1ecf4f734facdd8c798c9da8075ae4247012125442da4da",
+  "SYSTEM-patched-disassembly.txt": "8e107a60b59516958fda381bdab9deb7511add723eb698d8fca94485284fb520",
+  "SYSTEM-stock-disassembly.txt": "f4b66b5225c9ffd426a9f2ffa520d00f946c931bb5ef67939f084ca4c65862f2",
+  "SYSTEM00-patch-plan.json": "56ca75deaf6ef88aae61721fd4e020c152b49fea8eb49abfcb49871882afcf09",
+  "SYSTEM00-patched-disassembly.txt": "7a76aa84d338701ab23d4bdcfa7e19f71d053625ae1cbd8839acf5d6a6d568ce",
+  "SYSTEM00-stock-disassembly.txt": "d7cd087da8743f702c1b428b2d810ec4ae8971035af6bec7c8ef63ecc45755ee",
+  "timeline.md": "7ccb173b1e07dab3ed9b0d5a2236e6998b9677dd1db7931ba8ead91f30d9f80f",
+  "source\\build.py": "a673d4a96d0c69988218fff2d9ed699cc8e5ecb0a7a82bcc7811ac80a718cf27",
+  "source\\inspect_firmware.py": "93c349ccc90a6fe59c377d0470ba0a24ec335accf467a6948ec31a6117a7f8b6",
+  "source\\patch_sleep.py": "203fce21e50e0a1112b072598b94379219d50a3de156a4c6b2a1cb51bbe9038c",
+  "source\\test_sleep.py": "e4937e8bade335112b3219339df5fbf5e3ad03fad1344d6650719e9883d6d79e"
+}

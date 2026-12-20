@@ -1,0 +1,44 @@
+[
+  {
+    "variant": "SYSTEM",
+    "window_absent": {
+      "stock": [
+        "timer",
+        28
+      ],
+      "v1": [
+        "alarm",
+        5
+      ],
+      "v2": [
+        "timer",
+        28
+      ]
+    },
+    "window_present_v2": [
+      "alarm",
+      60
+    ]
+  },
+  {
+    "variant": "SYSTEM00",
+    "window_absent": {
+      "stock": [
+        "timer",
+        28
+      ],
+      "v1": [
+        "alarm",
+        5
+      ],
+      "v2": [
+        "timer",
+        28
+      ]
+    },
+    "window_present_v2": [
+      "alarm",
+      60
+    ]
+  }
+]

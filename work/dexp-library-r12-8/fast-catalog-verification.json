@@ -1,0 +1,269 @@
+{
+  "passed": true,
+  "methods": 5,
+  "files": {
+    "SYSTEM": "bb97cd6dafca0e5a6deac9d10ec147b050436820212195f9e87c7e02285c85d0",
+    "SYSTEM00": "b408c443f57542b78adc87fc82459a0cccd76ecf1f1cf450e45c53d0151fd272"
+  },
+  "modules": {
+    "SYSTEM": "dce8952da09c39d58dbadd6f763b738933fb94379ba7de8d14cddb205151cf05",
+    "SYSTEM00": "1aed1fe44696f905a8c1aa685497e397bec0e095fe7f01e7db95df7a8144ca2d"
+  },
+  "hardware_tested": false,
+  "results": {
+    "SYSTEM": {
+      "authors": {
+        "reference": {
+          "module_arm_slots": 69590302,
+          "comparator_entries": 242401,
+          "rows": 100,
+          "rows_sha256": "0e1db345b97378762da81ae39e1e8690a2fe9f7a5ef3815f9de6c518b228adbd"
+        },
+        "current": {
+          "module_arm_slots": 930653,
+          "comparator_entries": 1180
+        },
+        "rows_sha256": "0e1db345b97378762da81ae39e1e8690a2fe9f7a5ef3815f9de6c518b228adbd"
+      },
+      "genres": {
+        "reference": {
+          "module_arm_slots": 32626233,
+          "comparator_entries": 198159,
+          "rows": 4,
+          "rows_sha256": "a6ecf068636c6e859fff236d1c4a30a5c25bb4fa9c754d68acf37c1d7ddacaee"
+        },
+        "current": {
+          "module_arm_slots": 601440,
+          "comparator_entries": 9
+        },
+        "rows_sha256": "a6ecf068636c6e859fff236d1c4a30a5c25bb4fa9c754d68acf37c1d7ddacaee"
+      },
+      "collision_counts": [
+        10,
+        30,
+        30
+      ],
+      "fb2": {
+        "russian": {
+          "reference": {
+            "module_arm_slots": 3183424,
+            "comparator_entries": 0,
+            "read_bytes": 131072,
+            "requests": [
+              131072
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          },
+          "current": {
+            "module_arm_slots": 108501,
+            "comparator_entries": 0,
+            "read_bytes": 4096,
+            "requests": [
+              4096
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          }
+        },
+        "late": {
+          "reference": {
+            "module_arm_slots": 2407063,
+            "comparator_entries": 0,
+            "read_bytes": 131072,
+            "requests": [
+              131072
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          },
+          "current": {
+            "module_arm_slots": 2557426,
+            "comparator_entries": 0,
+            "read_bytes": 131072,
+            "requests": [
+              4096,
+              126976
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          }
+        },
+        "cp1251": {
+          "reference": {
+            "read_bytes": 131072,
+            "requests": [
+              131072
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          },
+          "current": {
+            "read_bytes": 4096,
+            "requests": [
+              4096
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          }
+        },
+        "utf16": {
+          "reference": {
+            "read_bytes": 131072,
+            "requests": [
+              131072
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          },
+          "current": {
+            "read_bytes": 4096,
+            "requests": [
+              4096
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          }
+        },
+        "utf16be": {
+          "reference": {
+            "read_bytes": 131072,
+            "requests": [
+              131072
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          },
+          "current": {
+            "read_bytes": 4096,
+            "requests": [
+              4096
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          }
+        }
+      },
+      "split_headers": 8,
+      "failure_cases": 5
+    },
+    "SYSTEM00": {
+      "authors": {
+        "reference": {
+          "module_arm_slots": 69590302,
+          "comparator_entries": 242401,
+          "rows": 100,
+          "rows_sha256": "0e1db345b97378762da81ae39e1e8690a2fe9f7a5ef3815f9de6c518b228adbd"
+        },
+        "current": {
+          "module_arm_slots": 930653,
+          "comparator_entries": 1180
+        },
+        "rows_sha256": "0e1db345b97378762da81ae39e1e8690a2fe9f7a5ef3815f9de6c518b228adbd"
+      },
+      "genres": {
+        "reference": {
+          "module_arm_slots": 32626233,
+          "comparator_entries": 198159,
+          "rows": 4,
+          "rows_sha256": "a6ecf068636c6e859fff236d1c4a30a5c25bb4fa9c754d68acf37c1d7ddacaee"
+        },
+        "current": {
+          "module_arm_slots": 601440,
+          "comparator_entries": 9
+        },
+        "rows_sha256": "a6ecf068636c6e859fff236d1c4a30a5c25bb4fa9c754d68acf37c1d7ddacaee"
+      },
+      "collision_counts": [
+        10,
+        30,
+        30
+      ],
+      "fb2": {
+        "russian": {
+          "reference": {
+            "module_arm_slots": 3183424,
+            "comparator_entries": 0,
+            "read_bytes": 131072,
+            "requests": [
+              131072
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          },
+          "current": {
+            "module_arm_slots": 108501,
+            "comparator_entries": 0,
+            "read_bytes": 4096,
+            "requests": [
+              4096
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          }
+        },
+        "late": {
+          "reference": {
+            "module_arm_slots": 2407063,
+            "comparator_entries": 0,
+            "read_bytes": 131072,
+            "requests": [
+              131072
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          },
+          "current": {
+            "module_arm_slots": 2557426,
+            "comparator_entries": 0,
+            "read_bytes": 131072,
+            "requests": [
+              4096,
+              126976
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          }
+        },
+        "cp1251": {
+          "reference": {
+            "read_bytes": 131072,
+            "requests": [
+              131072
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          },
+          "current": {
+            "read_bytes": 4096,
+            "requests": [
+              4096
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          }
+        },
+        "utf16": {
+          "reference": {
+            "read_bytes": 131072,
+            "requests": [
+              131072
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          },
+          "current": {
+            "read_bytes": 4096,
+            "requests": [
+              4096
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          }
+        },
+        "utf16be": {
+          "reference": {
+            "read_bytes": 131072,
+            "requests": [
+              131072
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          },
+          "current": {
+            "read_bytes": 4096,
+            "requests": [
+              4096
+            ],
+            "sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd"
+          }
+        }
+      },
+      "split_headers": 8,
+      "failure_cases": 5
+    }
+  },
+  "reference_grouping": "dexp-speed-audit/library/grouping.json",
+  "scope": "ARM instruction slots in executed SLEEP.BIN blocks. File transport and GUI are simulated."
+}

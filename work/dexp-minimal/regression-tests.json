@@ -1,0 +1,7 @@
+{
+  "command": "python -m unittest test_builder test_fonts test_native_screens test_graphics -q",
+  "working_directory": "work/menu-editor",
+  "tests": 55,
+  "seconds": 352.523,
+  "passed": true
+}

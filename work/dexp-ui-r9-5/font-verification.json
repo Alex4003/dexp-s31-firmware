@@ -1,0 +1,14 @@
+{
+  "methods": 9,
+  "cpu": "ARM926EJ-S",
+  "native_ui_initializer": true,
+  "native_ttf_loader_wrapper": true,
+  "native_file_wrappers": true,
+  "freetype_face_parser_fixture": true,
+  "os_fixture": true,
+  "physical_device_tested": false,
+  "files": {
+    "SYSTEM": "b44b07b84e2a027c423cd4ca76013f7575a886b7bb860e7fc9a53b2abd301162",
+    "SYSTEM00": "c8320f78e420c994c3872b0f2bd8c55d702c4209763ee147e4148e096a48ec29"
+  }
+}

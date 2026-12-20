@@ -1,0 +1,19 @@
+test_01_reproduce_manual_minute_and_fix (test_sleep_policy.FinalSleepTests.test_01_reproduce_manual_minute_and_fix) ... ok
+test_02_battery_boundaries_unchanged (test_sleep_policy.FinalSleepTests.test_02_battery_boundaries_unchanged) ... ok
+test_03_autosleep_without_window_preserved (test_sleep_policy.FinalSleepTests.test_03_autosleep_without_window_preserved) ... ok
+test_04_open_window_does_not_schedule_display_again (test_sleep_policy.FinalSleepTests.test_04_open_window_does_not_schedule_display_again) ... ok
+test_05_midnight_and_autopoweroff_delivery (test_sleep_policy.FinalSleepTests.test_05_midnight_and_autopoweroff_delivery) ... ok
+test_06_background_wake_keeps_absolute_poweroff (test_sleep_policy.FinalSleepTests.test_06_background_wake_keeps_absolute_poweroff) ... ok
+test_07_old_rtc_interrupt_modes_replaced (test_sleep_policy.FinalSleepTests.test_07_old_rtc_interrupt_modes_replaced) ... ok
+test_08_seconds_countdown_bounds (test_sleep_policy.FinalSleepTests.test_08_seconds_countdown_bounds) ... ok
+test_09_one_second_idle_callback_and_real_resume (test_sleep_policy.FinalSleepTests.test_09_one_second_idle_callback_and_real_resume) ... ok
+test_10_patch_guards_and_hardware_paths_unchanged (test_sleep_policy.FinalSleepTests.test_10_patch_guards_and_hardware_paths_unchanged) ... ok
+test_11_active_mode_zero_without_window_matches_stock (test_sleep_policy.FinalSleepTests.test_11_active_mode_zero_without_window_matches_stock) ... ok
+test_12_real_main_menu_focus_is_active_mode_zero (test_sleep_policy.FinalSleepTests.test_12_real_main_menu_focus_is_active_mode_zero) ... ok
+test_13_reproduce_v1_active_menu_regression_and_window_gate (test_sleep_policy.FinalSleepTests.test_13_reproduce_v1_active_menu_regression_and_window_gate) ... ok
+test_14_native_auto_sleep_creates_and_requests_paint_before_stopping (test_sleep_policy.FinalSleepTests.test_14_native_auto_sleep_creates_and_requests_paint_before_stopping) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 134.526s
+
+OK

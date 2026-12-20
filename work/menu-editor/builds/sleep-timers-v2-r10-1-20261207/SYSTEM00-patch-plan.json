@@ -1,0 +1,36 @@
+{
+  "database": "offline-SYSTEM00",
+  "variant": "SYSTEM00",
+  "input_sha256": "afd350c0fdd171e7a1e30b4f76db5af89ad2496bb6d48e1f091a6327e564db54",
+  "mapping": "VA = file_offset + 0x6000BE54",
+  "items": [
+    {
+      "addr": "0x60048de4",
+      "file_offset": "0x3cf90",
+      "before": "8300000a",
+      "bytes": "8700000a",
+      "reason": "Preserve mode-zero active-screen updates; use long sleep policy only with an open sleep window"
+    },
+    {
+      "addr": "0x60048df0",
+      "file_offset": "0x3cf9c",
+      "before": "381090e5",
+      "bytes": "880000ea",
+      "reason": "Select display deadline only when the sleep window is absent"
+    },
+    {
+      "addr": "0x60049004",
+      "file_offset": "0x3d1b0",
+      "before": "010056e3",
+      "bytes": "290000ea",
+      "reason": "Skip the no-op diagnostic dispatch; release its dead block for the helper"
+    },
+    {
+      "addr": "0x60049008",
+      "file_offset": "0x3d1b4",
+      "before": "0800001a24009de528109de533008de820309de5b010d7e19c039fe50820a0e1222801eb1f0000ea020056e30800001a",
+      "bytes": "241090e5000051e3f8ffff0a73ffffea0080a0e1241090e5000051e387ffff1a381090e5040051e184ffff0a71ffffea",
+      "reason": "Active-screen guard and window-aware display-deadline helper in dead diagnostic block"
+    }
+  ]
+}

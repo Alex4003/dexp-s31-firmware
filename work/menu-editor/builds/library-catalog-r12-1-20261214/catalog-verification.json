@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "methods": 11,
+  "cpu": "ARM926EJ-S",
+  "hardware_tested": false,
+  "files": {
+    "SYSTEM": "348e4b61955f49d8e625844fe5fb88d4e2a98bf1c1b3f69df6e7b375d8571269",
+    "SYSTEM00": "0b531fa18bab7ad03876ac6dac9cf6d58dc5f8a946cf0bce4a3933999b79c157"
+  },
+  "modules": {
+    "SYSTEM": "27a8ef49bbd56135dcadfb29ac7940d8e6155437cf77d3b8bf616ad8af55f9a8",
+    "SYSTEM00": "20312c72a9ad27b3df64186ee3b06937eeda5d343114912d1f209ba7bb851709"
+  },
+  "fixtures": [
+    "filesystem backend",
+    "OS allocator and timer scheduler",
+    "drawing",
+    "book metadata loader and book engine launch"
+  ],
+  "native_code_executed": [
+    "GUI event dispatcher",
+    "BookInfo constructor/setters/id/destructor",
+    "BookInformations path builder",
+    "catalogue parser/scanner/sort/cache/menu"
+  ]
+}

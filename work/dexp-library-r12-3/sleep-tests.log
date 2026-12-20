@@ -1,0 +1,19 @@
+test_01_reproduce_manual_minute_and_fix (__main__.SleepTests.test_01_reproduce_manual_minute_and_fix) ... ok
+test_02_battery_boundaries_unchanged (__main__.SleepTests.test_02_battery_boundaries_unchanged) ... ok
+test_03_autosleep_without_window_preserved (__main__.SleepTests.test_03_autosleep_without_window_preserved) ... ok
+test_04_open_window_does_not_schedule_display_again (__main__.SleepTests.test_04_open_window_does_not_schedule_display_again) ... ok
+test_05_midnight_and_autopoweroff_delivery (__main__.SleepTests.test_05_midnight_and_autopoweroff_delivery) ... ok
+test_06_background_wake_keeps_absolute_poweroff (__main__.SleepTests.test_06_background_wake_keeps_absolute_poweroff) ... ok
+test_07_old_rtc_interrupt_modes_replaced (__main__.SleepTests.test_07_old_rtc_interrupt_modes_replaced) ... ok
+test_08_seconds_countdown_bounds (__main__.SleepTests.test_08_seconds_countdown_bounds) ... ok
+test_09_one_second_idle_callback_and_real_resume (__main__.SleepTests.test_09_one_second_idle_callback_and_real_resume) ... ok
+test_10_patch_guards_and_hardware_paths_unchanged (__main__.SleepTests.test_10_patch_guards_and_hardware_paths_unchanged) ... ok
+test_11_active_mode_zero_without_window_matches_stock (__main__.SleepTests.test_11_active_mode_zero_without_window_matches_stock) ... ok
+test_12_real_main_menu_focus_is_active_mode_zero (__main__.SleepTests.test_12_real_main_menu_focus_is_active_mode_zero) ... ok
+test_13_reproduce_v1_active_menu_regression_and_window_gate (__main__.SleepTests.test_13_reproduce_v1_active_menu_regression_and_window_gate) ... ok
+test_14_native_auto_sleep_creates_and_requests_paint_before_stopping (__main__.SleepTests.test_14_native_auto_sleep_creates_and_requests_paint_before_stopping) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 42.726s
+
+OK

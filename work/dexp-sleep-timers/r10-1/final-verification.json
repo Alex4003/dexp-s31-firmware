@@ -1,0 +1,18 @@
+{
+  "image": ".\\work\\menu-editor\\builds\\sleep-timers-r10-1-20261207\\DEXP-S31-sleep-timers-r10-1-20261207.img",
+  "sha256": "173dbd354079b973ff53be09ae464f83a91e092f021f008d3fe964e0f371bdba",
+  "size": 238175132,
+  "base_r10_1_unchanged": true,
+  "exact_code_and_crc_regions_only": true,
+  "all_other_img_bytes_unchanged": true,
+  "both_base_crc_valid": true,
+  "outer_md5_valid": true,
+  "fat_and_directory_identical": true,
+  "unchanged_files": 359,
+  "sleep_modules_and_graphics_identical": true,
+  "external_pc_literal_references_to_helper": [],
+  "artifact_hashes_verified": 25,
+  "timer_test_methods": 10,
+  "arm_invocations": 544,
+  "hardware_tested": false
+}

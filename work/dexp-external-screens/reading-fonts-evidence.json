@@ -1,0 +1,287 @@
+{
+  "analysis_type": "static, no patch/build/device changes",
+  "modules": {
+    "SYSTEM": {
+      "sha256": "951ab3cd255ca6054f6ca1c87ce61cbe9c8372837848030c6f86ff351d7c2a0d",
+      "reading_table_va": "0x6036512c",
+      "groups": [
+        {
+          "slot": 0,
+          "regular": "arial.ttf",
+          "bold": "arialbd.ttf",
+          "italic": "ariali.ttf",
+          "bold_italic": "arialbi.ttf"
+        },
+        {
+          "slot": 1,
+          "regular": "consola.ttf",
+          "bold": "corbel.ttf",
+          "italic": "tahoma.ttf",
+          "bold_italic": "Maiandra_GD.ttf"
+        },
+        {
+          "slot": 2,
+          "regular": "corbel.ttf",
+          "bold": "courbd.ttf",
+          "italic": "couri.ttf",
+          "bold_italic": "courbi.ttf"
+        },
+        {
+          "slot": 3,
+          "regular": "times.ttf",
+          "bold": "timesbd.ttf",
+          "italic": "timesi.ttf",
+          "bold_italic": "timesbi.ttf"
+        },
+        {
+          "slot": 4,
+          "regular": "trebuc.ttf",
+          "bold": "courbi.ttf",
+          "italic": "serif_bold.ttf",
+          "bold_italic": "serif_italic.ttf"
+        },
+        {
+          "slot": 5,
+          "regular": "verdana.ttf",
+          "bold": "Font.ttf",
+          "italic": "Font.ttf",
+          "bold_italic": "Font.ttf"
+        },
+        {
+          "slot": 6,
+          "regular": "Font.ttf",
+          "bold": "Font.ttf",
+          "italic": "Font.ttf",
+          "bold_italic": "Font.ttf"
+        },
+        {
+          "slot": 7,
+          "regular": "",
+          "bold": "",
+          "italic": "",
+          "bold_italic": ""
+        }
+      ],
+      "descriptor_builder": "0x600e4dd4",
+      "descriptor_create": "0x60158a58",
+      "table_sha256": "9eab977e17835412dd52ea62d052e651337ea477cc289b3d6416c8bc509984a6",
+      "fresh_words_checked": 965,
+      "regions": {
+        "slot_descriptor_builder": [
+          "0x600e4dd4",
+          "0x600e4e0c"
+        ],
+        "saved_slot_apply": [
+          "0x600e4f28",
+          "0x600e4f5c"
+        ],
+        "slot_change_request": [
+          "0x600e5114",
+          "0x600e5180"
+        ],
+        "reading_font_menu_select": [
+          "0x600ec6d4",
+          "0x600ec7a8"
+        ],
+        "reading_font_menu_create": [
+          "0x600ec7a8",
+          "0x600ec88c"
+        ],
+        "descriptor_clone_set_dispatch": [
+          "0x60157388",
+          "0x6015740c"
+        ],
+        "descriptor_getters_create": [
+          "0x601589e0",
+          "0x60158b1c"
+        ],
+        "descriptor_clone_free": [
+          "0x60158b1c",
+          "0x60158bf4"
+        ],
+        "font_backend_set_1": [
+          "0x6015b9cc",
+          "0x6015bb5c"
+        ],
+        "font_manager_init": [
+          "0x601ca1ac",
+          "0x601ca21c"
+        ],
+        "family_from_face": [
+          "0x601c9ed0",
+          "0x601c9f5c"
+        ],
+        "font_backend_set_2": [
+          "0x60204638",
+          "0x602047a0"
+        ],
+        "font_backend_init_2": [
+          "0x60207440",
+          "0x6020759c"
+        ],
+        "font_registration": [
+          "0x602c9a50",
+          "0x602c9d54"
+        ],
+        "font_family_query": [
+          "0x602c9e70",
+          "0x602c9f24"
+        ],
+        "font_path_join": [
+          "0x602c9fe0",
+          "0x602ca068"
+        ],
+        "font_manager_set_base": [
+          "0x602ca0b8",
+          "0x602ca0e4"
+        ],
+        "font_manager_constructor": [
+          "0x602ca5f0",
+          "0x602ca620"
+        ]
+      }
+    },
+    "SYSTEM00": {
+      "sha256": "8f9b6092372fd234766241c5cbcdc4ee95b6bc4286ff8fde5f53ca965df05a8a",
+      "reading_table_va": "0x6036552c",
+      "groups": [
+        {
+          "slot": 0,
+          "regular": "arial.ttf",
+          "bold": "arialbd.ttf",
+          "italic": "ariali.ttf",
+          "bold_italic": "arialbi.ttf"
+        },
+        {
+          "slot": 1,
+          "regular": "consola.ttf",
+          "bold": "corbel.ttf",
+          "italic": "tahoma.ttf",
+          "bold_italic": "Maiandra_GD.ttf"
+        },
+        {
+          "slot": 2,
+          "regular": "corbel.ttf",
+          "bold": "courbd.ttf",
+          "italic": "couri.ttf",
+          "bold_italic": "courbi.ttf"
+        },
+        {
+          "slot": 3,
+          "regular": "times.ttf",
+          "bold": "timesbd.ttf",
+          "italic": "timesi.ttf",
+          "bold_italic": "timesbi.ttf"
+        },
+        {
+          "slot": 4,
+          "regular": "trebuc.ttf",
+          "bold": "courbi.ttf",
+          "italic": "serif_bold.ttf",
+          "bold_italic": "serif_italic.ttf"
+        },
+        {
+          "slot": 5,
+          "regular": "verdana.ttf",
+          "bold": "Font.ttf",
+          "italic": "Font.ttf",
+          "bold_italic": "Font.ttf"
+        },
+        {
+          "slot": 6,
+          "regular": "Font.ttf",
+          "bold": "Font.ttf",
+          "italic": "Font.ttf",
+          "bold_italic": "Font.ttf"
+        },
+        {
+          "slot": 7,
+          "regular": "",
+          "bold": "",
+          "italic": "",
+          "bold_italic": ""
+        }
+      ],
+      "descriptor_builder": "0x600e4e7c",
+      "descriptor_create": "0x60158c9c",
+      "table_sha256": "9eab977e17835412dd52ea62d052e651337ea477cc289b3d6416c8bc509984a6",
+      "fresh_words_checked": 63,
+      "regions": {
+        "slot_descriptor_builder": [
+          "0x600e4e7c",
+          "0x600e4eb4"
+        ],
+        "descriptor_create": [
+          "0x60158c9c",
+          "0x60158d60"
+        ]
+      }
+    }
+  },
+  "reading_menu_rows": [
+    {
+      "row": 0,
+      "sid": "0xa296",
+      "label_ru": "Arial"
+    },
+    {
+      "row": 1,
+      "sid": "0xa354",
+      "label_ru": "Consola"
+    },
+    {
+      "row": 2,
+      "sid": "0xa355",
+      "label_ru": "Corbel"
+    },
+    {
+      "row": 3,
+      "sid": "0xa29b",
+      "label_ru": "Times New Roman"
+    },
+    {
+      "row": 4,
+      "sid": "0xa357",
+      "label_ru": "Trebuc"
+    },
+    {
+      "row": 5,
+      "sid": "0xa34f",
+      "label_ru": "Verdana"
+    },
+    {
+      "row": 6,
+      "sid": "0xa297",
+      "label_ru": "Сбросить шрифт"
+    },
+    {
+      "row": 7,
+      "sid": "0xa2b1",
+      "label_ru": "Выход"
+    }
+  ],
+  "font_manager_vtable": {
+    "va": "0x6034a270",
+    "register_font": "0x602c9a50",
+    "set_base": "0x602ca0b8",
+    "family_from_file": "0x602c9e70"
+  },
+  "checked_call_targets": {
+    "0x600e4e04": "0x60158a58",
+    "0x600e4f40": "0x600e4dd4",
+    "0x600e5144": "0x600e4dd4",
+    "0x600ec728": "0x600e5114",
+    "0x601573b4": "0x60158b1c",
+    "0x602c9af8": "0x602c9fe0",
+    "0x602c9e98": "0x602c9fe0",
+    "0x60204754": "0x601589e0",
+    "0x6020478c": "0x60249df0"
+  },
+  "limits": [
+    "Existing descriptor routing and string assembly were traced; external TTF loading is not tested on hardware.",
+    "Eight table groups exist, but group 7 is empty and menu row 7 is Exit; it is not an implemented new font slot.",
+    "Proposed alias labels/configuration/path overrides/cache generation are a design, not implemented firmware.",
+    "APPDATA/ebook.BIN font selection and PDF embedded fonts are outside the traced callflow.",
+    "A parsed font descriptor is not proof that every referenced TTF is compatible or opens successfully."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "verified_images": {
+    "R11": "e41f55d541f3a28611d6027a9c41aed52eba9bc3bb26a8db06cb0fb63e8cd56c",
+    "R11.1": "025b59051a45273f7f1fa57291a30963745a3916d12c1e25c247983279bfce80",
+    "R12.4": "ac059ae43d34781f425e846d6646bfc4938f27b92ae9b3dd4da13ccec1844525",
+    "R12.5": "7018d3147573bb0a4c76d4c8f558a9f208dd46028fe5466c86e310b1043feb2c"
+  },
+  "governor_inputs": 10,
+  "menu_inputs": 4,
+  "traces": {
+    "governor.json": "e1a6f56093f3541a949df08e53afcf0ea642cd1df01a01090b0fae1d51a0a82c",
+    "menu.json": "ed4ec476bebddfcefc06e20a049aee4140caa4bbc7e536ae5631d0092742df57",
+    "display/refresh.json": "0014ab9e086e7c9ee7f4f6a6129441d6b0340343c143f29b45fc3a79a60352b5",
+    "display/turn.json": "00f578ecb4de96cf96f2740dd3d7216c340b8ceb50f408b3a416208120e13f4a",
+    "library/grouping.json": "b0551baf4f980e2a7cd1134c76a49cf98487cfecaa90b42cdcbe55625c569daf",
+    "library/metadata.json": "839f01658aa887a42c743233bb85e6bf6a83b2ed952377f8dca57436b72c0a77",
+    "library/search_probe.json": "292b28e3382dbee968213278e65294ae23070840c293da19351af40086c351b5",
+    "reader/bench.json": "0c352c2a09a6bd7ad79ade340c6384a10712fe2020125a971e2622e0f02d273a"
+  }
+}

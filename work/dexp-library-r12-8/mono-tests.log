@@ -1,0 +1,12 @@
+test_01_reproduce_unconverted_mono_corruption (test_mono.MonoTests.test_01_reproduce_unconverted_mono_corruption) ... ok
+test_02_native_mono_conversion_padding_signed_pitch_and_metrics (test_mono.MonoTests.test_02_native_mono_conversion_padding_signed_pitch_and_metrics) ... ok
+test_03_full_binary_glyph_four_rotations_black_and_white (test_mono.MonoTests.test_03_full_binary_glyph_four_rotations_black_and_white) ... ok
+test_04_saved_off_profile_and_toggle_to_native_gray (test_mono.MonoTests.test_04_saved_off_profile_and_toggle_to_native_gray) ... ok
+test_05_conversion_buffer_reused_and_native_done_frees (test_mono.MonoTests.test_05_conversion_buffer_reused_and_native_done_frees) ... ok
+test_06_allocation_failure_restores_old_buffer_and_recovers (test_mono.MonoTests.test_06_allocation_failure_restores_old_buffer_and_recovers) ... ok
+test_07_owned_glyph_failure_cleanup_and_empty_space (test_mono.MonoTests.test_07_owned_glyph_failure_cleanup_and_empty_space) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 57.302s
+
+OK

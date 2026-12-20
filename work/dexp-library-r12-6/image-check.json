@@ -1,0 +1,64 @@
+{
+  "image_filename": "DEXP-S31-adaptive-wake-r12-6-20261216.img",
+  "output_sha256": "df9034529f7bd831b163ac70e0a0c4b35b9c1a5e1d168dc863ee6319be1be778",
+  "size": 238175132,
+  "version": "R12.6",
+  "base_version": "R12.5",
+  "base_image": "DEXP-S31-sleep-keys-r12-5-20261215.img",
+  "base_sha256": "7018d3147573bb0a4c76d4c8f558a9f208dd46028fe5466c86e310b1043feb2c",
+  "base_hardware_tested": true,
+  "base_test_scope": "boot and one overnight observation only",
+  "hardware_tested": false,
+  "primary_version_unchanged": "R11.1",
+  "library_entry": "Библиотека",
+  "software_version": "21'06'02 - R12.6",
+  "version_stamp": {
+    "path": "RESOURCE/BID/BMP0.BIN",
+    "record": "0x458",
+    "offset": 87405787,
+    "size": 255374,
+    "version": "21'06'02 - R12.6",
+    "suffix": " - R12.6",
+    "rect": [
+      264,
+      108,
+      280,
+      124
+    ],
+    "changed_pixels": 64,
+    "original_record_sha256": "1d7eb56a81e3d6f3e0c89241ee22c967b1f90e7fe9cefa199a2f3fc2eab8d356",
+    "updated_record_sha256": "880ecd640e9cc8114a534c33f62d711d8b07150b5140eb83a7c1bc69a59d5f13"
+  },
+  "boot_prefix_unchanged": true,
+  "filesystem_layout_unchanged": true,
+  "added_files": [],
+  "changed_files": [
+    "SYSTEM/BASE.RKW",
+    "SYSTEM00/BASE.RKW",
+    "RESOURCE/BID/BMP0.BIN"
+  ],
+  "unchanged_files": 358,
+  "files": {
+    "SYSTEM/BASE.RKW": {
+      "sha256": "5f7c35d50706906b6cd73095d35f47bf9a71912be9dfe91410bcc1004d182ae0",
+      "size": 4272428
+    },
+    "SYSTEM00/BASE.RKW": {
+      "sha256": "b94a166b2764659dec6f1db8f357ccb9a7148cc44c52fa883f727f071608cecc",
+      "size": 4273516
+    },
+    "RESOURCE/BID/BMP0.BIN": {
+      "sha256": "55183be2cd3b4b9bbf6cbf1efd2e4181d1c15d1a8e2181d9c2920a6fa3ad59b7",
+      "size": 95829694
+    }
+  },
+  "sleep_modules_unchanged": true,
+  "sleep_v2_instructions_identical_to_base": true,
+  "changes": [
+    "F: guarded 450 MHz ARM on first active key after idle",
+    "F: replace forced 550 MHz DSP with display bursts and idle release",
+    "Event 1002 coordinate callbacks of clock tools return handled on the button model",
+    "C = ADC cache at Info paint, W = last wallpaper SCU return HH:MM",
+    "Software version R12.6"
+  ]
+}

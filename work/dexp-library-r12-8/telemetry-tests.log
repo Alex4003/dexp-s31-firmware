@@ -1,0 +1,12 @@
+test_cached_samples_and_deadline (test_telemetry.Diagnostics.test_cached_samples_and_deadline) ... ok
+test_full_line_native_printf_ascii_utf16 (test_telemetry.Diagnostics.test_full_line_native_printf_ascii_utf16) ... ok
+test_manual_and_auto_after_frequency_veto (test_telemetry.Diagnostics.test_manual_and_auto_after_frequency_veto) ... ok
+test_midnight_and_one_shot (test_telemetry.Diagnostics.test_midnight_and_one_shot) ... ok
+test_no_screen_or_skipped_stop (test_telemetry.Diagnostics.test_no_screen_or_skipped_stop) ... ok
+test_overnight_without_shutdown (test_telemetry.Diagnostics.test_overnight_without_shutdown) ... ok
+test_same_timer_different_return (test_telemetry.Diagnostics.test_same_timer_different_return) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 12.883s
+
+OK

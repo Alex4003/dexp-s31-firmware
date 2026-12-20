@@ -1,0 +1,14 @@
+{
+  "cpu": "ARM926EJ-S",
+  "methods": 4,
+  "r9_failure_reproduced": true,
+  "native_fill_and_dirty_bounds_executed": true,
+  "full_frame_comparisons": true,
+  "bitmap_source": "R9",
+  "font_source": "R9 PressStart",
+  "physical_eink_tested": false,
+  "files": {
+    "SYSTEM": "b6fb2f31beb5d919a0820ed4b2e5d3f29889b65b8f392c94d4b22d89f065bc03",
+    "SYSTEM00": "31b9766f61fd0644029f2a52096db5be8ffa7d4957761ffef55ac0d5161d6295"
+  }
+}

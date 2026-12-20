@@ -1,0 +1,2066 @@
+{
+  "observation": {
+    "start": "2026-12-16T10:58",
+    "end": "2026-12-17T09:28",
+    "elapsed_min": 1350,
+    "entry": "auto",
+    "auto_sleep_minutes": null,
+    "auto_poweroff": false,
+    "usb": false,
+    "immediate_return": true,
+    "before": "S1 F0 P0 A625 T55 C637 W10:25",
+    "after": "S2 F0 P0 A638 T300 C615 W09:26",
+    "delta_c": -22,
+    "delta_s": 1
+  },
+  "image_sha256": "df9034529f7bd831b163ac70e0a0c4b35b9c1a5e1d168dc863ee6319be1be778",
+  "variants": {
+    "SYSTEM": {
+      "sha256": "5f7c35d50706906b6cd73095d35f47bf9a71912be9dfe91410bcc1004d182ae0",
+      "cases": [
+        {
+          "auto_min": 5,
+          "mode": "normal",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:03",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:03",
+              "alarm": "2026-12-16T16:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T16:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T16:03",
+              "alarm": "2026-12-16T21:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T21:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T21:03",
+              "alarm": "2026-12-17T02:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T02:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T02:03",
+              "alarm": "2026-12-17T07:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T07:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:03",
+              "alarm": "2026-12-17T12:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S6 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 5,
+          "matches_photo": false,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 5,
+          "mode": "no_irq",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:03",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:03",
+              "alarm": "2026-12-16T16:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 5,
+          "mode": "bus_error",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:03",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:03",
+              "alarm": "2026-12-16T16:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": false,
+              "status_before_resume": "0x0"
+            }
+          ],
+          "failed_alarm_enable": 1,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 5,
+          "mode": "late_entry",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:03",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:26",
+              "alarm": "2026-12-17T12:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 10,
+          "mode": "normal",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:08",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:08",
+              "alarm": "2026-12-16T16:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T16:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T16:08",
+              "alarm": "2026-12-16T21:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T21:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T21:08",
+              "alarm": "2026-12-17T02:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T02:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T02:08",
+              "alarm": "2026-12-17T07:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T07:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:08",
+              "alarm": "2026-12-17T12:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S6 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 5,
+          "matches_photo": false,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 10,
+          "mode": "no_irq",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:08",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:08",
+              "alarm": "2026-12-16T16:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 10,
+          "mode": "bus_error",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:08",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:08",
+              "alarm": "2026-12-16T16:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": false,
+              "status_before_resume": "0x0"
+            }
+          ],
+          "failed_alarm_enable": 1,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 10,
+          "mode": "late_entry",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:08",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:26",
+              "alarm": "2026-12-17T12:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 15,
+          "mode": "normal",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:13",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:13",
+              "alarm": "2026-12-16T16:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T16:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T16:13",
+              "alarm": "2026-12-16T21:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T21:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T21:13",
+              "alarm": "2026-12-17T02:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T02:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T02:13",
+              "alarm": "2026-12-17T07:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T07:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:13",
+              "alarm": "2026-12-17T12:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S6 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 5,
+          "matches_photo": false,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 15,
+          "mode": "no_irq",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:13",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:13",
+              "alarm": "2026-12-16T16:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 15,
+          "mode": "bus_error",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:13",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:13",
+              "alarm": "2026-12-16T16:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": false,
+              "status_before_resume": "0x0"
+            }
+          ],
+          "failed_alarm_enable": 1,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 15,
+          "mode": "late_entry",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:13",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:26",
+              "alarm": "2026-12-17T12:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 30,
+          "mode": "normal",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:28",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:28",
+              "alarm": "2026-12-16T16:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T16:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T16:28",
+              "alarm": "2026-12-16T21:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T21:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T21:28",
+              "alarm": "2026-12-17T02:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T02:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T02:28",
+              "alarm": "2026-12-17T07:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T07:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:28",
+              "alarm": "2026-12-17T12:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S6 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 5,
+          "matches_photo": false,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 30,
+          "mode": "no_irq",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:28",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:28",
+              "alarm": "2026-12-16T16:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 30,
+          "mode": "bus_error",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:28",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:28",
+              "alarm": "2026-12-16T16:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": false,
+              "status_before_resume": "0x0"
+            }
+          ],
+          "failed_alarm_enable": 1,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 30,
+          "mode": "late_entry",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:28",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:26",
+              "alarm": "2026-12-17T12:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 60,
+          "mode": "normal",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:58",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:58",
+              "alarm": "2026-12-16T16:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T16:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T16:58",
+              "alarm": "2026-12-16T21:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T21:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T21:58",
+              "alarm": "2026-12-17T02:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T02:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T02:58",
+              "alarm": "2026-12-17T07:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T07:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:58",
+              "alarm": "2026-12-17T12:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S6 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 5,
+          "matches_photo": false,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 60,
+          "mode": "no_irq",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:58",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:58",
+              "alarm": "2026-12-16T16:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 60,
+          "mode": "bus_error",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:58",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:58",
+              "alarm": "2026-12-16T16:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": false,
+              "status_before_resume": "0x0"
+            }
+          ],
+          "failed_alarm_enable": 1,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 60,
+          "mode": "late_entry",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:58",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:26",
+              "alarm": "2026-12-17T12:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 5,
+          "mode": "normal",
+          "clock_offset_min": -2,
+          "trace": [
+            {
+              "start": "2026-12-16T10:56",
+              "alarm": "2026-12-16T11:01",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:01",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:01",
+              "alarm": "2026-12-16T16:01",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T16:01",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T16:01",
+              "alarm": "2026-12-16T21:01",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T21:01",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T21:01",
+              "alarm": "2026-12-17T02:01",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T02:01",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T02:01",
+              "alarm": "2026-12-17T07:01",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T07:01",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:01",
+              "alarm": "2026-12-17T12:01",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S6 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 5,
+          "matches_photo": false,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 5,
+          "mode": "no_irq",
+          "clock_offset_min": -2,
+          "trace": [
+            {
+              "start": "2026-12-16T10:56",
+              "alarm": "2026-12-16T11:01",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:01",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:01",
+              "alarm": "2026-12-16T16:01",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        }
+      ],
+      "controls": [
+        {
+          "entry": "button",
+          "mode": "normal",
+          "adc": 615,
+          "trace": [
+            {
+              "start": "2026-12-17T03:26",
+              "alarm": "2026-12-17T08:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T08:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T08:26",
+              "alarm": "2026-12-17T13:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "delta_s": 2
+        },
+        {
+          "entry": "button",
+          "mode": "no_irq",
+          "adc": 615,
+          "trace": [
+            {
+              "start": "2026-12-17T03:26",
+              "alarm": "2026-12-17T08:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "delta_s": 1
+        },
+        {
+          "entry": "auto",
+          "mode": "no_first_irq",
+          "adc": 615,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:03",
+              "wallpaper": false,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "delta_s": 0
+        }
+      ],
+      "indicator": [
+        {
+          "initial_mean": 637,
+          "initial_icon": 4,
+          "held_raw_adc": 637,
+          "observed": [
+            {
+              "call": 1,
+              "mean": 637,
+              "icon": 4
+            },
+            {
+              "call": 5,
+              "mean": 637,
+              "icon": 4
+            },
+            {
+              "call": 8,
+              "mean": 637,
+              "icon": 4
+            },
+            {
+              "call": 12,
+              "mean": 637,
+              "icon": 4
+            }
+          ],
+          "rtc": {
+            "alarm_minutes": 300
+          }
+        },
+        {
+          "initial_mean": 637,
+          "initial_icon": 4,
+          "held_raw_adc": 615,
+          "observed": [
+            {
+              "call": 1,
+              "mean": 634,
+              "icon": 4
+            },
+            {
+              "call": 5,
+              "mean": 623,
+              "icon": 4
+            },
+            {
+              "call": 8,
+              "mean": 615,
+              "icon": 4
+            },
+            {
+              "call": 12,
+              "mean": 615,
+              "icon": 4
+            }
+          ],
+          "rtc": {
+            "alarm_minutes": 300
+          }
+        },
+        {
+          "initial_mean": 637,
+          "initial_icon": 4,
+          "held_raw_adc": 610,
+          "observed": [
+            {
+              "call": 1,
+              "mean": 633,
+              "icon": 4
+            },
+            {
+              "call": 5,
+              "mean": 620,
+              "icon": 4
+            },
+            {
+              "call": 8,
+              "mean": 610,
+              "icon": 4
+            },
+            {
+              "call": 12,
+              "mean": 610,
+              "icon": 4
+            }
+          ],
+          "rtc": {
+            "alarm_minutes": 120
+          }
+        },
+        {
+          "initial_mean": 637,
+          "initial_icon": 4,
+          "held_raw_adc": 595,
+          "observed": [
+            {
+              "call": 1,
+              "mean": 631,
+              "icon": 4
+            },
+            {
+              "call": 5,
+              "mean": 610,
+              "icon": 4
+            },
+            {
+              "call": 8,
+              "mean": 595,
+              "icon": 4
+            },
+            {
+              "call": 12,
+              "mean": 595,
+              "icon": 4
+            }
+          ],
+          "rtc": {
+            "alarm_minutes": 60
+          }
+        },
+        {
+          "initial_mean": 637,
+          "initial_icon": 4,
+          "held_raw_adc": 594,
+          "observed": [
+            {
+              "call": 1,
+              "mean": 631,
+              "icon": 4
+            },
+            {
+              "call": 5,
+              "mean": 610,
+              "icon": 4
+            },
+            {
+              "call": 8,
+              "mean": 594,
+              "icon": 3
+            },
+            {
+              "call": 12,
+              "mean": 594,
+              "icon": 3
+            }
+          ],
+          "rtc": {
+            "alarm_minutes": 60
+          }
+        }
+      ]
+    },
+    "SYSTEM00": {
+      "sha256": "b94a166b2764659dec6f1db8f357ccb9a7148cc44c52fa883f727f071608cecc",
+      "cases": [
+        {
+          "auto_min": 5,
+          "mode": "normal",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:03",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:03",
+              "alarm": "2026-12-16T16:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T16:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T16:03",
+              "alarm": "2026-12-16T21:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T21:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T21:03",
+              "alarm": "2026-12-17T02:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T02:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T02:03",
+              "alarm": "2026-12-17T07:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T07:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:03",
+              "alarm": "2026-12-17T12:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S6 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 5,
+          "matches_photo": false,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 5,
+          "mode": "no_irq",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:03",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:03",
+              "alarm": "2026-12-16T16:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 5,
+          "mode": "bus_error",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:03",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:03",
+              "alarm": "2026-12-16T16:03",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": false,
+              "status_before_resume": "0x0"
+            }
+          ],
+          "failed_alarm_enable": 1,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 5,
+          "mode": "late_entry",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:03",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:03",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:26",
+              "alarm": "2026-12-17T12:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 10,
+          "mode": "normal",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:08",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:08",
+              "alarm": "2026-12-16T16:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T16:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T16:08",
+              "alarm": "2026-12-16T21:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T21:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T21:08",
+              "alarm": "2026-12-17T02:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T02:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T02:08",
+              "alarm": "2026-12-17T07:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T07:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:08",
+              "alarm": "2026-12-17T12:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S6 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 5,
+          "matches_photo": false,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 10,
+          "mode": "no_irq",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:08",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:08",
+              "alarm": "2026-12-16T16:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 10,
+          "mode": "bus_error",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:08",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:08",
+              "alarm": "2026-12-16T16:08",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": false,
+              "status_before_resume": "0x0"
+            }
+          ],
+          "failed_alarm_enable": 1,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 10,
+          "mode": "late_entry",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:08",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:08",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:26",
+              "alarm": "2026-12-17T12:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 15,
+          "mode": "normal",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:13",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:13",
+              "alarm": "2026-12-16T16:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T16:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T16:13",
+              "alarm": "2026-12-16T21:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T21:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T21:13",
+              "alarm": "2026-12-17T02:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T02:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T02:13",
+              "alarm": "2026-12-17T07:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T07:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:13",
+              "alarm": "2026-12-17T12:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S6 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 5,
+          "matches_photo": false,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 15,
+          "mode": "no_irq",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:13",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:13",
+              "alarm": "2026-12-16T16:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 15,
+          "mode": "bus_error",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:13",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:13",
+              "alarm": "2026-12-16T16:13",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": false,
+              "status_before_resume": "0x0"
+            }
+          ],
+          "failed_alarm_enable": 1,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 15,
+          "mode": "late_entry",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:13",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:13",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:26",
+              "alarm": "2026-12-17T12:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 30,
+          "mode": "normal",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:28",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:28",
+              "alarm": "2026-12-16T16:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T16:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T16:28",
+              "alarm": "2026-12-16T21:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T21:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T21:28",
+              "alarm": "2026-12-17T02:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T02:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T02:28",
+              "alarm": "2026-12-17T07:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T07:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:28",
+              "alarm": "2026-12-17T12:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S6 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 5,
+          "matches_photo": false,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 30,
+          "mode": "no_irq",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:28",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:28",
+              "alarm": "2026-12-16T16:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 30,
+          "mode": "bus_error",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:28",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:28",
+              "alarm": "2026-12-16T16:28",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": false,
+              "status_before_resume": "0x0"
+            }
+          ],
+          "failed_alarm_enable": 1,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 30,
+          "mode": "late_entry",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:28",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:28",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:26",
+              "alarm": "2026-12-17T12:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 60,
+          "mode": "normal",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:58",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:58",
+              "alarm": "2026-12-16T16:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T16:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T16:58",
+              "alarm": "2026-12-16T21:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T21:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T21:58",
+              "alarm": "2026-12-17T02:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T02:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T02:58",
+              "alarm": "2026-12-17T07:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T07:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:58",
+              "alarm": "2026-12-17T12:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S6 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 5,
+          "matches_photo": false,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 60,
+          "mode": "no_irq",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:58",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:58",
+              "alarm": "2026-12-16T16:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 60,
+          "mode": "bus_error",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:58",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:58",
+              "alarm": "2026-12-16T16:58",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": false,
+              "status_before_resume": "0x0"
+            }
+          ],
+          "failed_alarm_enable": 1,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 60,
+          "mode": "late_entry",
+          "clock_offset_min": 0,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:58",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:58",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:26",
+              "alarm": "2026-12-17T12:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 5,
+          "mode": "normal",
+          "clock_offset_min": -2,
+          "trace": [
+            {
+              "start": "2026-12-16T10:56",
+              "alarm": "2026-12-16T11:01",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:01",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:01",
+              "alarm": "2026-12-16T16:01",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T16:01",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T16:01",
+              "alarm": "2026-12-16T21:01",
+              "wallpaper": true,
+              "simulated_return": "2026-12-16T21:01",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T21:01",
+              "alarm": "2026-12-17T02:01",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T02:01",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T02:01",
+              "alarm": "2026-12-17T07:01",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T07:01",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T07:01",
+              "alarm": "2026-12-17T12:01",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S6 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 5,
+          "matches_photo": false,
+          "status_after_resume": "0x0"
+        },
+        {
+          "auto_min": 5,
+          "mode": "no_irq",
+          "clock_offset_min": -2,
+          "trace": [
+            {
+              "start": "2026-12-16T10:56",
+              "alarm": "2026-12-16T11:01",
+              "wallpaper": false,
+              "simulated_return": "2026-12-16T11:01",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-16T11:01",
+              "alarm": "2026-12-16T16:01",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "failed_alarm_enable": 0,
+          "report": "S2 F0 P0 A638 T300 C615 W09:26",
+          "delta_s": 1,
+          "matches_photo": true,
+          "status_after_resume": "0x0"
+        }
+      ],
+      "controls": [
+        {
+          "entry": "button",
+          "mode": "normal",
+          "adc": 615,
+          "trace": [
+            {
+              "start": "2026-12-17T03:26",
+              "alarm": "2026-12-17T08:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T08:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            },
+            {
+              "start": "2026-12-17T08:26",
+              "alarm": "2026-12-17T13:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0x2"
+            }
+          ],
+          "delta_s": 2
+        },
+        {
+          "entry": "button",
+          "mode": "no_irq",
+          "adc": 615,
+          "trace": [
+            {
+              "start": "2026-12-17T03:26",
+              "alarm": "2026-12-17T08:26",
+              "wallpaper": true,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "delta_s": 1
+        },
+        {
+          "entry": "auto",
+          "mode": "no_first_irq",
+          "adc": 615,
+          "trace": [
+            {
+              "start": "2026-12-16T10:58",
+              "alarm": "2026-12-16T11:03",
+              "wallpaper": false,
+              "simulated_return": "2026-12-17T09:26",
+              "enabled": true,
+              "status_before_resume": "0xa"
+            }
+          ],
+          "delta_s": 0
+        }
+      ],
+      "indicator": [
+        {
+          "initial_mean": 637,
+          "initial_icon": 4,
+          "held_raw_adc": 637,
+          "observed": [
+            {
+              "call": 1,
+              "mean": 637,
+              "icon": 4
+            },
+            {
+              "call": 5,
+              "mean": 637,
+              "icon": 4
+            },
+            {
+              "call": 8,
+              "mean": 637,
+              "icon": 4
+            },
+            {
+              "call": 12,
+              "mean": 637,
+              "icon": 4
+            }
+          ],
+          "rtc": {
+            "alarm_minutes": 300
+          }
+        },
+        {
+          "initial_mean": 637,
+          "initial_icon": 4,
+          "held_raw_adc": 615,
+          "observed": [
+            {
+              "call": 1,
+              "mean": 634,
+              "icon": 4
+            },
+            {
+              "call": 5,
+              "mean": 623,
+              "icon": 4
+            },
+            {
+              "call": 8,
+              "mean": 615,
+              "icon": 4
+            },
+            {
+              "call": 12,
+              "mean": 615,
+              "icon": 4
+            }
+          ],
+          "rtc": {
+            "alarm_minutes": 300
+          }
+        },
+        {
+          "initial_mean": 637,
+          "initial_icon": 4,
+          "held_raw_adc": 610,
+          "observed": [
+            {
+              "call": 1,
+              "mean": 633,
+              "icon": 4
+            },
+            {
+              "call": 5,
+              "mean": 620,
+              "icon": 4
+            },
+            {
+              "call": 8,
+              "mean": 610,
+              "icon": 4
+            },
+            {
+              "call": 12,
+              "mean": 610,
+              "icon": 4
+            }
+          ],
+          "rtc": {
+            "alarm_minutes": 120
+          }
+        },
+        {
+          "initial_mean": 637,
+          "initial_icon": 4,
+          "held_raw_adc": 595,
+          "observed": [
+            {
+              "call": 1,
+              "mean": 631,
+              "icon": 4
+            },
+            {
+              "call": 5,
+              "mean": 610,
+              "icon": 4
+            },
+            {
+              "call": 8,
+              "mean": 595,
+              "icon": 4
+            },
+            {
+              "call": 12,
+              "mean": 595,
+              "icon": 4
+            }
+          ],
+          "rtc": {
+            "alarm_minutes": 60
+          }
+        },
+        {
+          "initial_mean": 637,
+          "initial_icon": 4,
+          "held_raw_adc": 594,
+          "observed": [
+            {
+              "call": 1,
+              "mean": 631,
+              "icon": 4
+            },
+            {
+              "call": 5,
+              "mean": 610,
+              "icon": 4
+            },
+            {
+              "call": 8,
+              "mean": 594,
+              "icon": 3
+            },
+            {
+              "call": 12,
+              "mean": 594,
+              "icon": 3
+            }
+          ],
+          "rtc": {
+            "alarm_minutes": 60
+          }
+        }
+      ]
+    }
+  },
+  "limits": "RTC delivery, status flag, ADC samples, disk and peripherals are fixtures. No current measurement."
+}

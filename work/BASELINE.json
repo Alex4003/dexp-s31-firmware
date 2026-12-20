@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "version": "R11.1",
+  "status": "primary",
+  "confirmed_on": "2026-12-14",
+  "confirmed_by": "owner",
+  "hardware_tested": true,
+  "owner_report": "Прошивка проверена, работает, шрифт в порядке. Зафиксировать как основную; дальнейшие изменения делать на её основе.",
+  "image_path": "work/menu-editor/builds/render-controls-r11-1-20261208/DEXP-S31-render-controls-r11-1-20261208.img",
+  "sha256": "025b59051a45273f7f1fa57291a30963745a3916d12c1e25c247983279bfce80",
+  "size_bytes": 238175132,
+  "source_path": "work/dexp-render-r11-1",
+  "build_manifest_path": "work/menu-editor/builds/render-controls-r11-1-20261208/manifest.json",
+  "device_status_path": "work/DEVICE-STATUS.md",
+  "preserve_base_artifacts": true,
+  "development_base": {
+    "version": "R12.4",
+    "for_release": "R12.5",
+    "confirmed_on": "2026-12-15",
+    "hardware_tested": true,
+    "owner_report": "Владелец проверил R12.4 на устройстве, оценил работу как приемлемую и выбрал её для изменений сна и клавиш.",
+    "image_path": "work/menu-editor/builds/library-catalog-r12-4-20261214/DEXP-S31-library-catalog-r12-4-20261214.img",
+    "sha256": "ac059ae43d34781f425e846d6646bfc4938f27b92ae9b3dd4da13ccec1844525",
+    "size_bytes": 238175132
+  }
+}

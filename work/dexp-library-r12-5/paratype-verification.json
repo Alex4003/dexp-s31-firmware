@@ -1,0 +1,26 @@
+{
+  "methods": 7,
+  "assignment_combinations_per_variant": 12,
+  "native_alias_and_glyph_wrapper_executed": true,
+  "native_bitmap_damage_executed": true,
+  "face_parser_and_glyph_cache_fixtures": true,
+  "hardware_tested": false,
+  "user_fonts": {
+    "pt-root-ui_bold.ttf": {
+      "size": 381348,
+      "sha256": "ea302d91c40489ee210da709aac3928e8684d014f0e346927fa6bc51c245ff22"
+    },
+    "pt-root-ui_medium.ttf": {
+      "size": 381380,
+      "sha256": "fffac20e803b96065d01046f8d2661809e865b967ecbe1608266e1a7cb6e2ed0"
+    },
+    "pt-root-ui_regular.ttf": {
+      "size": 381212,
+      "sha256": "8bb5aebbc860ae7a509d31e122b25f4f2cfb9c83580213fb725cbd4c53ac0742"
+    }
+  },
+  "files": {
+    "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+    "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+  }
+}

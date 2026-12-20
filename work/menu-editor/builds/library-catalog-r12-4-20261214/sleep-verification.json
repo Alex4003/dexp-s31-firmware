@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "methods": 14,
+  "arm_invocations": 1442,
+  "cpu": "ARM926EJ-S",
+  "native_rtc_drivers": true,
+  "native_divider": true,
+  "native_deadline_checker": true,
+  "native_idle_dispatcher": true,
+  "fixtures": [
+    "I2C register transport",
+    "OS locks",
+    "poweroff event delivery",
+    "idle callback capture"
+  ],
+  "physical_device_tested": false,
+  "files": {
+    "SYSTEM": {
+      "before": "0d3c812e44fdb4e952b08be7602f0c667772deaf499e65dfcc322f9f5895274c",
+      "after": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b"
+    },
+    "SYSTEM00": {
+      "before": "7f0c4e01f0d5938d78b3a93d2678693dbec76555f4532d56ac05f76b5556380b",
+      "after": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+    }
+  }
+}

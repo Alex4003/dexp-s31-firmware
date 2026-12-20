@@ -1,0 +1,19 @@
+test_01_reproduce_r12_stuck_arrows_with_working_ok (test_navigation.NavigationTests.test_01_reproduce_r12_stuck_arrows_with_working_ok) ... ok
+test_02_all_row_key_families_root_boundaries_and_frame (test_navigation.NavigationTests.test_02_all_row_key_families_root_boundaries_and_frame) ... ok
+test_03_update_groups_folders_and_book_open_by_arrow_presses (test_navigation.NavigationTests.test_03_update_groups_folders_and_book_open_by_arrow_presses) ... ok
+test_04_r12_cache_compatibility_both_page_pairs_and_empty_lists (test_navigation.NavigationTests.test_04_r12_cache_compatibility_both_page_pairs_and_empty_lists) ... ok
+test_05_main_dispatch_history_books_history (test_navigation.NavigationTests.test_05_main_dispatch_history_books_history) ... ok
+test_06_paint_each_press_and_disturb_native_list_fields (test_navigation.NavigationTests.test_06_paint_each_press_and_disturb_native_list_fields) ... ok
+test_07_header_right_only_when_multipage (test_navigation.NavigationTests.test_07_header_right_only_when_multipage) ... ok
+test_08_physical_down_sequence_root_and_nested (test_navigation.NavigationTests.test_08_physical_down_sequence_root_and_nested) ... ok
+test_09_media_cold_then_live_reload_and_genres (test_navigation.NavigationTests.test_09_media_cold_then_live_reload_and_genres) ... ok
+test_10_media_missing_drive_and_module (test_navigation.NavigationTests.test_10_media_missing_drive_and_module) ... ok
+test_11_main_label_preserves_other_rows (test_navigation.NavigationTests.test_11_main_label_preserves_other_rows) ... ok
+test_12_reproduce_34_32_on_r122 (test_navigation.NavigationTests.test_12_reproduce_34_32_on_r122) ... ok
+test_13_media_failed_save_keeps_previous_cache (test_navigation.NavigationTests.test_13_media_failed_save_keeps_previous_cache) ... ok
+test_14_entire_fb2_enumeration_and_extra_codes (test_navigation.NavigationTests.test_14_entire_fb2_enumeration_and_extra_codes) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 85.323s
+
+OK

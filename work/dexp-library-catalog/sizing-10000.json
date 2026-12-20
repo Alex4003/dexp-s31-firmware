@@ -1,0 +1,10 @@
+{
+  "records": 10000,
+  "record_bytes": 640000,
+  "string_pool_bytes": 592080,
+  "group_table_bytes": 8640,
+  "membership_bytes": 120000,
+  "header_bytes": 64,
+  "kind": "packed-layout sizing model; excludes allocator, parser, page buffers and covers",
+  "host_model_grouping_seconds": 0.179621
+}

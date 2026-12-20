@@ -1,0 +1,16 @@
+test_01_menu_groups_and_native_book_open (__main__.CatalogTests.test_01_menu_groups_and_native_book_open) ... ok
+test_02_folders_back_and_pages (__main__.CatalogTests.test_02_folders_back_and_pages) ... ok
+test_03_metadata_encodings_entities_namespace_and_source_author (__main__.CatalogTests.test_03_metadata_encodings_entities_namespace_and_source_author) ... ok
+test_04_native_info_path_and_card_fallback (__main__.CatalogTests.test_04_native_info_path_and_card_fallback) ... ok
+test_05_cancel_destroy_queued_timer_and_no_paint_io (__main__.CatalogTests.test_05_cancel_destroy_queued_timer_and_no_paint_io) ... ok
+test_06_cache_cold_boot_two_generations_corruption_and_failure (__main__.CatalogTests.test_06_cache_cold_boot_two_generations_corruption_and_failure) ... ok
+test_07_missing_file_launch_failure_create_timer_and_alloc_failure (__main__.CatalogTests.test_07_missing_file_launch_failure_create_timer_and_alloc_failure) ... ok
+test_08_skip_service_folders_long_paths_and_malformed_metadata (__main__.CatalogTests.test_08_skip_service_folders_long_paths_and_malformed_metadata) ... ok
+test_09_empty_library_persists (__main__.CatalogTests.test_09_empty_library_persists) ... ok
+test_10_focus_loss_stops_scan_before_queued_timer (__main__.CatalogTests.test_10_focus_loss_stops_scan_before_queued_timer) ... ok
+test_11_stock_handoff_and_missing_module_native_fallback (__main__.CatalogTests.test_11_stock_handoff_and_missing_module_native_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 60.458s
+
+OK

@@ -1,0 +1,419 @@
+{
+  "scope": "No hardware or time measurements. Synthetic foreground book, angle 0, ready page buffers, successful decoder callback, group validity and message queue intercepted. Native code executed through key dispatch, page turn commands, PMU and copy/fill calls. Large memory transfers are counted at their ABI boundary. The optional prototype is applied only in memory. Frequencies are software values.",
+  "files": {
+    "R12.4/SYSTEM": {
+      "input_sha256": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+      "gui": "0x600800f8",
+      "key_site": "0x60080584",
+      "book_key": "0x600e7fb0",
+      "page_next": "0x600e5838",
+      "page_previous": "0x600e5920",
+      "copy": "0x602a5230"
+    },
+    "R12.5/SYSTEM": {
+      "input_sha256": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+      "gui": "0x600800f8",
+      "key_site": "0x60080584",
+      "book_key": "0x600e7fb0",
+      "page_next": "0x600e5838",
+      "page_previous": "0x600e5920",
+      "copy": "0x602a5230"
+    },
+    "R12.4/SYSTEM00": {
+      "input_sha256": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46",
+      "gui": "0x600800dc",
+      "key_site": "0x60080718",
+      "book_key": "0x600e8058",
+      "page_next": "0x600e58e0",
+      "page_previous": "0x600e59c8",
+      "copy": "0x602a5474"
+    },
+    "R12.5/SYSTEM00": {
+      "input_sha256": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b",
+      "gui": "0x600800dc",
+      "key_site": "0x60080718",
+      "book_key": "0x600e8058",
+      "page_next": "0x600e58e0",
+      "page_previous": "0x600e59c8",
+      "copy": "0x602a5474"
+    }
+  },
+  "traces": {
+    "released": {
+      "next": [
+        [
+          "key",
+          24,
+          "0x2000000000"
+        ],
+        [
+          "book",
+          24,
+          "0x2000000000"
+        ],
+        [
+          "key",
+          24,
+          "0x2000000000"
+        ],
+        [
+          "book",
+          24,
+          "0x2000000000"
+        ],
+        [
+          "page_next",
+          24,
+          "0x2000000000"
+        ],
+        [
+          "PMUStartAPP",
+          43
+        ],
+        [
+          "raw_frequency_request",
+          450
+        ],
+        [
+          "switch_ARM",
+          450
+        ],
+        [
+          "DSP_request",
+          550
+        ],
+        [
+          "decoder",
+          450,
+          "0x82000000000"
+        ],
+        [
+          "PMUStopAPP",
+          43
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ],
+        [
+          "DSP_request",
+          550
+        ],
+        [
+          "copy",
+          450,
+          776192,
+          "0x62000000",
+          "0x620bd800"
+        ],
+        [
+          "copy",
+          450,
+          776192,
+          "0x620bd800",
+          "0x6217b000"
+        ],
+        [
+          "fill",
+          450,
+          776192,
+          "0x6217b000",
+          255
+        ],
+        [
+          "send",
+          450,
+          "0x816c"
+        ],
+        [
+          "send",
+          450,
+          "0x8169"
+        ]
+      ],
+      "previous": [
+        [
+          "key",
+          24,
+          "0x2000000000"
+        ],
+        [
+          "book",
+          24,
+          "0x2000000000"
+        ],
+        [
+          "key",
+          24,
+          "0x2000000000"
+        ],
+        [
+          "book",
+          24,
+          "0x2000000000"
+        ],
+        [
+          "page_prev",
+          24,
+          "0x2000000000"
+        ],
+        [
+          "PMUStartAPP",
+          43
+        ],
+        [
+          "raw_frequency_request",
+          450
+        ],
+        [
+          "switch_ARM",
+          450
+        ],
+        [
+          "DSP_request",
+          550
+        ],
+        [
+          "decoder",
+          450,
+          "0x82000000000"
+        ],
+        [
+          "PMUStopAPP",
+          43
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ],
+        [
+          "DSP_request",
+          550
+        ],
+        [
+          "copy",
+          450,
+          776192,
+          "0x6217b000",
+          "0x620bd800"
+        ],
+        [
+          "copy",
+          450,
+          776192,
+          "0x620bd800",
+          "0x62000000"
+        ],
+        [
+          "fill",
+          450,
+          776192,
+          "0x62000000",
+          255
+        ],
+        [
+          "send",
+          450,
+          "0x816c"
+        ],
+        [
+          "send",
+          450,
+          "0x8169"
+        ]
+      ]
+    },
+    "prototype": {
+      "next": [
+        [
+          "raw_frequency_request",
+          450
+        ],
+        [
+          "switch_ARM",
+          450
+        ],
+        [
+          "key",
+          450,
+          "0x2000000000"
+        ],
+        [
+          "book",
+          450,
+          "0x2000000000"
+        ],
+        [
+          "key",
+          450,
+          "0x2000000000"
+        ],
+        [
+          "book",
+          450,
+          "0x2000000000"
+        ],
+        [
+          "page_next",
+          450,
+          "0x2000000000"
+        ],
+        [
+          "PMUStartAPP",
+          43
+        ],
+        [
+          "raw_frequency_request",
+          450
+        ],
+        [
+          "DSP_request",
+          550
+        ],
+        [
+          "decoder",
+          450,
+          "0x82000000000"
+        ],
+        [
+          "PMUStopAPP",
+          43
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ],
+        [
+          "DSP_request",
+          550
+        ],
+        [
+          "copy",
+          450,
+          776192,
+          "0x62000000",
+          "0x620bd800"
+        ],
+        [
+          "copy",
+          450,
+          776192,
+          "0x620bd800",
+          "0x6217b000"
+        ],
+        [
+          "fill",
+          450,
+          776192,
+          "0x6217b000",
+          255
+        ],
+        [
+          "send",
+          450,
+          "0x816c"
+        ],
+        [
+          "send",
+          450,
+          "0x8169"
+        ]
+      ],
+      "previous": [
+        [
+          "raw_frequency_request",
+          450
+        ],
+        [
+          "switch_ARM",
+          450
+        ],
+        [
+          "key",
+          450,
+          "0x2000000000"
+        ],
+        [
+          "book",
+          450,
+          "0x2000000000"
+        ],
+        [
+          "key",
+          450,
+          "0x2000000000"
+        ],
+        [
+          "book",
+          450,
+          "0x2000000000"
+        ],
+        [
+          "page_prev",
+          450,
+          "0x2000000000"
+        ],
+        [
+          "PMUStartAPP",
+          43
+        ],
+        [
+          "raw_frequency_request",
+          450
+        ],
+        [
+          "DSP_request",
+          550
+        ],
+        [
+          "decoder",
+          450,
+          "0x82000000000"
+        ],
+        [
+          "PMUStopAPP",
+          43
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ],
+        [
+          "DSP_request",
+          550
+        ],
+        [
+          "copy",
+          450,
+          776192,
+          "0x6217b000",
+          "0x620bd800"
+        ],
+        [
+          "copy",
+          450,
+          776192,
+          "0x620bd800",
+          "0x62000000"
+        ],
+        [
+          "fill",
+          450,
+          776192,
+          "0x62000000",
+          255
+        ],
+        [
+          "send",
+          450,
+          "0x816c"
+        ],
+        [
+          "send",
+          450,
+          "0x8169"
+        ]
+      ]
+    }
+  }
+}

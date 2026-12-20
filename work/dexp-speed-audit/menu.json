@@ -1,0 +1,885 @@
+{
+  "scope": "Warm GUI and native menu, two key pairs. Stop at invalidation, do not draw. Count instruction hooks by cached ARM value, including conditional positions and stub entry points. Not times, cycles or hardware measurements. Clock transitions and unmodelled external calls make timings unknowable here.",
+  "runs": {
+    "R12.4/SYSTEM": {
+      "sha256": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+      "released": {
+        "actions": [
+          {
+            "trace": [
+              [
+                "route",
+                24,
+                0
+              ],
+              [
+                "main",
+                24,
+                0
+              ],
+              [
+                "route",
+                24,
+                0
+              ],
+              [
+                "main",
+                24,
+                0
+              ],
+              [
+                "invalidate",
+                24,
+                1
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "24": 1335
+            }
+          },
+          {
+            "trace": [
+              [
+                "route",
+                24,
+                1
+              ],
+              [
+                "main",
+                24,
+                1
+              ],
+              [
+                "route",
+                24,
+                1
+              ],
+              [
+                "main",
+                24,
+                1
+              ],
+              [
+                "invalidate",
+                24,
+                2
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "24": 1335
+            }
+          }
+        ],
+        "return_to_sleep": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "DSP_request",
+            550
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "DSP_request",
+            550
+          ]
+        ]
+      },
+      "prototype": {
+        "actions": [
+          {
+            "trace": [
+              [
+                "raw_frequency_request",
+                450
+              ],
+              [
+                "switch_ARM",
+                450
+              ],
+              [
+                "route",
+                450,
+                0
+              ],
+              [
+                "main",
+                450,
+                0
+              ],
+              [
+                "route",
+                450,
+                0
+              ],
+              [
+                "main",
+                450,
+                0
+              ],
+              [
+                "invalidate",
+                450,
+                1
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "24": 685,
+              "450": 1017
+            }
+          },
+          {
+            "trace": [
+              [
+                "route",
+                450,
+                1
+              ],
+              [
+                "main",
+                450,
+                1
+              ],
+              [
+                "route",
+                450,
+                1
+              ],
+              [
+                "main",
+                450,
+                1
+              ],
+              [
+                "invalidate",
+                450,
+                2
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "450": 1358
+            }
+          }
+        ],
+        "return_to_sleep": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "DSP_request",
+            550
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "DSP_request",
+            550
+          ]
+        ]
+      }
+    },
+    "R12.5/SYSTEM": {
+      "sha256": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+      "released": {
+        "actions": [
+          {
+            "trace": [
+              [
+                "route",
+                24,
+                0
+              ],
+              [
+                "main",
+                24,
+                0
+              ],
+              [
+                "route",
+                24,
+                0
+              ],
+              [
+                "main",
+                24,
+                0
+              ],
+              [
+                "invalidate",
+                24,
+                1
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "24": 1335
+            }
+          },
+          {
+            "trace": [
+              [
+                "route",
+                24,
+                1
+              ],
+              [
+                "main",
+                24,
+                1
+              ],
+              [
+                "route",
+                24,
+                1
+              ],
+              [
+                "main",
+                24,
+                1
+              ],
+              [
+                "invalidate",
+                24,
+                2
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "24": 1335
+            }
+          }
+        ],
+        "return_to_sleep": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "DSP_request",
+            550
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "DSP_request",
+            550
+          ]
+        ]
+      },
+      "prototype": {
+        "actions": [
+          {
+            "trace": [
+              [
+                "raw_frequency_request",
+                450
+              ],
+              [
+                "switch_ARM",
+                450
+              ],
+              [
+                "route",
+                450,
+                0
+              ],
+              [
+                "main",
+                450,
+                0
+              ],
+              [
+                "route",
+                450,
+                0
+              ],
+              [
+                "main",
+                450,
+                0
+              ],
+              [
+                "invalidate",
+                450,
+                1
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "24": 685,
+              "450": 1017
+            }
+          },
+          {
+            "trace": [
+              [
+                "route",
+                450,
+                1
+              ],
+              [
+                "main",
+                450,
+                1
+              ],
+              [
+                "route",
+                450,
+                1
+              ],
+              [
+                "main",
+                450,
+                1
+              ],
+              [
+                "invalidate",
+                450,
+                2
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "450": 1358
+            }
+          }
+        ],
+        "return_to_sleep": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "DSP_request",
+            550
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "DSP_request",
+            550
+          ]
+        ]
+      }
+    },
+    "R12.4/SYSTEM00": {
+      "sha256": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46",
+      "released": {
+        "actions": [
+          {
+            "trace": [
+              [
+                "route",
+                24,
+                0
+              ],
+              [
+                "main",
+                24,
+                0
+              ],
+              [
+                "route",
+                24,
+                0
+              ],
+              [
+                "main",
+                24,
+                0
+              ],
+              [
+                "invalidate",
+                24,
+                1
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "24": 1353
+            }
+          },
+          {
+            "trace": [
+              [
+                "route",
+                24,
+                1
+              ],
+              [
+                "main",
+                24,
+                1
+              ],
+              [
+                "route",
+                24,
+                1
+              ],
+              [
+                "main",
+                24,
+                1
+              ],
+              [
+                "invalidate",
+                24,
+                2
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "24": 1353
+            }
+          }
+        ],
+        "return_to_sleep": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "DSP_request",
+            550
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "DSP_request",
+            550
+          ]
+        ]
+      },
+      "prototype": {
+        "actions": [
+          {
+            "trace": [
+              [
+                "raw_frequency_request",
+                450
+              ],
+              [
+                "switch_ARM",
+                450
+              ],
+              [
+                "route",
+                450,
+                0
+              ],
+              [
+                "main",
+                450,
+                0
+              ],
+              [
+                "route",
+                450,
+                0
+              ],
+              [
+                "main",
+                450,
+                0
+              ],
+              [
+                "invalidate",
+                450,
+                1
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "24": 694,
+              "450": 1026
+            }
+          },
+          {
+            "trace": [
+              [
+                "route",
+                450,
+                1
+              ],
+              [
+                "main",
+                450,
+                1
+              ],
+              [
+                "route",
+                450,
+                1
+              ],
+              [
+                "main",
+                450,
+                1
+              ],
+              [
+                "invalidate",
+                450,
+                2
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "450": 1376
+            }
+          }
+        ],
+        "return_to_sleep": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "DSP_request",
+            550
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "DSP_request",
+            550
+          ]
+        ]
+      }
+    },
+    "R12.5/SYSTEM00": {
+      "sha256": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b",
+      "released": {
+        "actions": [
+          {
+            "trace": [
+              [
+                "route",
+                24,
+                0
+              ],
+              [
+                "main",
+                24,
+                0
+              ],
+              [
+                "route",
+                24,
+                0
+              ],
+              [
+                "main",
+                24,
+                0
+              ],
+              [
+                "invalidate",
+                24,
+                1
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "24": 1353
+            }
+          },
+          {
+            "trace": [
+              [
+                "route",
+                24,
+                1
+              ],
+              [
+                "main",
+                24,
+                1
+              ],
+              [
+                "route",
+                24,
+                1
+              ],
+              [
+                "main",
+                24,
+                1
+              ],
+              [
+                "invalidate",
+                24,
+                2
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "24": 1353
+            }
+          }
+        ],
+        "return_to_sleep": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "DSP_request",
+            550
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "DSP_request",
+            550
+          ]
+        ]
+      },
+      "prototype": {
+        "actions": [
+          {
+            "trace": [
+              [
+                "raw_frequency_request",
+                450
+              ],
+              [
+                "switch_ARM",
+                450
+              ],
+              [
+                "route",
+                450,
+                0
+              ],
+              [
+                "main",
+                450,
+                0
+              ],
+              [
+                "route",
+                450,
+                0
+              ],
+              [
+                "main",
+                450,
+                0
+              ],
+              [
+                "invalidate",
+                450,
+                1
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "24": 694,
+              "450": 1026
+            }
+          },
+          {
+            "trace": [
+              [
+                "route",
+                450,
+                1
+              ],
+              [
+                "main",
+                450,
+                1
+              ],
+              [
+                "route",
+                450,
+                1
+              ],
+              [
+                "main",
+                450,
+                1
+              ],
+              [
+                "invalidate",
+                450,
+                2
+              ]
+            ],
+            "positions_by_cached_arm": {
+              "450": 1376
+            }
+          }
+        ],
+        "return_to_sleep": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "DSP_request",
+            550
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "DSP_request",
+            550
+          ]
+        ]
+      }
+    }
+  }
+}

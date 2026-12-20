@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DEXP · Редактор меню</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="top"><div class="brand"><span class="logo">D.</span><div>DEXP <span class="muted">/</span> Menu Studio<small>SYMBOL S3.1 · ЛОКАЛЬНЫЙ РЕДАКТОР</small></div></div><div class="actions"><button id="save">Сохранить проект</button><button id="build" class="primary">Собрать IMG <span>↗</span></button></div></header>
+<main>
+<aside class="left"><div class="eyebrow">01 / ПРОЕКТ</div><h1>Дизайн экранов</h1>
+<label>Название проекта<input id="projectName" value="Моё меню" maxlength="100"></label>
+<label>Начальный вариант<select id="preset"><option value="default">Все пункты · подчёркивание</option><option value="frame">Минимализм · рамка</option></select></label>
+<label>Сохранённые проекты<select id="saved"><option value="">Выберите проект…</option></select></label>
+<details id="fontSettings"><summary>Глобальные шрифты</summary>
+  <label>Тема остальных разделов<select id="globalTheme"><option value="">Штатное оформление</option><option value="minimal">Минимализм · книги, файлы, поиск и чтение</option></select></label>
+  <p class="hint">Общая тема убирает декоративные значки и разделители, заменяет плашки и выделение. Размеры списков берутся из главного меню, диалогов — 18/20. Управление и содержимое книг сохраняются.</p>
+  <label>Контраст текста меню<select id="textContrast"><option value="normal">Обычный</option><option value="enhanced">Усиленный · со сглаживанием</option></select></label>
+  <p class="hint">Применяется к главному меню и экранам настроек независимо от выбранной гарнитуры.</p>
+  <h3>Системный шрифт</h3>
+  <label>Загрузить системный TTF<input id="fontUpload" type="file" accept=".ttf,font/ttf"></label>
+  <p id="fontStatus" class="hint" role="status"></p><button id="fontReset" type="button" hidden>Вернуть штатный системный шрифт</button>
+  <p id="systemFontSample" class="font-sample">История · Книги<br>АБВГД абвгд 012345</p>
+  <p class="hint">Гарнитура всего интерфейса записывается отдельно. Шрифты чтения сохраняются. Размер текста настраивается у элементов экранов.</p>
+  <h3>Шрифты для чтения</h3>
+  <label>Шрифт и начертание<select id="readingFontSlot"></select></label>
+  <label>Загрузить TTF для выбранного слота<input id="readingFontUpload" type="file" accept=".ttf,font/ttf"></label>
+  <p id="readingFontStatus" class="hint" role="status"></p><button id="readingFontReset" type="button">Вернуть штатный файл этого слота</button>
+  <p id="readingFontSample" class="font-sample">Пример текста книги.<br>АБВГД абвгд 012345</p>
+  <div id="readingFontChanges"></div>
+  <p class="hint">Статический TTF до 2 МиБ; все загруженные шрифты — до 16 МиБ. Для русского текста нужна кириллица. Названия в меню читалки остаются прежними. Полужирный и курсив заменяются отдельными слотами.</p>
+</details>
+<div class="section-title">ЭКРАНЫ</div>
+<nav id="screenViews" aria-label="Экраны редактора">
+  <button type="button" id="homeView" aria-pressed="true" class="active">Главное меню</button>
+  <button type="button" id="optionsView" aria-pressed="false">Опции</button>
+</nav>
+<div id="homeNavigation"><div class="section-title">ПУНКТЫ МЕНЮ <span>08</span></div><nav id="rows" aria-label="Пункты меню"></nav></div>
+<div id="optionsNavigation" hidden>
+  <p id="screenPath" class="hint" aria-live="polite"></p>
+  <nav id="optionsRows" aria-label="Пункты предпросмотра опций"></nav>
+  <button type="button" id="screenBack" hidden>Назад</button>
+</div>
+<div class="note"><span class="dot"></span>Штатные действия и шрифт<p>Настройки всех экранов, элементов и состояний применяются к IMG.</p></div>
+<details><summary>Перенос проекта</summary><div class="stack"><button id="export">Скачать настройки JSON</button><label class="file">Открыть JSON<input id="import" type="file" accept=".json,application/json"></label></div></details>
+</aside>
+<section class="workspace"><div class="canvas-toolbar"><span>ПРЕДПРОСМОТР <b>758 × 1024</b></span><label class="inline"><input id="guides" type="checkbox" checked> Направляющие</label></div><div class="canvas-wrap"><canvas id="screen" class="editable-screen" width="758" height="1024" aria-label="Схема главного меню"></canvas></div><div class="caption">Элементы можно перетаскивать. На главном экране выделение и разделители перемещаются по вертикали. Предпросмотр шрифта приблизительный.</div></section>
+<aside class="right"><div class="eyebrow">02 / ОФОРМЛЕНИЕ</div><div id="homeRowSettings"><h2 id="selectedTitle">История</h2><label>Название пункта<input id="rowLabel" maxlength="32" aria-label="Название пункта"></label><label class="inline"><input id="rowEnabled" type="checkbox" checked> Показывать пункт</label><p class="hint">Действие остаётся прежним. Выключенный пункт исчезает с главного экрана и из навигации. Координаты остальных сохраняются. Название до 32 символов; длинный текст может обрезаться. Новые подписи главного меню одинаковы при любом языке устройства.</p><div id="rowFields" class="grid"></div><p id="sizeValue" class="hint"></p><p class="hint">Размер при выделении: 0 — как обычный, 32–144 — отдельный размер. В схеме выделен пункт, выбранный слева. Увеличение выбранного пункта проверено на читалке. Рамка автоматически не увеличивается.</p></div>
+<div id="optionsInspector" hidden>
+  <section id="nativeSelectionSettings">
+    <h2>Выделение и шрифт</h2>
+    <p id="nativeSelectionTitle" class="hint"></p>
+    <label>Применять изменения<select id="nativeSelectionScope"><option value="screen">Ко всем пунктам этого экрана</option><option value="item">К выбранному пункту</option></select></label>
+    <div id="nativeSelectionFields" class="grid"></div>
+    <p class="hint">Смещения X/Y задаются относительно строки или надписи. Ширина и высота 0 — автоматические. Размер при выделении 0 — как обычный. Пустое поле «Разные» означает разные значения у пунктов.</p>
+  </section>
+  <h2>Свойства элемента</h2>
+  <label>Элемент экрана<select id="elementPicker"></select></label>
+  <p id="elementOrigin" class="hint"></p>
+  <div id="elementFields" class="grid"></div>
+  <button id="resetElement" type="button">Сбросить правки элемента</button>
+  <button id="hideNativeElement" type="button">Убрать элемент с экрана</button>
+  <p id="elementFirmware" class="hint"></p>
+  <p class="hint">Элемент можно выбрать и перетащить прямо на макете. Правки сохраняются в проекте.</p>
+
+</div>
+<details id="sharedDesign" open><summary>Общий стиль проекта</summary>
+<section><h3>Текст пунктов</h3><div id="textFields" class="grid"></div><p class="hint">Размер выше задаётся для выбранного пункта: 32 — штатный, 64 — крупнее. Это шкала прошивки, не точная высота в пикселях. Ширина и интервал общие для всех пунктов. Ширина выше 255 — кратна 4. Предпросмотр размера и интервала приблизительный.</p><p id="textWarning" class="hint" role="status"></p></section>
+<section><h3>Выделение</h3><label>Вид<select id="focusMode"><option value="underline">Подчёркивание</option><option value="frame">Рамка</option></select></label><div id="focusFields" class="grid"></div><p class="hint">X — относительно надписи. Y — прибавка к «Выделение Y» каждого пункта: минус вверх, плюс вниз.</p></section>
+<section><h3>Разделители <input type="checkbox" id="divEnabled" aria-label="Показывать разделители"></h3><div id="dividerFields" class="grid"></div></section>
+<details><summary>Плашка заголовка</summary><p class="hint">Меняется только фон. Надпись «Меню» остаётся на штатном месте.</p><div id="headerFields" class="grid"></div></details>
+</details>
+<section id="homeStatusSettings"><h3>Часы, дата и батарея</h3><label>Формат даты<select id="dateSeparator"><option value="-">01-01-2026</option><option value=".">01.01.2026</option></select></label><label>Формат для предпросмотра<select id="clockPreview"><option value="24">24 часа</option><option value="12">12 часов</option></select></label><p class="hint">Координаты, размер текста и ширина задаются отдельно для часов и даты. Штатный размер текста — 28, ширина — 200 пикселей. Ширина больше 255 должна быть кратна 4. Настройки обоих форматов сохраняются в прошивке. Сам формат выбирается в настройках читалки. Для даты, батареи и Y выше 255 используйте значения, кратные 4. Длинный текст у правого края может обрезаться.</p><div id="statusFields" class="grid"></div><p id="statusTextWarning" class="hint" role="status"></p></section>
+<div id="validation" role="status"></div>
+</aside>
+</main>
+<footer><div><span class="eyebrow">СБОРКА</span><p id="status" role="status" aria-live="polite">Подключаю редактор…</p><div id="downloads"></div></div><span class="footnote">Оригинал сохраняется.<br>Каждый IMG — в отдельной папке.</span></footer>
+<script src="/graphics.js"></script><script src="/native.js"></script><script src="/fonts.js"></script><script src="/app.js"></script></body></html>

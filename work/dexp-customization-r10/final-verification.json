@@ -1,0 +1,20 @@
+{
+  "image": ".\\work\\menu-editor\\builds\\customization-r10-20261207\\DEXP-S31-customization-r10-20261207.img",
+  "sha256": "94cbbc481186fb67642c8d633946c8bec0938faf024843221b5c0ad430a88e65",
+  "size": 238175132,
+  "baseline_r9_7_sha256": "ddc3897434aa1b247766c2fb976ef5ecf5833feb93024c23f3904ed6f00a7670",
+  "boot_prefix_unchanged": true,
+  "outer_md5_valid": true,
+  "both_base_crc_valid": true,
+  "changed_files": [
+    "SYSTEM/BASE.RKW",
+    "SYSTEM/SLEEP.BIN",
+    "SYSTEM00/BASE.RKW",
+    "SYSTEM00/SLEEP.BIN"
+  ],
+  "unchanged_files": 357,
+  "artifact_hashes_verified": 91,
+  "test_methods": 69,
+  "legacy_cases": 2148,
+  "hardware_tested": false
+}

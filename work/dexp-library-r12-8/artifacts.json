@@ -1,0 +1,125 @@
+{
+  "version": "R12.8",
+  "base_version": "R12.7",
+  "base_sha256": "c0e74c03abd151cd2b6aff7dfee93d3d55ba9e20d106a5831d520c70ddf0ca97",
+  "hardware_tested": false,
+  "base_image": "DEXP-S31-info-r12-7-20261216.img",
+  "primary_version_unchanged": "R11.1",
+  "image_filename": "DEXP-S31-performance-r12-8-20261217.img",
+  "output_sha256": "8c298b167a491e80946dc96a4117d0a1faf097804039a2dfcfd5e822f04ab3e9",
+  "size": 238175132,
+  "software_version": "21'06'02 - R12.8",
+  "version_stamp": {
+    "path": "RESOURCE/BID/BMP0.BIN",
+    "record": "0x458",
+    "offset": 87405787,
+    "size": 255374,
+    "version": "21'06'02 - R12.8",
+    "suffix": " - R12.8",
+    "rect": [
+      264,
+      108,
+      280,
+      124
+    ],
+    "changed_pixels": 92,
+    "original_record_sha256": "41167345c8fc0e9adf1efe57cdcb5fc17afec961ee9d43685e388ea5de8d6c2b",
+    "updated_record_sha256": "3ffd24f14a0c42b2fc7413b583d60695debdcd0abe594af91bfec067163d7e77"
+  },
+  "library_entry": "Библиотека",
+  "changed_files": [
+    "SYSTEM/BASE.RKW",
+    "SYSTEM/SLEEP.BIN",
+    "SYSTEM00/BASE.RKW",
+    "SYSTEM00/SLEEP.BIN",
+    "RESOURCE/BID/BMP0.BIN"
+  ],
+  "unchanged_files": 356,
+  "added_files": [],
+  "boot_prefix_unchanged": true,
+  "filesystem_layout_unchanged": true,
+  "sleep_modules_unchanged": false,
+  "sleep_policy_unchanged": true,
+  "frequency_policy_unchanged": true,
+  "files": {
+    "SYSTEM/BASE.RKW": {
+      "sha256": "bb97cd6dafca0e5a6deac9d10ec147b050436820212195f9e87c7e02285c85d0",
+      "size": 4272428
+    },
+    "SYSTEM/SLEEP.BIN": {
+      "sha256": "dce8952da09c39d58dbadd6f763b738933fb94379ba7de8d14cddb205151cf05",
+      "size": 88256
+    },
+    "SYSTEM00/BASE.RKW": {
+      "sha256": "b408c443f57542b78adc87fc82459a0cccd76ecf1f1cf450e45c53d0151fd272",
+      "size": 4273516
+    },
+    "SYSTEM00/SLEEP.BIN": {
+      "sha256": "1aed1fe44696f905a8c1aa685497e397bec0e095fe7f01e7db95df7a8144ca2d",
+      "size": 88256
+    },
+    "RESOURCE/BID/BMP0.BIN": {
+      "sha256": "3477470176ab824f27026ac9086a723cd60675718801c368e6dfdc54721c2753",
+      "size": 95829694
+    }
+  },
+  "changes": [
+    "Cache repeated author/genre rows before sorting",
+    "Read FB2 metadata in two stages (4 KiB, then up to 128 KiB)",
+    "Use an in-place 8-bit black text compositor in CRengine"
+  ],
+  "verification": {
+    "passed": true,
+    "hardware_tested": false,
+    "files": {
+      "SYSTEM": "bb97cd6dafca0e5a6deac9d10ec147b050436820212195f9e87c7e02285c85d0",
+      "SYSTEM00": "b408c443f57542b78adc87fc82459a0cccd76ecf1f1cf450e45c53d0151fd272"
+    },
+    "modules": {
+      "SYSTEM": "dce8952da09c39d58dbadd6f763b738933fb94379ba7de8d14cddb205151cf05",
+      "SYSTEM00": "1aed1fe44696f905a8c1aa685497e397bec0e095fe7f01e7db95df7a8144ca2d"
+    },
+    "image_sha256": "8c298b167a491e80946dc96a4117d0a1faf097804039a2dfcfd5e822f04ab3e9",
+    "bitmap": "3477470176ab824f27026ac9086a723cd60675718801c368e6dfdc54721c2753",
+    "test_methods": 198,
+    "legacy_layout_cases": 2148,
+    "regression_suites": 28,
+    "sources": {
+      "aliases.c": "d5f92b06b7aab438e968f9bfe3a6f49ed555423599bfad4d37e93579ca230273",
+      "battery.c": "0ed6a9354d5ec7e6e35ddc81e677df66612cdc4fd45618b8a81b9c5c9b588e6a",
+      "build.py": "3181c6164a34e836e559d45dad33b669493539bdd3169efc009a480c58aa1faa",
+      "catalog.c": "339fb53f89d86d1af80bc9d0b65b8aa1955b0d97d1ffa458d253af1988daa4f3",
+      "compile_ui.py": "08c44bf2780bd71918795a47bfef6373a77633c0ef70a98ce543a56e3a051ec1",
+      "css.c": "703b5362ebe21352d15c9dd1b471ba4a7c4803a49c94496ea1ac080f00628b21",
+      "glyph.py": "5829e629eca227dbeee69ecf827d49db2ed6db01c7d5aea0b5b006ebb0da481f",
+      "light.c": "e501d39b88fd42e696e155314fbf34179e52c4711413245a70ce4b21c2eeeae8",
+      "lists.c": "ca8af926461c523588f14694aeb2c86d191ce54e1caaad5dc6730ac1076a2439",
+      "module.py": "945c1569ab07389282d5aaf9eb084768b7c4e274177e2a49669f4d72fc187003",
+      "native_sleep.py": "55ac4c113a7c5fce60d6c438ffc5f004fa1227db8cdfcb65f176fba58804e9a9",
+      "picker.c": "a443ebb176be4c7dbf7f0723828a2568d7a3336f72c172f442717b5903f10c14",
+      "profile_catalog.py": "599c2b3bdf9b54dbd6d2b530f4fa823dfda30a0d2db5b8dac14579a88113aa45",
+      "reading.c": "ed43941209b2acbbae244b4d0d76aff00d2f4e116f2472a492a1d248764a3571",
+      "regress.py": "13eb87bdf4b4e3a92c5e3388ee113d459aa367b5e254f0e516841e83cc78ab11",
+      "render.c": "f151926f10b540fbda24eff7d87edff2e1d2769639e9692a046511489e5ab38c",
+      "samples.c": "4abd34c4c59e1b948d366c36862949887ee1e5ff76d2f02f77ba8090ebd50d87",
+      "storage.c": "29607e6c7feff091cbe26233b7b4ac96322d11d238aaf41fa113af443e9249fa",
+      "suite.py": "a26c0aba0d94154e6bd0fbb0905fef5dc96ea0324128c53b8b4549f9897e660f",
+      "test_fast_catalog.py": "a5d85be7033cf1ee0ecdfd5658fcfe01def8acc78511af160564995ae104a790",
+      "test_glyph.py": "5130631d5e763912efd62d7ae7ea13388dc36e1c616fc7a5cd556caac90c1949",
+      "ui.c": "ae380855f7fc9766f9fb25df5396f335761871ed93a4922753139bc265d88481",
+      "verify.py": "ea51cdbeb4656035238c4f199f3c96ddc05e876bef907e24f6d8b420dcdcecae",
+      "version_stamp.py": "2b8a35163b0036c5ff45472897182e092b1710ecc819c25888fa8d77d6bfbfc2"
+    },
+    "reports": {
+      "regress.json": "c6162a91cb9bafbefe5d2adf8d1f9af58f827ac32b21483bea8c90579db1063a",
+      "regressions.json": "89d2f069034e017d2ddf673b6d2eeaff9fda2f68230b9489c608d85eb781406e",
+      "clock.json": "31dab1093922c5961b02a8ff8138a7fba78c544cdd978f4f300845683d8a4a58",
+      "compiled.json": "b412c1a4eb55937d9b14f58fd383b491c812f29df09a8e5e7212fd1183b8cc86",
+      "profile.json": "778aca7bda83b8e0b712025e11796a028f05fe02011db44c23a031007157c78e",
+      "fb2-schema-codes.txt": "31969634a420f1469765f9744d72501e0b44b079247f3919f5ce327abddbdb02",
+      "fast-catalog-verification.json": "c1b0d4e4828425a482b89cbc7f7cac32fecddacf869f9524e491529c351fc5df",
+      "glyph-verification.json": "13d622cc04ddf251a25b361eff5c0ed87dae121df8549c4123f1af3c5d357ff9",
+      "preview.png": "5d005685d0b3bf409595f75a0075484b46d114c4c95bc35d985d07b7e4fcc039"
+    }
+  }
+}

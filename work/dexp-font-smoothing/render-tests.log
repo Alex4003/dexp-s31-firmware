@@ -1,0 +1,163 @@
+{
+  "r10": {
+    "sha256": "90bf56b2f2548ab37c123f2f346a4daa2cecf2a408f6f82ea8e578bdbf8bfc45",
+    "ARM_calls": 11,
+    "coverage_values_tested_per_path": 256,
+    "actual_gui_dispatch": "0x60028c08",
+    "pixels_gray_0_black_255_white": {
+      "0x0": {
+        "0": 255,
+        "10": 255,
+        "64": 191,
+        "128": 127,
+        "192": 63,
+        "254": 1,
+        "255": 0
+      },
+      "0xe1": {
+        "0": 255,
+        "10": 255,
+        "64": 143,
+        "128": 63,
+        "192": 15,
+        "254": 0,
+        "255": 0
+      },
+      "0xe3": {
+        "0": 255,
+        "10": 255,
+        "64": 143,
+        "128": 63,
+        "192": 15,
+        "254": 0,
+        "255": 0
+      }
+    },
+    "per_field_tone_64_solid_pixel": 64,
+    "separate_font_context_flags": [
+      "0x200",
+      "0x10200"
+    ],
+    "AA_off_first_context_flags": "0x20200",
+    "second_font_context_unchanged": true,
+    "CRengine_manager_setter": "0x602c9f50",
+    "CRengine_manager_policies": {
+      "0": {
+        "font_sizes": [
+          16,
+          28
+        ],
+        "per_font_callback_values": [
+          1,
+          1
+        ]
+      },
+      "1": {
+        "font_sizes": [
+          16,
+          28
+        ],
+        "per_font_callback_values": [
+          1,
+          0
+        ]
+      },
+      "2": {
+        "font_sizes": [
+          16,
+          28
+        ],
+        "per_font_callback_values": [
+          0,
+          0
+        ]
+      }
+    },
+    "physical_display_tested": false,
+    "fixtures": [
+      "CRengine cache-refresh callbacks",
+      "font size and font-mode callbacks"
+    ]
+  },
+  "r10-1-v2": {
+    "sha256": "5915e39184675da848174f6db70b8cdea9ee2c64c18f260114fd70625635470f",
+    "ARM_calls": 11,
+    "coverage_values_tested_per_path": 256,
+    "actual_gui_dispatch": "0x60028c08",
+    "pixels_gray_0_black_255_white": {
+      "0x0": {
+        "0": 255,
+        "10": 255,
+        "64": 191,
+        "128": 127,
+        "192": 63,
+        "254": 1,
+        "255": 0
+      },
+      "0xe1": {
+        "0": 255,
+        "10": 255,
+        "64": 143,
+        "128": 63,
+        "192": 15,
+        "254": 0,
+        "255": 0
+      },
+      "0xe3": {
+        "0": 255,
+        "10": 255,
+        "64": 143,
+        "128": 63,
+        "192": 15,
+        "254": 0,
+        "255": 0
+      }
+    },
+    "per_field_tone_64_solid_pixel": 64,
+    "separate_font_context_flags": [
+      "0x200",
+      "0x10200"
+    ],
+    "AA_off_first_context_flags": "0x20200",
+    "second_font_context_unchanged": true,
+    "CRengine_manager_setter": "0x602c9f50",
+    "CRengine_manager_policies": {
+      "0": {
+        "font_sizes": [
+          16,
+          28
+        ],
+        "per_font_callback_values": [
+          1,
+          1
+        ]
+      },
+      "1": {
+        "font_sizes": [
+          16,
+          28
+        ],
+        "per_font_callback_values": [
+          1,
+          0
+        ]
+      },
+      "2": {
+        "font_sizes": [
+          16,
+          28
+        ],
+        "per_font_callback_values": [
+          0,
+          0
+        ]
+      }
+    },
+    "physical_display_tested": false,
+    "fixtures": [
+      "CRengine cache-refresh callbacks",
+      "font size and font-mode callbacks"
+    ]
+  }
+}
+OK

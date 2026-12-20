@@ -1,0 +1,82 @@
+test_allocation_failure (test_storage.Quantities.test_allocation_failure) ... ok
+test_before_and_after (test_storage.Quantities.test_before_and_after) ... ok
+test_non_russian_dispatch (test_storage.Quantities.test_non_russian_dispatch) ... ok
+test_rounding_and_large_cards (test_storage.Quantities.test_rounding_and_large_cards) ... ok
+test_one_exit_and_unchanged_headers (test_info_screen.InfoScreen.test_one_exit_and_unchanged_headers) ... ok
+test_storage_fields (test_info_screen.InfoScreen.test_storage_fields) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 11.009s
+
+OK
+SYSTEM executing embedded clock policy
+SYSTEM00 executing embedded clock policy
+test_01_linked_sites_and_touch_entries (test_adaptive.AdaptiveFirmware.test_01_linked_sites_and_touch_entries) ... ok
+test_02_menu_and_page_frames (test_adaptive.AdaptiveFirmware.test_02_menu_and_page_frames) ... ok
+test_03_idle_and_power_owners (test_adaptive.AdaptiveFirmware.test_03_idle_and_power_owners) ... ok
+test_04_controls_repeated_idle_and_wallpaper (test_adaptive.AdaptiveFirmware.test_04_controls_repeated_idle_and_wallpaper) ... ok
+test_05_boot_and_late_mode_with_and_without_irq (test_adaptive.AdaptiveFirmware.test_05_boot_and_late_mode_with_and_without_irq) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 45.651s
+
+OK
+
+test_cached_samples_and_deadline (test_telemetry.Diagnostics.test_cached_samples_and_deadline) ... ok
+test_full_line_native_printf_ascii_utf16 (test_telemetry.Diagnostics.test_full_line_native_printf_ascii_utf16) ... ok
+test_manual_and_auto_after_frequency_veto (test_telemetry.Diagnostics.test_manual_and_auto_after_frequency_veto) ... ok
+test_midnight_and_one_shot (test_telemetry.Diagnostics.test_midnight_and_one_shot) ... ok
+test_no_screen_or_skipped_stop (test_telemetry.Diagnostics.test_no_screen_or_skipped_stop) ... ok
+test_overnight_without_shutdown (test_telemetry.Diagnostics.test_overnight_without_shutdown) ... ok
+test_same_timer_different_return (test_telemetry.Diagnostics.test_same_timer_different_return) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 5.547s
+
+OK
+
+test_all_gpio_keys_and_no_extra_repeats (test_wake_keys.WakeKeys.test_all_gpio_keys_and_no_extra_repeats) ... ok
+test_first_key_and_interval_for_all_phases (test_wake_keys.WakeKeys.test_first_key_and_interval_for_all_phases) ... ok
+test_irq_alone_does_not_forge_an_event (test_wake_keys.WakeKeys.test_irq_alone_does_not_forge_an_event) ... ok
+test_native_initial_and_periodic_scans (test_wake_keys.WakeKeys.test_native_initial_and_periodic_scans) ... ok
+test_repeat_and_poweroff_timing_from_first_sample (test_wake_keys.WakeKeys.test_repeat_and_poweroff_timing_from_first_sample) ... ok
+test_scanner_matches_stock_and_r11 (test_wake_keys.WakeKeys.test_scanner_matches_stock_and_r11) ... ok
+test_stop_mask_and_other_gates_still_suppress_reads (test_wake_keys.WakeKeys.test_stop_mask_and_other_gates_still_suppress_reads) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 24.871s
+
+OK
+
+test_all_temporary_vetoes_manual_and_auto (test_retry.Retry.test_all_temporary_vetoes_manual_and_auto) ... ok
+test_existing_rtc_deadline_does_not_restart (test_retry.Retry.test_existing_rtc_deadline_does_not_restart) ... ok
+test_native_pmu_release_does_not_need_gui_enable_all (test_retry.Retry.test_native_pmu_release_does_not_need_gui_enable_all) ... ok
+test_no_reset_of_active_auto_poweroff_node (test_retry.Retry.test_no_reset_of_active_auto_poweroff_node) ... ok
+test_no_window_or_low_power_does_not_rearm (test_retry.Retry.test_no_window_or_low_power_does_not_rearm) ... ok
+test_patch_guards (test_retry.Retry.test_patch_guards) ... ok
+test_persistent_frequency_veto_with_auto_poweroff_disabled (test_retry.Retry.test_persistent_frequency_veto_with_auto_poweroff_disabled) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 36.787s
+
+OK
+
+test_01_reproduce_manual_minute_and_fix (test_sleep_policy.FinalSleepTests.test_01_reproduce_manual_minute_and_fix) ... ok
+test_02_battery_boundaries_unchanged (test_sleep_policy.FinalSleepTests.test_02_battery_boundaries_unchanged) ... ok
+test_03_autosleep_without_window_preserved (test_sleep_policy.FinalSleepTests.test_03_autosleep_without_window_preserved) ... ok
+test_04_open_window_does_not_schedule_display_again (test_sleep_policy.FinalSleepTests.test_04_open_window_does_not_schedule_display_again) ... ok
+test_05_midnight_and_autopoweroff_delivery (test_sleep_policy.FinalSleepTests.test_05_midnight_and_autopoweroff_delivery) ... ok
+test_06_background_wake_keeps_absolute_poweroff (test_sleep_policy.FinalSleepTests.test_06_background_wake_keeps_absolute_poweroff) ... ok
+test_07_old_rtc_interrupt_modes_replaced (test_sleep_policy.FinalSleepTests.test_07_old_rtc_interrupt_modes_replaced) ... ok
+test_08_seconds_countdown_bounds (test_sleep_policy.FinalSleepTests.test_08_seconds_countdown_bounds) ... ok
+test_09_one_second_idle_callback_and_real_resume (test_sleep_policy.FinalSleepTests.test_09_one_second_idle_callback_and_real_resume) ... ok
+test_10_patch_guards_and_hardware_paths_unchanged (test_sleep_policy.FinalSleepTests.test_10_patch_guards_and_hardware_paths_unchanged) ... ok
+test_11_active_mode_zero_without_window_matches_stock (test_sleep_policy.FinalSleepTests.test_11_active_mode_zero_without_window_matches_stock) ... ok
+test_12_real_main_menu_focus_is_active_mode_zero (test_sleep_policy.FinalSleepTests.test_12_real_main_menu_focus_is_active_mode_zero) ... ok
+test_13_reproduce_v1_active_menu_regression_and_window_gate (test_sleep_policy.FinalSleepTests.test_13_reproduce_v1_active_menu_regression_and_window_gate) ... ok
+test_14_native_auto_sleep_creates_and_requests_paint_before_stopping (test_sleep_policy.FinalSleepTests.test_14_native_auto_sleep_creates_and_requests_paint_before_stopping) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 111.049s
+
+OK

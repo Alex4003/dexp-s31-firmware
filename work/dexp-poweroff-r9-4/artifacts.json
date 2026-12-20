@@ -1,0 +1,113 @@
+{
+  "image_filename": "DEXP-S31-poweroff-picker-r9-4-20261204.img",
+  "output_sha256": "d729b04cc3802aa7cb15824eb48da7daba3516dfe8d76e1541e3ea2cdc1167c0",
+  "size": 238175132,
+  "base_image": ".\\work\\menu-editor\\builds\\sleep-picker-r9-3-20261204\\DEXP-S31-sleep-picker-r9-3-20261204.img",
+  "base_sha256": "e18032848d8c8b4d89a07cdd968bd73f7e8ff51b152a0b9355061dccd8a467fb",
+  "base_boot_and_sleep_hardware_confirmed": true,
+  "hardware_tested": false,
+  "files": {
+    "SYSTEM/BASE.RKW": {
+      "sha256": "6d90894a9aa9c4aeec4320e434aeffd3c45f92cf6b6ec6101ae6e03c7ac7948d",
+      "size": 4272428
+    },
+    "SYSTEM/SLEEP.BIN": {
+      "sha256": "3c077703bbe5704c94676710379ff0fcaafe76927004f0fd690a73813a8df361",
+      "size": 8252
+    },
+    "SYSTEM00/BASE.RKW": {
+      "sha256": "949ddc520c5a7e8f804e96f4c0189d4b5b7ffc6bbd956b75b1da29fdd4c9bb9a",
+      "size": 4273516
+    },
+    "SYSTEM00/SLEEP.BIN": {
+      "sha256": "97c7d4f6130a402a925c886ccd1234e8d2e16f8d5d2b0ac68e521f0963c7e943",
+      "size": 8252
+    }
+  },
+  "added_files": [],
+  "unchanged_files": 357,
+  "boot_prefix_unchanged": true,
+  "bitmaps_and_fonts_identical_to_r9_3": true,
+  "no_new_boot_hooks": true,
+  "no_configuration_io_during_boot": true,
+  "picker_load_trigger": "explicit sleep/poweroff menu or native shutdown creation only",
+  "frame": "native rectangle fill 680x68 at x=32, rowY-14, border=3",
+  "normal_font": 26,
+  "selected_font": 29,
+  "setting": "Опции → Картинка сна → Выбрать файл",
+  "formats": [
+    "BMP 758x1024 8-bit BI_RGB"
+  ],
+  "settings": [
+    "SLEEP.SET",
+    "SLEEP.PTH",
+    "POWEROFF.SET",
+    "POWEROFF.PTH"
+  ],
+  "poweroff_verification": {
+    "cpu": "ARM926EJ-S",
+    "methods": 4,
+    "native_bitmap_and_damage_executed": true,
+    "native_refresh_gate_executed": true,
+    "late_io_rejected": true,
+    "hardware_tested": false,
+    "files": {
+      "SYSTEM": "6d90894a9aa9c4aeec4320e434aeffd3c45f92cf6b6ec6101ae6e03c7ac7948d",
+      "SYSTEM00": "949ddc520c5a7e8f804e96f4c0189d4b5b7ffc6bbd956b75b1da29fdd4c9bb9a"
+    }
+  },
+  "poweroff_menu_verification": {
+    "methods": 3,
+    "decoder_fixture_only": true,
+    "native_event_dispatcher": true,
+    "files": {
+      "SYSTEM": "6d90894a9aa9c4aeec4320e434aeffd3c45f92cf6b6ec6101ae6e03c7ac7948d",
+      "SYSTEM00": "949ddc520c5a7e8f804e96f4c0189d4b5b7ffc6bbd956b75b1da29fdd4c9bb9a"
+    }
+  },
+  "poweroff_native_bitmap": true,
+  "poweroff_setting": "Опции → Картинка выключения → Выбрать файл",
+  "poweroff_default": "stock",
+  "menu_choices": [
+    "По умолчанию",
+    "Выбрать файл"
+  ],
+  "current_path_footer": true,
+  "native_rename_api_removed": true,
+  "final_destination_readback": true,
+  "persistence_verification": {
+    "methods": 3,
+    "actual_native_file_wrappers": true,
+    "final_destination_readback": true,
+    "files": {
+      "SYSTEM": "6d90894a9aa9c4aeec4320e434aeffd3c45f92cf6b6ec6101ae6e03c7ac7948d",
+      "SYSTEM00": "949ddc520c5a7e8f804e96f4c0189d4b5b7ffc6bbd956b75b1da29fdd4c9bb9a"
+    }
+  },
+  "backward_compatible_default": "Screens/sleep.bmp on D/E if SLEEP.PTH is absent",
+  "picker_verification": {
+    "cpu": "ARM926EJ-S",
+    "methods": 14,
+    "physical_device_tested": false,
+    "arm_invocations": 175,
+    "files": {
+      "SYSTEM": "6d90894a9aa9c4aeec4320e434aeffd3c45f92cf6b6ec6101ae6e03c7ac7948d",
+      "SYSTEM00": "949ddc520c5a7e8f804e96f4c0189d4b5b7ffc6bbd956b75b1da29fdd4c9bb9a"
+    }
+  },
+  "redraw_verification": {
+    "cpu": "ARM926EJ-S",
+    "methods": 4,
+    "r9_failure_reproduced": true,
+    "native_fill_and_dirty_bounds_executed": true,
+    "full_frame_comparisons": true,
+    "bitmap_source": "R9",
+    "font_source": "R9 PressStart",
+    "physical_eink_tested": false,
+    "files": {
+      "SYSTEM": "6d90894a9aa9c4aeec4320e434aeffd3c45f92cf6b6ec6101ae6e03c7ac7948d",
+      "SYSTEM00": "949ddc520c5a7e8f804e96f4c0189d4b5b7ffc6bbd956b75b1da29fdd4c9bb9a"
+    }
+  },
+  "regression_cases": 2148
+}

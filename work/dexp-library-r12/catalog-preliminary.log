@@ -1,0 +1,6 @@
+test_01_menu_groups_and_native_book_open (__main__.CatalogTests.test_01_menu_groups_and_native_book_open) ... ok
+test_02_folders_back_and_pages (__main__.CatalogTests.test_02_folders_back_and_pages) ... ok
+test_03_metadata_encodings_entities_namespace_and_source_author (__main__.CatalogTests.test_03_metadata_encodings_entities_namespace_and_source_author) ... ok
+test_04_native_info_path_and_card_fallback (__main__.CatalogTests.test_04_native_info_path_and_card_fallback) ... ERROR
+test_05_cancel_destroy_queued_timer_and_no_paint_io (__main__.CatalogTests.test_05_cancel_destroy_queued_timer_and_no_paint_io) ... ok
+test_06_cache_cold_boot_two_generations_corruption_and_failure (__main__.CatalogTests.test_06_cache_cold_boot_two_generations_corruption_and_failure) ... ok

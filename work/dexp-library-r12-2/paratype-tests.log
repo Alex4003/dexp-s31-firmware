@@ -1,0 +1,12 @@
+test_alias_metadata_is_role_specific_and_restored_on_common_destroy (__main__.ParatypeTests.test_alias_metadata_is_role_specific_and_restored_on_common_destroy) ... ok
+test_all_three_actual_files_assign_to_each_of_four_roles (__main__.ParatypeTests.test_all_three_actual_files_assign_to_each_of_four_roles) ... ok
+test_missing_preview_allocation_does_not_undo_saved_font (__main__.ParatypeTests.test_missing_preview_allocation_does_not_undo_saved_font) ... ok
+test_plain_ui_passthrough_and_alias_allocation_failure (__main__.ParatypeTests.test_plain_ui_passthrough_and_alias_allocation_failure) ... ok
+test_preview_bitmap_resource_uses_native_damage_pipeline (__main__.ParatypeTests.test_preview_bitmap_resource_uses_native_damage_pipeline) ... ok
+test_real_native_registration_keeps_manual_files_and_role_weights (__main__.ParatypeTests.test_real_native_registration_keeps_manual_files_and_role_weights) ... ok
+test_samples_are_actual_shapes_cached_and_release_without_ui_reload (__main__.ParatypeTests.test_samples_are_actual_shapes_cached_and_release_without_ui_reload) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 84.355s
+
+OK

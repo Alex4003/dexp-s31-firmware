@@ -1,0 +1,23 @@
+{
+  "variants": {
+    "SYSTEM": {
+      "sha256": "8349d45884d871a72c66a93dd5d8e6ba62adaffd6236515431c65df7c45c67c6",
+      "arm_execution_cases": 1017,
+      "crc": true,
+      "key_actions_and_paint_tables_unchanged": true
+    },
+    "SYSTEM00": {
+      "sha256": "2da33a74d9583dd02cf4ee8b609418b48f55c39b7c0ab180f3e40285a3531494",
+      "arm_execution_cases": 1017,
+      "crc": true,
+      "key_actions_and_paint_tables_unchanged": true
+    }
+  },
+  "runtime_tested": false,
+  "date": "DD.MM.YYYY",
+  "bitmap_sha256": "0fcc5be453b0187a48b2e7cff9e038cc870d33a935883288c23415ed9b1232c9",
+  "reskinned_resources": 233,
+  "native_bitmaps_compared": 104,
+  "rkr_header_and_all_records_valid": true,
+  "output_sha256": "dd7ae20f670918c4067a84544050100baef6153c0433551baf3e70ba96eec919"
+}

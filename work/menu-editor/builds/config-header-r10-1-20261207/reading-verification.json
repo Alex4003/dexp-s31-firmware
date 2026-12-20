@@ -1,0 +1,13 @@
+{
+  "methods": 9,
+  "cpu": "ARM926EJ-S",
+  "native_descriptor_constructor_and_free": true,
+  "native_cpp_copy": true,
+  "native_file_wrappers": true,
+  "freetype_face_parser_fixture": true,
+  "physical_device_tested": false,
+  "files": {
+    "SYSTEM": "59f25946badcf8260fba406bf493d790dbc3b27115797dd419355002148beb8e",
+    "SYSTEM00": "afd350c0fdd171e7a1e30b4f76db5af89ad2496bb6d48e1f091a6327e564db54"
+  }
+}

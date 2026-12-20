@@ -1,0 +1,179 @@
+{
+  "status": "PLAN ONLY: graphics and input handling must be synchronized before building firmware",
+  "requested_menu": [
+    "История",
+    "Книги",
+    "Поиск книг",
+    "Файлы",
+    "Опции"
+  ],
+  "string_changes_required": false,
+  "variants": {
+    "SYSTEM": {
+      "source_sha256": "951ab3cd255ca6054f6ca1c87ce61cbe9c8372837848030c6f86ff351d7c2a0d",
+      "candidate_sha256": "96dd6660cdd04539f751cb4aa44b2f6816f30443418429306fe1c1512b04c713",
+      "changes": [
+        {
+          "offset": "0x43b0c",
+          "before": "08",
+          "after": "05"
+        },
+        {
+          "offset": "0x34d7ec",
+          "before": "03",
+          "after": "fe"
+        },
+        {
+          "offset": "0x34d7ed",
+          "before": "b2",
+          "after": "b1"
+        },
+        {
+          "offset": "0x34d7f4",
+          "before": "14",
+          "after": "31"
+        },
+        {
+          "offset": "0x34d7f5",
+          "before": "a3",
+          "after": "a0"
+        },
+        {
+          "offset": "0x34d7f8",
+          "before": "02",
+          "after": "05"
+        },
+        {
+          "offset": "0x413124",
+          "before": "7d",
+          "after": "f0"
+        },
+        {
+          "offset": "0x413125",
+          "before": "30",
+          "after": "cb"
+        },
+        {
+          "offset": "0x413126",
+          "before": "14",
+          "after": "29"
+        },
+        {
+          "offset": "0x413127",
+          "before": "87",
+          "after": "a5"
+        },
+        {
+          "offset": "0x413128",
+          "before": "02",
+          "after": "a8"
+        },
+        {
+          "offset": "0x413129",
+          "before": "46",
+          "after": "44"
+        },
+        {
+          "offset": "0x41312a",
+          "before": "42",
+          "after": "b8"
+        },
+        {
+          "offset": "0x41312b",
+          "before": "35",
+          "after": "2f"
+        }
+      ],
+      "result_actions": [
+        0,
+        1,
+        10,
+        3,
+        5
+      ]
+    },
+    "SYSTEM00": {
+      "source_sha256": "8f9b6092372fd234766241c5cbcdc4ee95b6bc4286ff8fde5f53ca965df05a8a",
+      "candidate_sha256": "6d278bc81c16d8699e61febe0c2148e3dda9ebddc8fb7ea52af9d6fd5ff51bcb",
+      "changes": [
+        {
+          "offset": "0x43af0",
+          "before": "08",
+          "after": "05"
+        },
+        {
+          "offset": "0x34da40",
+          "before": "03",
+          "after": "fe"
+        },
+        {
+          "offset": "0x34da41",
+          "before": "b2",
+          "after": "b1"
+        },
+        {
+          "offset": "0x34da48",
+          "before": "14",
+          "after": "31"
+        },
+        {
+          "offset": "0x34da49",
+          "before": "a3",
+          "after": "a0"
+        },
+        {
+          "offset": "0x34da4c",
+          "before": "02",
+          "after": "05"
+        },
+        {
+          "offset": "0x413564",
+          "before": "fc",
+          "after": "6d"
+        },
+        {
+          "offset": "0x413565",
+          "before": "5d",
+          "after": "7f"
+        },
+        {
+          "offset": "0x413566",
+          "before": "39",
+          "after": "50"
+        },
+        {
+          "offset": "0x413567",
+          "before": "c7",
+          "after": "44"
+        },
+        {
+          "offset": "0x413568",
+          "before": "a7",
+          "after": "43"
+        },
+        {
+          "offset": "0x413569",
+          "before": "67",
+          "after": "f5"
+        },
+        {
+          "offset": "0x41356a",
+          "before": "f7",
+          "after": "5a"
+        },
+        {
+          "offset": "0x41356b",
+          "before": "d9",
+          "after": "b0"
+        }
+      ],
+      "result_actions": [
+        0,
+        1,
+        10,
+        3,
+        5
+      ]
+    }
+  }
+}

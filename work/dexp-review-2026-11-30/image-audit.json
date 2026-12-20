@@ -1,0 +1,1242 @@
+[
+  {
+    "file": "work\\dexp-menu-test-v1\\output\\Dexp_S31_v21.06.02_main-menu-test-v1.img",
+    "sha256": "02fefbdcc61485fed36a15901e8ded5ca85bfc745dd583de350fe8648138bb70",
+    "md5_ok": true,
+    "boot_unchanged": true,
+    "fat_errors": [],
+    "changed_files": [
+      "RESOURCE/BID/BMP0.BIN",
+      "SYSTEM/BASE.RKW",
+      "SYSTEM00/BASE.RKW"
+    ],
+    "rkw": {
+      "SYSTEM": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            0,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            455,
+            41746,
+            3
+          ],
+          [
+            45566,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "0008a0e14008a0e1"
+      },
+      "SYSTEM00": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            0,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            455,
+            41746,
+            3
+          ],
+          [
+            45566,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "0008a0e14008a0e1"
+      }
+    },
+    "resources": {
+      "RESOURCE/BID/BMP0.BIN": {
+        "size": 81059732,
+        "declared_at_14": 81059724,
+        "footer": "28000000524b5253",
+        "frame": {
+          "size": 1694,
+          "offset": 69388260,
+          "dimensions": [
+            280,
+            6
+          ]
+        },
+        "declared_at_44": 81052300
+      },
+      "RESOURCE/SID/STRINGID.BIN": {
+        "size": 556040,
+        "declared_at_14": 556032,
+        "footer": "28000000524b5253"
+      }
+    },
+    "fat_observation": "FAT copies differ; original source also differs (second FAT zeroed). Not classified as a new defect."
+  },
+  {
+    "file": "work\\flipper-reader-concept\\output\\Dexp_S31_probe-1.img",
+    "sha256": "53c09249213d9420a0db6da6b33ecc36d87d1b562d568cc2ba41285df60a603f",
+    "md5_ok": true,
+    "boot_unchanged": true,
+    "fat_errors": [],
+    "changed_files": [
+      "RESOURCE/BID/BMP0.BIN",
+      "SYSTEM/BASE.RKW",
+      "SYSTEM00/BASE.RKW"
+    ],
+    "rkw": {
+      "SYSTEM": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            60,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            370,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            425,
+            41746,
+            3
+          ],
+          [
+            45512,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "0008a0e14008a0e1"
+      },
+      "SYSTEM00": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            60,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            370,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            425,
+            41746,
+            3
+          ],
+          [
+            45512,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "0008a0e14008a0e1"
+      }
+    },
+    "resources": {
+      "RESOURCE/BID/BMP0.BIN": {
+        "size": 81059732,
+        "declared_at_14": 81059724,
+        "footer": "28000000524b5253",
+        "frame": {
+          "size": 1694,
+          "offset": 69388260,
+          "dimensions": [
+            280,
+            6
+          ]
+        },
+        "declared_at_44": 81052300
+      },
+      "RESOURCE/SID/STRINGID.BIN": {
+        "size": 556040,
+        "declared_at_14": 556032,
+        "footer": "28000000524b5253"
+      }
+    },
+    "fat_observation": "FAT copies differ; original source also differs (second FAT zeroed). Not classified as a new defect."
+  },
+  {
+    "file": "work\\flipper-reader-concept\\output\\Dexp_S31_v21.06.02_concept-v1.img",
+    "sha256": "e0c9bf39f036272034bf7217d9bad41e6194fb7152da5e80868e081b902e4f00",
+    "md5_ok": true,
+    "boot_unchanged": true,
+    "fat_errors": [],
+    "changed_files": [
+      "RESOURCE/BID/BMP0.BIN",
+      "SYSTEM/BASE.RKW",
+      "SYSTEM00/BASE.RKW"
+    ],
+    "rkw": {
+      "SYSTEM": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            0,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            455,
+            41746,
+            3
+          ],
+          [
+            45566,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "0008a0e14008a0e1"
+      },
+      "SYSTEM00": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            0,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            455,
+            41746,
+            3
+          ],
+          [
+            45566,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "0008a0e14008a0e1"
+      }
+    },
+    "resources": {
+      "RESOURCE/BID/BMP0.BIN": {
+        "size": 81059732,
+        "declared_at_14": 81059724,
+        "footer": "28000000524b5253",
+        "frame": {
+          "size": 1694,
+          "offset": 69388260,
+          "dimensions": [
+            280,
+            6
+          ]
+        },
+        "declared_at_44": 81052300
+      },
+      "RESOURCE/SID/STRINGID.BIN": {
+        "size": 556040,
+        "declared_at_14": 556032,
+        "footer": "28000000524b5253"
+      }
+    },
+    "fat_observation": "FAT copies differ; original source also differs (second FAT zeroed). Not classified as a new defect."
+  },
+  {
+    "file": "work\\flipper-reader-concept\\output\\Dexp_S31_v21.06.02_concept-v4.img",
+    "sha256": "ae1b075d01fce6cc28dc5eae8cede41ea87be2fe241cc6515d0a4dd6c432b008",
+    "md5_ok": true,
+    "boot_unchanged": true,
+    "fat_errors": [],
+    "changed_files": [
+      "RESOURCE/BID/BMP0.BIN",
+      "SYSTEM/BASE.RKW",
+      "SYSTEM00/BASE.RKW"
+    ],
+    "rkw": {
+      "SYSTEM": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            0,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            455,
+            41746,
+            3
+          ],
+          [
+            45566,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "5c1041e20000a0e1"
+      },
+      "SYSTEM00": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            0,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            455,
+            41746,
+            3
+          ],
+          [
+            45566,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "5c1041e20000a0e1"
+      }
+    },
+    "resources": {
+      "RESOURCE/BID/BMP0.BIN": {
+        "size": 81114146,
+        "declared_at_14": 81059724,
+        "footer": "0000000000000000",
+        "frame": {
+          "size": 54414,
+          "offset": 81059732,
+          "dimensions": [
+            680,
+            80
+          ]
+        },
+        "declared_at_44": 81052300
+      },
+      "RESOURCE/SID/STRINGID.BIN": {
+        "size": 556040,
+        "declared_at_14": 556032,
+        "footer": "28000000524b5253"
+      }
+    },
+    "fat_observation": "FAT copies differ; original source also differs (second FAT zeroed). Not classified as a new defect."
+  },
+  {
+    "file": "work\\flipper-reader-concept\\output\\Dexp_S31_v21.06.02_concept-v5.img",
+    "sha256": "acb6551486b354ffef419cd441e10e8e3c5e731d367e63c9dd99565e20d9b12c",
+    "md5_ok": true,
+    "boot_unchanged": true,
+    "fat_errors": [],
+    "changed_files": [
+      "RESOURCE/BID/BMP0.BIN",
+      "SYSTEM/BASE.RKW",
+      "SYSTEM00/BASE.RKW"
+    ],
+    "rkw": {
+      "SYSTEM": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            0,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            455,
+            41746,
+            3
+          ],
+          [
+            45566,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "5c1041e20000a0e1"
+      },
+      "SYSTEM00": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            0,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            455,
+            41746,
+            3
+          ],
+          [
+            45566,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "5c1041e20000a0e1"
+      }
+    },
+    "resources": {
+      "RESOURCE/BID/BMP0.BIN": {
+        "size": 81114146,
+        "declared_at_14": 81059724,
+        "footer": "0000000000000000",
+        "frame": {
+          "size": 54414,
+          "offset": 81059732,
+          "dimensions": [
+            680,
+            80
+          ]
+        },
+        "declared_at_44": 81052300
+      },
+      "RESOURCE/SID/STRINGID.BIN": {
+        "size": 556040,
+        "declared_at_14": 556032,
+        "footer": "28000000524b5253"
+      }
+    },
+    "fat_observation": "FAT copies differ; original source also differs (second FAT zeroed). Not classified as a new defect."
+  },
+  {
+    "file": "work\\flipper-reader-concept\\output\\Dexp_S31_v21.06.02_concept-v6.img",
+    "sha256": "aac910cd13e637b9176384610e7dbf5bb6051373a52311db1c5c6edf57974a1e",
+    "md5_ok": true,
+    "boot_unchanged": true,
+    "fat_errors": [],
+    "changed_files": [
+      "RESOURCE/BID/BMP0.BIN",
+      "SYSTEM/BASE.RKW",
+      "SYSTEM00/BASE.RKW"
+    ],
+    "rkw": {
+      "SYSTEM": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            0,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            455,
+            41746,
+            3
+          ],
+          [
+            45566,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "541041e20000a0e1"
+      },
+      "SYSTEM00": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            0,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            455,
+            41746,
+            3
+          ],
+          [
+            45566,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "541041e20000a0e1"
+      }
+    },
+    "resources": {
+      "RESOURCE/BID/BMP0.BIN": {
+        "size": 81103266,
+        "declared_at_14": 81059724,
+        "footer": "0000000000000000",
+        "frame": {
+          "size": 43534,
+          "offset": 81059732,
+          "dimensions": [
+            680,
+            64
+          ]
+        },
+        "declared_at_44": 81052300
+      },
+      "RESOURCE/SID/STRINGID.BIN": {
+        "size": 556040,
+        "declared_at_14": 556032,
+        "footer": "28000000524b5253"
+      }
+    },
+    "fat_observation": "FAT copies differ; original source also differs (second FAT zeroed). Not classified as a new defect."
+  },
+  {
+    "file": "work\\flipper-reader-concept\\output\\Dexp_S31_v21.06.02_concept-v7.img",
+    "sha256": "53870495b75fdaafc9e1528b7b094ecc9dcea2b48862f144edbbe96f7ef67af1",
+    "md5_ok": true,
+    "boot_unchanged": true,
+    "fat_errors": [],
+    "changed_files": [
+      "RESOURCE/BID/BMP0.BIN",
+      "SYSTEM/BASE.RKW",
+      "SYSTEM00/BASE.RKW"
+    ],
+    "rkw": {
+      "SYSTEM": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            0,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            455,
+            41746,
+            3
+          ],
+          [
+            45566,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "4c1041e20000a0e1"
+      },
+      "SYSTEM00": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            0,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            0,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            0,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            0,
+            455,
+            41746,
+            3
+          ],
+          [
+            45566,
+            0,
+            570,
+            41009,
+            5
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "4c1041e20000a0e1"
+      }
+    },
+    "resources": {
+      "RESOURCE/BID/BMP0.BIN": {
+        "size": 81105986,
+        "declared_at_14": 81059724,
+        "footer": "0000000000000000",
+        "frame": {
+          "size": 46254,
+          "offset": 81059732,
+          "dimensions": [
+            680,
+            68
+          ]
+        },
+        "declared_at_44": 81052300
+      },
+      "RESOURCE/SID/STRINGID.BIN": {
+        "size": 556040,
+        "declared_at_14": 556032,
+        "footer": "28000000524b5253"
+      }
+    },
+    "fat_observation": "FAT copies differ; original source also differs (second FAT zeroed). Not classified as a new defect."
+  },
+  {
+    "file": "work\\flipper-reader-concept\\test-fontswap-grow.img",
+    "sha256": "11de94f7a1f5c75ae06f48b4097db09d1f366b437027dae7498a9ddaa852b10c",
+    "md5_ok": true,
+    "boot_unchanged": true,
+    "fat_errors": [],
+    "changed_files": [
+      "FONT/VERDANA.TTF",
+      "RESOURCE/SID/STRINGID.BIN"
+    ],
+    "rkw": {
+      "SYSTEM": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            345,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            345,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            345,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            345,
+            455,
+            41746,
+            3
+          ],
+          [
+            45571,
+            345,
+            570,
+            41748,
+            2
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "0008a0e14008a0e1"
+      },
+      "SYSTEM00": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            345,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            345,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            345,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            345,
+            455,
+            41746,
+            3
+          ],
+          [
+            45571,
+            345,
+            570,
+            41748,
+            2
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "0008a0e14008a0e1"
+      }
+    },
+    "resources": {
+      "RESOURCE/BID/BMP0.BIN": {
+        "size": 81059732,
+        "declared_at_14": 81059724,
+        "footer": "28000000524b5253",
+        "frame": {
+          "size": 1694,
+          "offset": 69388260,
+          "dimensions": [
+            280,
+            6
+          ]
+        },
+        "declared_at_44": 81052300
+      },
+      "RESOURCE/SID/STRINGID.BIN": {
+        "size": 556062,
+        "declared_at_14": 556032,
+        "footer": "6500730074000000"
+      }
+    },
+    "fat_observation": "FAT copies differ; original source also differs (second FAT zeroed). Not classified as a new defect."
+  },
+  {
+    "file": "work\\flipper-reader-concept\\test-fontswap.img",
+    "sha256": "f546048a8e862d90a09694e1cb0f731b4cd4d17539d9eb4faf7e031a4caef476",
+    "md5_ok": true,
+    "boot_unchanged": true,
+    "fat_errors": [],
+    "changed_files": [
+      "FONT/ARIAL.TTF",
+      "RESOURCE/SID/STRINGID.BIN"
+    ],
+    "rkw": {
+      "SYSTEM": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            345,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            345,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            345,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            345,
+            455,
+            41746,
+            3
+          ],
+          [
+            45571,
+            345,
+            570,
+            41748,
+            2
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "0008a0e14008a0e1"
+      },
+      "SYSTEM00": {
+        "crc_ok": true,
+        "rows": [
+          [
+            45554,
+            345,
+            108,
+            41533,
+            0
+          ],
+          [
+            45556,
+            345,
+            224,
+            41743,
+            1
+          ],
+          [
+            45572,
+            345,
+            340,
+            41750,
+            10
+          ],
+          [
+            45566,
+            345,
+            455,
+            41746,
+            3
+          ],
+          [
+            45571,
+            345,
+            570,
+            41748,
+            2
+          ]
+        ],
+        "selection_y": [
+          176,
+          291,
+          406,
+          521,
+          637,
+          752,
+          867,
+          982
+        ],
+        "frame_instructions": "0008a0e14008a0e1"
+      }
+    },
+    "resources": {
+      "RESOURCE/BID/BMP0.BIN": {
+        "size": 81059732,
+        "declared_at_14": 81059724,
+        "footer": "28000000524b5253",
+        "frame": {
+          "size": 1694,
+          "offset": 69388260,
+          "dimensions": [
+            280,
+            6
+          ]
+        },
+        "declared_at_44": 81052300
+      },
+      "RESOURCE/SID/STRINGID.BIN": {
+        "size": 556056,
+        "declared_at_14": 556032,
+        "footer": "6a00650074000000"
+      }
+    },
+    "fat_observation": "FAT copies differ; original source also differs (second FAT zeroed). Not classified as a new defect."
+  }
+]

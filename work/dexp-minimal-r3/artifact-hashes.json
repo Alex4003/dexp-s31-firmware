@@ -1,0 +1,14 @@
+{
+  "work\\menu-editor\\minimal_theme.py": "13039413640b9724f3836882da6b0af637ce6fea44a1a94b18bb8ad23a49d8f5",
+  "work\\menu-editor\\minimal_refinements.py": "e61fd2398b3a4df8e1b98b5ce6c25b93b82aefdacbf4be355081e8f095426837",
+  "work\\menu-editor\\performance_firmware.py": "509e87dd7683d43b93ad8f7c54b709b82fb9ba1743569612d9ff250e4a5f74fe",
+  "work\\menu-editor\\firmware.py": "4f143d440dd67a203ed13ed66b4a1cac8f8a7fa247a932fc0bad00dbc39c3953",
+  "work\\dexp-minimal-r3\\verify_refinements.py": "1ecaea8d3aa9d99c07646cad340fb05311db8728ddd55fde40bf472241f72221",
+  "work\\dexp-minimal-r3\\check_refinements.py": "0b81eee0f1f60033ef43d4802073c899d103244bc136520a932194707c256bcc",
+  "work\\dexp-minimal-r3\\build_refinements.py": "bd6c4867d40acbdaada869129fb30cf99b1cc85024a7cc1b0dd0282db411d660",
+  "work\\dexp-minimal-r3\\verification.json": "cf618977ae9861a4101a7f14ad3b6502ce61a92767e1ffa03b0aa34093f9e235",
+  "work\\dexp-minimal-r3\\unit-tests.json": "dc7c61529c261aea79343899a0f3384d32840c1b15c4256edc3fb815843a703a",
+  "work\\dexp-speed\\patch_speed.py": "bc239933fe4e813fb44715adb3707f54088c1ab1c4d5e05536fe6c56c3ba8c95",
+  "work\\menu-editor\\builds\\minimal-all-screens-r3-20261203\\manifest.json": "3d4161978332f49f16b5148eea27d94d2991793017d36ff29ed1f7d40a27ece4",
+  "work\\menu-editor\\builds\\minimal-all-screens-r3-20261203\\dexp-menu-project-minimal.json": "41f61de190d41010a0d73e24234485bbb84814f4ffe21d47d5b99c7a92c58636"
+}

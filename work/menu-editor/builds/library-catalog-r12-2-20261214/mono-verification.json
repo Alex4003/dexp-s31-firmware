@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "methods": 7,
+  "cpu": "ARM926EJ-S",
+  "arm_invocations": 194,
+  "files": {
+    "SYSTEM": "62e24f019a60425709fa17a12d87be047df1302fa5e33161a329e17bbd2f4e70",
+    "SYSTEM00": "1d571034376b09f6b951111cb606063c428d62271c9b5d4f221b5ddf0b921618"
+  },
+  "modules": {
+    "SYSTEM": "6b3b8074eed37498630dd442585c55709140b9be1a71edd7172b0058fb0fa12b",
+    "SYSTEM00": "ae4bbf406bf78c3c8a162f494e555ae29fa2669422f8abc64d5b4fb744bd0f74"
+  },
+  "native_glyph_function": true,
+  "native_bitmap_convert_and_allocator_wrappers": true,
+  "native_bitmap_done": true,
+  "four_native_gui_rotations": true,
+  "legacy_mono_corruption_reproduced": true,
+  "fixtures": [
+    "SBit raster/cache provider",
+    "FT memory allocation callbacks",
+    "GUI lifecycle and filesystem backend"
+  ],
+  "physical_device_tested": false
+}

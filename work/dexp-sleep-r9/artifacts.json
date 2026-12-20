@@ -1,0 +1,37 @@
+{
+  "image_filename": "DEXP-S31-sleep-only-r9-20261204.img",
+  "output_sha256": "c054a5c1b14f8a6353caf653f8d51d57781f1ba554fe9aa53451013354e5e918",
+  "size": 238175132,
+  "base_image": ".\\work\\menu-editor\\builds\\minimal-r6-1-poweroff-usb-20261204\\DEXP-S31-minimal-r6-1-poweroff-usb-20261204.img",
+  "base_sha256": "c791a6692d3d57c6af49a3809c8fd8896b011f7844bcbd40000bef85e87e269e",
+  "base_hardware_confirmed": true,
+  "hardware_tested": false,
+  "changed_files": {
+    "SYSTEM/BASE.RKW": "04d933a0c3a106a71325f8df7b1faa0630439104b44178ab4c48ef45cca70766",
+    "SYSTEM00/BASE.RKW": "0a155c1f7c90b2598e6a28ad419cb52331e35d665d87566b384058fdf6a65c70"
+  },
+  "unchanged_files": 357,
+  "boot_prefix_unchanged": true,
+  "bitmaps_and_fonts_identical_to_r6_1": true,
+  "no_new_fat_entries": true,
+  "no_custom_module": true,
+  "no_boot_hooks": true,
+  "no_settings_io_during_boot": true,
+  "external_poweroff": false,
+  "setting": "Опции → Картинка сна → Штатная / С диска",
+  "sleep_path": "Screens/sleep.bmp",
+  "settings_path": "SLEEP.SET",
+  "default": "С диска, затем штатная при ошибке BMP",
+  "native_verification": {
+    "cpu": "ARM926EJ-S",
+    "test_methods": 15,
+    "arm_invocations": 156,
+    "hardware_tested": false,
+    "native_dispatcher_and_create_wrapper_executed": true,
+    "files": {
+      "SYSTEM": "04d933a0c3a106a71325f8df7b1faa0630439104b44178ab4c48ef45cca70766",
+      "SYSTEM00": "0a155c1f7c90b2598e6a28ad419cb52331e35d665d87566b384058fdf6a65c70"
+    }
+  },
+  "regression_cases": 2148
+}

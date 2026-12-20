@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "methods": 14,
+  "cpu": "ARM926EJ-S",
+  "hardware_tested": false,
+  "r12_stuck_cursor_reproduced": true,
+  "legacy_reproduction": {
+    "SYSTEM": {
+      "rkw_sha256": "b8ad34534c12f52cbffe69e0f26f8a186f1cdbd4de2196176ceff35b62dd9124",
+      "down_0x0e_at_0": 0,
+      "up_0x16_at_1": 1,
+      "ok_opens_all_books": true,
+      "native_key_api": "bx lr"
+    },
+    "SYSTEM00": {
+      "rkw_sha256": "db81b5a8e4e47fe2ec9689d5ff26b8cb68feaf0f459bf906563435e50e8cf7c1",
+      "down_0x0e_at_0": 0,
+      "up_0x16_at_1": 1,
+      "ok_opens_all_books": true,
+      "native_key_api": "bx lr"
+    }
+  },
+  "native_code_executed": [
+    "GUI event dispatcher",
+    "key pass-through API",
+    "compiled catalogue navigation/scanner/cache/parser",
+    "BookInfo construction"
+  ],
+  "fixtures": [
+    "OS allocation/timers",
+    "filesystem backend",
+    "drawing",
+    "book metadata loader and final engine launch"
+  ],
+  "new_navigation_uses_cursor_assignment": false,
+  "r12_cache_read_by_r12_3_tested": true,
+  "files": {
+    "SYSTEM": "b6fb2f31beb5d919a0820ed4b2e5d3f29889b65b8f392c94d4b22d89f065bc03",
+    "SYSTEM00": "31b9766f61fd0644029f2a52096db5be8ffa7d4957761ffef55ac0d5161d6295"
+  },
+  "modules": {
+    "SYSTEM": "c4e3591f6ba346ffb275738d9fbaa157c1893f272cd05ca4f85cbf18f30dd0e1",
+    "SYSTEM00": "78175499684854e33012dd982e08276ff935221d12c36fd01aca3a8e347203da"
+  }
+}

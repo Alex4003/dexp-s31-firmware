@@ -1,0 +1,9 @@
+{
+  "methods": 3,
+  "decoder_fixture_only": true,
+  "native_event_dispatcher": true,
+  "files": {
+    "SYSTEM": "b6fb2f31beb5d919a0820ed4b2e5d3f29889b65b8f392c94d4b22d89f065bc03",
+    "SYSTEM00": "31b9766f61fd0644029f2a52096db5be8ffa7d4957761ffef55ac0d5161d6295"
+  }
+}

@@ -1,0 +1,8 @@
+test_only_64_pixels_of_final_digit_change (__main__.VersionTests.test_only_64_pixels_of_final_digit_change) ... ok
+test_original_version_and_suffix (__main__.VersionTests.test_original_version_and_suffix) ... ok
+test_reject_already_stamped_input_without_mutation (__main__.VersionTests.test_reject_already_stamped_input_without_mutation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.512s
+
+OK

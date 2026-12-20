@@ -1,0 +1,57 @@
+{
+  "image_filename": "DEXP-S31-sleep-only-r9-1-20261204.img",
+  "output_sha256": "dc9ebb4eb4b84f2b6c6f4998744ee996265ae66384c4c009a9857a7842779de6",
+  "size": 238175132,
+  "base_image": ".\\work\\menu-editor\\builds\\sleep-only-r9-20261204\\DEXP-S31-sleep-only-r9-20261204.img",
+  "base_sha256": "c054a5c1b14f8a6353caf653f8d51d57781f1ba554fe9aa53451013354e5e918",
+  "base_boot_and_sleep_hardware_confirmed": true,
+  "base_menu_rendering_bug_confirmed": true,
+  "hardware_tested": false,
+  "changed_files": {
+    "SYSTEM/BASE.RKW": "03d9eca5a44df48ebf6f7b286ebd81081ca72102f7a8051e666808dc4131f2ea",
+    "SYSTEM00/BASE.RKW": "708d06f5da0647c0ddf29daa7e1374af7597afe0a22404f416ecc42a7f3c9d80"
+  },
+  "unchanged_files": 357,
+  "boot_prefix_unchanged": true,
+  "bitmaps_and_fonts_identical_to_r9": true,
+  "sleep_logic_identical_to_r9": true,
+  "full_background_fill": true,
+  "text_left": 48,
+  "normal_font": 26,
+  "selected_font": 29,
+  "no_new_fat_entries": true,
+  "no_custom_module": true,
+  "no_boot_hooks": true,
+  "no_settings_io_during_boot": true,
+  "external_poweroff": false,
+  "setting": "Опции → Картинка сна → Штатная / С диска",
+  "sleep_path": "Screens/sleep.bmp",
+  "settings_path": "SLEEP.SET",
+  "default": "С диска, затем штатная при ошибке BMP",
+  "native_verification": {
+    "cpu": "ARM926EJ-S",
+    "test_methods": 15,
+    "arm_invocations": 156,
+    "hardware_tested": false,
+    "native_dispatcher_and_create_wrapper_executed": true,
+    "files": {
+      "SYSTEM": "03d9eca5a44df48ebf6f7b286ebd81081ca72102f7a8051e666808dc4131f2ea",
+      "SYSTEM00": "708d06f5da0647c0ddf29daa7e1374af7597afe0a22404f416ecc42a7f3c9d80"
+    }
+  },
+  "redraw_verification": {
+    "cpu": "ARM926EJ-S",
+    "methods": 4,
+    "r9_failure_reproduced": true,
+    "native_fill_and_dirty_bounds_executed": true,
+    "full_frame_comparisons": true,
+    "bitmap_source": "R9",
+    "font_source": "R9 PressStart",
+    "physical_eink_tested": false,
+    "files": {
+      "SYSTEM": "03d9eca5a44df48ebf6f7b286ebd81081ca72102f7a8051e666808dc4131f2ea",
+      "SYSTEM00": "708d06f5da0647c0ddf29daa7e1374af7597afe0a22404f416ecc42a7f3c9d80"
+    }
+  },
+  "regression_cases": 2148
+}

@@ -1,0 +1,2580 @@
+{
+  "schema": 1,
+  "runtime_tested": false,
+  "theme": "minimal",
+  "date_separator": ".",
+  "arm_clock_mhz": 550,
+  "options_layout_applied": {
+    "options_title_0": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_icon_0": [
+      "visible"
+    ],
+    "options_row_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_marker_0": [
+      "visible"
+    ],
+    "options_focus_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_line_0": [
+      "visible"
+    ],
+    "options_icon_1": [
+      "visible"
+    ],
+    "options_row_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_marker_1": [
+      "visible"
+    ],
+    "options_focus_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_line_1": [
+      "visible"
+    ],
+    "options_icon_2": [
+      "visible"
+    ],
+    "options_row_2": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_marker_2": [
+      "visible"
+    ],
+    "options_focus_2": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_line_2": [
+      "visible"
+    ],
+    "options_icon_3": [
+      "visible"
+    ],
+    "options_row_3": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_marker_3": [
+      "visible"
+    ],
+    "options_focus_3": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_line_3": [
+      "visible"
+    ],
+    "options_icon_4": [
+      "visible"
+    ],
+    "options_row_4": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_marker_4": [
+      "visible"
+    ],
+    "options_focus_4": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_line_4": [
+      "visible"
+    ],
+    "options_icon_5": [
+      "visible"
+    ],
+    "options_row_5": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_marker_5": [
+      "visible"
+    ],
+    "options_focus_5": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_line_5": [
+      "visible"
+    ],
+    "options_icon_6": [
+      "visible"
+    ],
+    "options_row_6": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_marker_6": [
+      "visible"
+    ],
+    "options_focus_6": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "options_line_6": [
+      "visible"
+    ],
+    "options_counter": [
+      "font_size",
+      "spacing",
+      "tone",
+      "visible"
+    ],
+    "options_plate_0": [
+      "header_shape",
+      "height",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "power_title_0": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "power_title_1": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "power_icon_0": [
+      "visible"
+    ],
+    "power_row_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "power_marker_0": [
+      "visible"
+    ],
+    "power_focus_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "power_line_0": [
+      "visible"
+    ],
+    "power_icon_1": [
+      "visible"
+    ],
+    "power_row_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "power_marker_1": [
+      "visible"
+    ],
+    "power_focus_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "power_line_1": [
+      "visible"
+    ],
+    "power_counter": [
+      "font_size",
+      "spacing",
+      "tone",
+      "visible"
+    ],
+    "power_plate_0": [
+      "header_shape",
+      "height",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "power_plate_1": [
+      "header_shape",
+      "visible"
+    ],
+    "clock_title_0": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "clock_title_1": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "clock_icon_0": [
+      "visible"
+    ],
+    "clock_row_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "clock_marker_0": [
+      "visible"
+    ],
+    "clock_focus_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "clock_line_0": [
+      "visible"
+    ],
+    "clock_icon_1": [
+      "visible"
+    ],
+    "clock_row_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "clock_marker_1": [
+      "visible"
+    ],
+    "clock_focus_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "clock_line_1": [
+      "visible"
+    ],
+    "clock_counter": [
+      "font_size",
+      "spacing",
+      "tone",
+      "visible"
+    ],
+    "clock_plate_0": [
+      "header_shape",
+      "height",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "clock_plate_1": [
+      "header_shape",
+      "visible"
+    ],
+    "refresh_dialog_title": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "refresh_dialog_icon": [
+      "visible"
+    ],
+    "refresh_choice_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "refresh_focus_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "refresh_checked_0": [
+      "visible"
+    ],
+    "refresh_choice_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "refresh_focus_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "refresh_checked_1": [
+      "visible"
+    ],
+    "refresh_choice_2": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "refresh_focus_2": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "refresh_checked_2": [
+      "visible"
+    ],
+    "refresh_choice_3": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "refresh_focus_3": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "refresh_line_0": [
+      "visible"
+    ],
+    "refresh_line_1": [
+      "visible"
+    ],
+    "refresh_line_2": [
+      "visible"
+    ],
+    "refresh_line_3": [
+      "visible"
+    ],
+    "refresh_dialog": [
+      "fill",
+      "height",
+      "stroke",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "refresh_dialog_plate": [
+      "header_shape",
+      "height",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_dialog_title": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_dialog_icon": [
+      "visible"
+    ],
+    "shutdown_choice_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_focus_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_checked_0": [
+      "visible"
+    ],
+    "shutdown_choice_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_focus_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_checked_1": [
+      "visible"
+    ],
+    "shutdown_choice_2": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_focus_2": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_checked_2": [
+      "visible"
+    ],
+    "shutdown_choice_3": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_focus_3": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_checked_3": [
+      "visible"
+    ],
+    "shutdown_choice_4": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_focus_4": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_checked_4": [
+      "visible"
+    ],
+    "shutdown_line_0": [
+      "visible"
+    ],
+    "shutdown_line_1": [
+      "visible"
+    ],
+    "shutdown_line_2": [
+      "visible"
+    ],
+    "shutdown_dialog": [
+      "fill",
+      "height",
+      "stroke",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "shutdown_dialog_plate": [
+      "header_shape",
+      "height",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_dialog_title": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_dialog_icon": [
+      "visible"
+    ],
+    "economy_choice_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_focus_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_checked_0": [
+      "visible"
+    ],
+    "economy_choice_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_focus_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_checked_1": [
+      "visible"
+    ],
+    "economy_choice_2": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_focus_2": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_checked_2": [
+      "visible"
+    ],
+    "economy_choice_3": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_focus_3": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_checked_3": [
+      "visible"
+    ],
+    "economy_choice_4": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_focus_4": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_checked_4": [
+      "visible"
+    ],
+    "economy_choice_5": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_focus_5": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_checked_5": [
+      "visible"
+    ],
+    "economy_line_0": [
+      "visible"
+    ],
+    "economy_line_1": [
+      "visible"
+    ],
+    "economy_line_2": [
+      "visible"
+    ],
+    "economy_dialog": [
+      "fill",
+      "height",
+      "stroke",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "economy_dialog_plate": [
+      "header_shape",
+      "height",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_dialog_title": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_dialog_icon": [
+      "visible"
+    ],
+    "language_choice_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_focus_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_checked_0": [
+      "visible"
+    ],
+    "language_choice_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_focus_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_checked_1": [
+      "visible"
+    ],
+    "language_choice_2": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_focus_2": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_checked_2": [
+      "visible"
+    ],
+    "language_choice_3": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_focus_3": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_checked_3": [
+      "visible"
+    ],
+    "language_choice_4": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_focus_4": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_checked_4": [
+      "visible"
+    ],
+    "language_choice_5": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_focus_5": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_checked_5": [
+      "visible"
+    ],
+    "language_choice_6": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_focus_6": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_checked_6": [
+      "visible"
+    ],
+    "language_choice_7": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_focus_7": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_checked_7": [
+      "visible"
+    ],
+    "language_choice_8": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_focus_8": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_checked_8": [
+      "visible"
+    ],
+    "language_choice_9": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_focus_9": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_checked_9": [
+      "visible"
+    ],
+    "language_line_0": [
+      "visible"
+    ],
+    "language_line_1": [
+      "visible"
+    ],
+    "language_line_2": [
+      "visible"
+    ],
+    "language_line_3": [
+      "visible"
+    ],
+    "language_line_4": [
+      "visible"
+    ],
+    "language_dialog": [
+      "fill",
+      "height",
+      "stroke",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "language_dialog_plate": [
+      "header_shape",
+      "height",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "format_dialog_title": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "format_dialog_icon": [
+      "visible"
+    ],
+    "format_choice_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "format_focus_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "format_choice_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "format_focus_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "format_message": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "format_line_0": [
+      "visible"
+    ],
+    "format_line_1": [
+      "visible"
+    ],
+    "format_dialog": [
+      "fill",
+      "height",
+      "stroke",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "format_dialog_plate": [
+      "header_shape",
+      "height",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "reset_dialog_title": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "reset_dialog_icon": [
+      "visible"
+    ],
+    "reset_choice_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "reset_focus_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "reset_choice_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "reset_focus_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "reset_message": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "reset_line_0": [
+      "visible"
+    ],
+    "reset_line_1": [
+      "visible"
+    ],
+    "reset_dialog": [
+      "fill",
+      "height",
+      "stroke",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "reset_dialog_plate": [
+      "header_shape",
+      "height",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_dialog_title": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_dialog_icon": [
+      "visible"
+    ],
+    "information_field_0": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_value_0": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_field_1": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_value_1": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_field_2": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_value_2_0": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_value_2_1": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_field_3": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_value_3_0": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_value_3_1": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_choice_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_focus_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_dialog": [
+      "fill",
+      "height",
+      "stroke",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "information_dialog_plate": [
+      "header_shape",
+      "height",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_dialog_title": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_dialog_icon": [
+      "visible"
+    ],
+    "time_field_0": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_value_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_focus_value_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_field_1": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_value_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_focus_value_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_field_2": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_value_2": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_focus_value_2": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_choice_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_focus_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_choice_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_focus_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_line_0": [
+      "visible"
+    ],
+    "time_line_1": [
+      "visible"
+    ],
+    "time_line_2": [
+      "visible"
+    ],
+    "time_dialog": [
+      "fill",
+      "height",
+      "stroke",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "time_dialog_plate": [
+      "header_shape",
+      "height",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_dialog_title": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_dialog_icon": [
+      "visible"
+    ],
+    "date_field_0": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_value_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_focus_value_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_field_1": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_value_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_focus_value_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_field_2": [
+      "font_size",
+      "height",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_value_2": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_focus_value_2": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_choice_0": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_focus_0": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_choice_1": [
+      "font_size",
+      "height",
+      "selected_font_size",
+      "spacing",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_focus_1": [
+      "focus_anchor",
+      "focus_mode",
+      "height",
+      "offset_x",
+      "offset_y",
+      "stroke",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_line_0": [
+      "visible"
+    ],
+    "date_line_1": [
+      "visible"
+    ],
+    "date_line_2": [
+      "visible"
+    ],
+    "date_dialog": [
+      "fill",
+      "height",
+      "stroke",
+      "tone",
+      "width",
+      "x",
+      "y"
+    ],
+    "date_dialog_plate": [
+      "header_shape",
+      "height",
+      "tone",
+      "visible",
+      "width",
+      "x",
+      "y"
+    ]
+  },
+  "source_sha256": "6d187e5f0dfdc27d7a35308e603d02c68e91afb28fc91215e9615c080e357649",
+  "output_sha256": "dd7ae20f670918c4067a84544050100baef6153c0433551baf3e70ba96eec919",
+  "image_filename": "DEXP-S31-minimal-all-screens-r5-20261203.img",
+  "baseline_byte_exact": false,
+  "menu": [
+    "История",
+    "Книги",
+    "Поиск книг",
+    "Файлы",
+    "Опции"
+  ],
+  "files": {
+    "SYSTEM/BASE.RKW": {
+      "size": 4272428,
+      "sha256": "8349d45884d871a72c66a93dd5d8e6ba62adaffd6236515431c65df7c45c67c6"
+    },
+    "SYSTEM00/BASE.RKW": {
+      "size": 4273516,
+      "sha256": "2da33a74d9583dd02cf4ee8b609418b48f55c39b7c0ab180f3e40285a3531494"
+    },
+    "RESOURCE/BID/BMP0.BIN": {
+      "size": 95841478,
+      "sha256": "0fcc5be453b0187a48b2e7cff9e038cc870d33a935883288c23415ed9b1232c9"
+    },
+    "FONT/VERDANA.TTF": {
+      "size": 115280,
+      "sha256": "7b939b816f8ce185dd8c2c59e85fb05d3dcd5cde0c0b0de4a1651cb5af9c2c2b"
+    },
+    "FONT/UIFONT.TTF": {
+      "size": 115280,
+      "sha256": "7b939b816f8ce185dd8c2c59e85fb05d3dcd5cde0c0b0de4a1651cb5af9c2c2b"
+    }
+  },
+  "font": {
+    "system": {
+      "name": "pressstart.ttf",
+      "slot": "FONT/UIFONT.TTF",
+      "custom": true
+    },
+    "reading": [
+      {
+        "slot": "FONT/VERDANA.TTF",
+        "name": "pressstart.ttf"
+      }
+    ]
+  },
+  "added_files": [
+    "FONT/UIFONT.TTF"
+  ],
+  "native_screens": {
+    "options": {
+      "screen": "options",
+      "window": {
+        "x": 0,
+        "y": 0,
+        "width": 758,
+        "height": 1024,
+        "visible": true,
+        "fill": 255,
+        "tone": 0,
+        "stroke": 1
+      },
+      "states": 7,
+      "multiplier": 1,
+      "base": 1024,
+      "checked": 0,
+      "foreground": 0,
+      "foreground_box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "mask": 0,
+      "mask_box": [
+        0,
+        0,
+        758,
+        1024
+      ]
+    },
+    "power": {
+      "screen": "power",
+      "window": {
+        "x": 0,
+        "y": 0,
+        "width": 758,
+        "height": 1024,
+        "visible": true,
+        "fill": 255,
+        "tone": 0,
+        "stroke": 1
+      },
+      "states": 2,
+      "multiplier": 1,
+      "base": 1031,
+      "checked": 0,
+      "foreground": 0,
+      "foreground_box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "mask": 0,
+      "mask_box": [
+        0,
+        0,
+        758,
+        1024
+      ]
+    },
+    "clock": {
+      "screen": "clock",
+      "window": {
+        "x": 0,
+        "y": 0,
+        "width": 758,
+        "height": 1024,
+        "visible": true,
+        "fill": 255,
+        "tone": 0,
+        "stroke": 1
+      },
+      "states": 2,
+      "multiplier": 1,
+      "base": 1033,
+      "checked": 0,
+      "foreground": 0,
+      "foreground_box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "mask": 0,
+      "mask_box": [
+        0,
+        0,
+        758,
+        1024
+      ]
+    },
+    "refresh": {
+      "screen": "refresh",
+      "window": {
+        "x": 99,
+        "y": 324,
+        "width": 560,
+        "height": 376,
+        "visible": true,
+        "fill": 255,
+        "tone": 0,
+        "stroke": 2
+      },
+      "states": 4,
+      "multiplier": 1,
+      "base": 1035,
+      "checked": 1039,
+      "foreground": 0,
+      "foreground_box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "mask": 0,
+      "mask_box": [
+        91,
+        316,
+        667,
+        1020
+      ]
+    },
+    "shutdown": {
+      "screen": "shutdown",
+      "window": {
+        "x": 99,
+        "y": 356,
+        "width": 560,
+        "height": 312,
+        "visible": true,
+        "fill": 255,
+        "tone": 0,
+        "stroke": 2
+      },
+      "states": 5,
+      "multiplier": 1,
+      "base": 1045,
+      "checked": 1050,
+      "foreground": 0,
+      "foreground_box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "mask": 0,
+      "mask_box": [
+        91,
+        348,
+        667,
+        988
+      ]
+    },
+    "economy": {
+      "screen": "economy",
+      "window": {
+        "x": 99,
+        "y": 356,
+        "width": 560,
+        "height": 312,
+        "visible": true,
+        "fill": 255,
+        "tone": 0,
+        "stroke": 2
+      },
+      "states": 6,
+      "multiplier": 1,
+      "base": 1060,
+      "checked": 1066,
+      "foreground": 0,
+      "foreground_box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "mask": 0,
+      "mask_box": [
+        91,
+        348,
+        667,
+        988
+      ]
+    },
+    "language": {
+      "screen": "language",
+      "window": {
+        "x": 99,
+        "y": 292,
+        "width": 560,
+        "height": 440,
+        "visible": true,
+        "fill": 255,
+        "tone": 0,
+        "stroke": 2
+      },
+      "states": 10,
+      "multiplier": 1,
+      "base": 1078,
+      "checked": 1088,
+      "foreground": 0,
+      "foreground_box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "mask": 0,
+      "mask_box": [
+        91,
+        284,
+        667,
+        1024
+      ]
+    },
+    "format": {
+      "screen": "format",
+      "window": {
+        "x": 99,
+        "y": 356,
+        "width": 560,
+        "height": 312,
+        "visible": true,
+        "fill": 255,
+        "tone": 0,
+        "stroke": 2
+      },
+      "states": 2,
+      "multiplier": 1,
+      "base": 1108,
+      "checked": 0,
+      "foreground": 0,
+      "foreground_box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "mask": 0,
+      "mask_box": [
+        91,
+        348,
+        667,
+        988
+      ]
+    },
+    "reset": {
+      "screen": "reset",
+      "window": {
+        "x": 99,
+        "y": 356,
+        "width": 560,
+        "height": 312,
+        "visible": true,
+        "fill": 255,
+        "tone": 0,
+        "stroke": 2
+      },
+      "states": 2,
+      "multiplier": 1,
+      "base": 1110,
+      "checked": 0,
+      "foreground": 0,
+      "foreground_box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "mask": 0,
+      "mask_box": [
+        91,
+        348,
+        667,
+        988
+      ]
+    },
+    "information": {
+      "screen": "information",
+      "window": {
+        "x": 99,
+        "y": 284,
+        "width": 560,
+        "height": 456,
+        "visible": true,
+        "fill": 255,
+        "tone": 0,
+        "stroke": 2
+      },
+      "states": 1,
+      "multiplier": 1,
+      "base": 1112,
+      "checked": 0,
+      "foreground": 0,
+      "foreground_box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "mask": 0,
+      "mask_box": [
+        91,
+        276,
+        667,
+        1024
+      ]
+    },
+    "time": {
+      "screen": "time",
+      "window": {
+        "x": 99,
+        "y": 327,
+        "width": 560,
+        "height": 370,
+        "visible": true,
+        "fill": 255,
+        "tone": 0,
+        "stroke": 2
+      },
+      "states": 5,
+      "multiplier": 2,
+      "base": 1113,
+      "checked": 0,
+      "foreground": 0,
+      "foreground_box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "mask": 0,
+      "mask_box": [
+        91,
+        319,
+        667,
+        1017
+      ]
+    },
+    "date": {
+      "screen": "date",
+      "window": {
+        "x": 99,
+        "y": 327,
+        "width": 560,
+        "height": 370,
+        "visible": true,
+        "fill": 255,
+        "tone": 0,
+        "stroke": 2
+      },
+      "states": 5,
+      "multiplier": 1,
+      "base": 1123,
+      "checked": 0,
+      "foreground": 0,
+      "foreground_box": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "mask": 0,
+      "mask_box": [
+        91,
+        319,
+        667,
+        1017
+      ]
+    }
+  },
+  "graphics": {
+    "elements": 0,
+    "replacements": [],
+    "overlay_hook": false,
+    "composition": "raster, ordered back to front; mode8 key=127"
+  },
+  "checks": {
+    "base_crc": true,
+    "outer_md5": true,
+    "rkr_lengths_and_footer": true,
+    "other_resources_equal": true,
+    "all_other_files_equal": true,
+    "fat_chains_valid": true,
+    "bounded_byte_changes": true,
+    "boot_unchanged": true,
+    "disk_readback": true,
+    "theme_arm_execution": true,
+    "theme_resources_equal_to_plan": true,
+    "rkr_header_and_all_records": true,
+    "native_bitmaps_preserved": true
+  },
+  "notes": [
+    "Предпросмотр не воспроизводит метрики штатного шрифта.",
+    "При переименовании/отключении пунктов координатный ввод меню отключён; рассчитано на кнопочную DEXP S3.1.",
+    "Вторая FAT исходного образа нулевая; сохранена, кроме необходимых новых связей.",
+    "Новый размер ресурса выделения требует проверки на устройстве."
+  ],
+  "theme_details": {
+    "resources": [
+      "B0BE",
+      "B0BF",
+      "B0C0",
+      "B0C2",
+      "B0C3",
+      "B0C4",
+      "B0C5",
+      "B0C6",
+      "B0C7",
+      "B0C8",
+      "B0C9",
+      "B0CA",
+      "B0CB",
+      "B0CC",
+      "B0CD",
+      "B0CE",
+      "B0CF",
+      "B0D0",
+      "B0D1",
+      "B0D2",
+      "B0D3",
+      "B0D4",
+      "B0D5",
+      "B0D6",
+      "B0D7",
+      "B0D8",
+      "B0D9",
+      "B0DA",
+      "B0DB",
+      "B0DC",
+      "B0DD",
+      "B0DE",
+      "B0DF",
+      "B0E0",
+      "B0E1",
+      "B0E2",
+      "B0E3",
+      "B0E4",
+      "B0E5",
+      "B0E6",
+      "B0E7",
+      "B0E8",
+      "B0EB",
+      "B0EC",
+      "B0EE",
+      "B0FD",
+      "B0FF",
+      "B100",
+      "B110",
+      "B111",
+      "B112",
+      "B120",
+      "B127",
+      "B128",
+      "B129",
+      "B12C",
+      "B12D",
+      "B12E",
+      "B12F",
+      "B130",
+      "B131",
+      "B132",
+      "B133",
+      "B134",
+      "B135",
+      "B13A",
+      "B13B",
+      "B13C",
+      "B13D",
+      "B13E",
+      "B13F",
+      "B140",
+      "B177",
+      "B188",
+      "B189",
+      "B18A",
+      "B196",
+      "B197",
+      "B198",
+      "B199",
+      "B19A",
+      "B19C",
+      "B19D",
+      "B19E",
+      "B19F",
+      "B1A0",
+      "B1A1",
+      "B1A2",
+      "B1A3",
+      "B1A4",
+      "B1A5",
+      "B1A6",
+      "B1A8",
+      "B1A9",
+      "B1AA",
+      "B1AB",
+      "B1AC",
+      "B1AD",
+      "B1AE",
+      "B1AF",
+      "B1B0",
+      "B1B1",
+      "B1B2",
+      "B1B3",
+      "B1B4",
+      "B1B6",
+      "B1B7",
+      "B1B8",
+      "B1B9",
+      "B1BB",
+      "B1BC",
+      "B1BD",
+      "B1BE",
+      "B1BF",
+      "B1C0",
+      "B1C2",
+      "B1C3",
+      "B1C4",
+      "B1C5",
+      "B1C6",
+      "B1E6",
+      "B1ED",
+      "B21D",
+      "B21E",
+      "B238",
+      "B239",
+      "B23A",
+      "B23B",
+      "B23C",
+      "B23D",
+      "B23E",
+      "B23F",
+      "B240",
+      "B241",
+      "B242",
+      "B243",
+      "B244",
+      "B245",
+      "B246",
+      "B247",
+      "B248",
+      "B249",
+      "B24A",
+      "B24B",
+      "B24C",
+      "B24D",
+      "B24E",
+      "B24F",
+      "B250",
+      "B251",
+      "B252",
+      "B253",
+      "B254",
+      "B255",
+      "B256",
+      "B257",
+      "B258",
+      "B259",
+      "B25A",
+      "B260",
+      "B261",
+      "B262",
+      "B263",
+      "B264",
+      "B265",
+      "B267",
+      "B268",
+      "B269",
+      "B26A",
+      "B26B",
+      "B26C",
+      "B26D",
+      "B26E",
+      "B26F",
+      "B270",
+      "B271",
+      "B272",
+      "B273",
+      "B28B",
+      "B28C",
+      "B28D",
+      "B28E",
+      "B28F",
+      "B290",
+      "B291",
+      "B292",
+      "B293",
+      "B294",
+      "B295",
+      "B296",
+      "B297",
+      "B298",
+      "B500",
+      "B501",
+      "B502",
+      "B503",
+      "B504",
+      "B505",
+      "B506",
+      "B507",
+      "B508",
+      "B509",
+      "B50A",
+      "B50B",
+      "B50C",
+      "B50D",
+      "B50E",
+      "B50F",
+      "B510",
+      "B511",
+      "B512",
+      "B513",
+      "B520",
+      "B521",
+      "B522",
+      "B523",
+      "B531",
+      "B532",
+      "B540",
+      "B541",
+      "B542",
+      "B543",
+      "B544",
+      "B545",
+      "B546",
+      "B547",
+      "B548",
+      "B549",
+      "B54A",
+      "B54B",
+      "B54C",
+      "B54D",
+      "B550"
+    ],
+    "paint_components": 43,
+    "dialog_font_size": 18,
+    "selected_dialog_font_size": 20,
+    "normal_list_font_size": 22,
+    "selected_list_font_size": 22,
+    "reader_header_font_size": 22,
+    "reader_property_font_size": 22,
+    "usb_caption_font_size": 32,
+    "reader_panel_width": 640,
+    "reader_frame_width": 600,
+    "context_panel_size": [
+      640,
+      490
+    ],
+    "context_header_height": 42,
+    "context_view_heading": true,
+    "waiting_font_size": 80,
+    "reader_status_color": "white",
+    "reader_battery_color": "white",
+    "list_counters": false,
+    "book_page_counter": true,
+    "date_format": "DD.MM.YYYY",
+    "native_screens": 12,
+    "runtime_tested": false,
+    "startup_resources": [
+      "B1E6",
+      "B1ED"
+    ],
+    "startup_text": "Включение",
+    "startup_font_size": 80,
+    "usb_caption_y": 609,
+    "usb_background_resource": "B220"
+  }
+}

@@ -1,0 +1,19 @@
+test_bad_image_or_write_keeps_previous_choice (__main__.Tests.test_bad_image_or_write_keeps_previous_choice) ... ok
+test_browse_filter_unicode_folders_pages_and_cancel (__main__.Tests.test_browse_filter_unicode_folders_pages_and_cancel) ... ok
+test_exact_binary_changes (__main__.Tests.test_exact_binary_changes) ... ok
+test_existing_mode_records (__main__.Tests.test_existing_mode_records) ... ok
+test_explicit_module_load_and_cache (__main__.Tests.test_explicit_module_load_and_cache) ... ok
+test_footer_current_mode_and_long_path (__main__.Tests.test_footer_current_mode_and_long_path) ... ok
+test_missing_and_malformed_selected_path_fall_back (__main__.Tests.test_missing_and_malformed_selected_path_fall_back) ... ok
+test_missing_corrupt_module_and_allocation_failure (__main__.Tests.test_missing_corrupt_module_and_allocation_failure) ... ok
+test_mode_write_failure_restores_old_path (__main__.Tests.test_mode_write_failure_restores_old_path) ... ok
+test_native_dispatcher_and_directory_failure_guard (__main__.Tests.test_native_dispatcher_and_directory_failure_guard) ... ok
+test_native_r9_2_stat_was_not_rename (__main__.Tests.test_native_r9_2_stat_was_not_rename) ... ok
+test_root_choice_render_and_frame (__main__.Tests.test_root_choice_render_and_frame) ... ok
+test_select_validate_persist_and_actual_sleep_decode (__main__.Tests.test_select_validate_persist_and_actual_sleep_decode) ... ok
+test_unavailable_card_and_create_failure_cleanup (__main__.Tests.test_unavailable_card_and_create_failure_cleanup) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 93.476s
+
+OK

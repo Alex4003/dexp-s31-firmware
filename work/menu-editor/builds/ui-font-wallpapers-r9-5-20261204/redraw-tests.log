@@ -1,0 +1,9 @@
+test_move_wrap_and_nested_menu_have_no_previous_pixels (__main__.RedrawTests.test_move_wrap_and_nested_menu_have_no_previous_pixels) ... ok
+test_native_fill_really_updates_pixels_and_dirty_bounds (__main__.RedrawTests.test_native_fill_really_updates_pixels_and_dirty_bounds) ... ok
+test_r9_bug_reproduced_and_r9_1_erases_old_screen (__main__.RedrawTests.test_r9_bug_reproduced_and_r9_1_erases_old_screen) ... ok
+test_warning_is_erased_after_cursor_move (__main__.RedrawTests.test_warning_is_erased_after_cursor_move) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 42.873s
+
+OK

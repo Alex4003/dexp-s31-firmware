@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "methods": 7,
+  "files": {
+    "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+    "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+  },
+  "traces": {
+    "SYSTEM": {
+      "handler_ops": [
+        [
+          "PMUStartAPP",
+          32
+        ],
+        [
+          "raw_frequency_request",
+          450
+        ],
+        [
+          "switch_ARM",
+          450
+        ],
+        [
+          "PMUStopAPP",
+          32
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ]
+      ],
+      "post_search_mask": "0x2000000000",
+      "sleep_ops": [
+        [
+          "PMUStopAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          0
+        ],
+        [
+          "switch_ARM",
+          24
+        ],
+        [
+          "frequency_guard",
+          24
+        ],
+        [
+          "SCU_STOP_requested",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ]
+      ],
+      "events": [
+        "0x8181",
+        "0x8183"
+      ]
+    },
+    "SYSTEM00": {
+      "handler_ops": [
+        [
+          "PMUStartAPP",
+          32
+        ],
+        [
+          "raw_frequency_request",
+          450
+        ],
+        [
+          "switch_ARM",
+          450
+        ],
+        [
+          "PMUStopAPP",
+          32
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ]
+      ],
+      "post_search_mask": "0x2000000000",
+      "sleep_ops": [
+        [
+          "PMUStopAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          0
+        ],
+        [
+          "switch_ARM",
+          24
+        ],
+        [
+          "frequency_guard",
+          24
+        ],
+        [
+          "SCU_STOP_requested",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ]
+      ],
+      "events": [
+        "0x8181",
+        "0x8183"
+      ]
+    }
+  },
+  "hardware_tested": false,
+  "cpu": "ARM926EJ-S",
+  "fixtures": [
+    "query and empty index",
+    "synthetic windows and queue",
+    "GUI and list callbacks",
+    "locks, I2C and peripheral I/O",
+    "PLL-ready input",
+    "SCU STOP intercepted"
+  ]
+}

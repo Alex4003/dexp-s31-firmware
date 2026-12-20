@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "methods": 6,
+  "environment": "host Python; not reader CPU",
+  "firmware_modified": false,
+  "fixture_books": "synthetic FB2/EPUB only"
+}

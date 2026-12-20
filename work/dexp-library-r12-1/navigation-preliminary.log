@@ -1,0 +1,9 @@
+test_01_reproduce_r12_stuck_arrows_with_working_ok (__main__.NavigationTests.test_01_reproduce_r12_stuck_arrows_with_working_ok) ... ok
+test_02_all_row_key_families_root_boundaries_and_frame (__main__.NavigationTests.test_02_all_row_key_families_root_boundaries_and_frame) ... ok
+test_03_update_groups_folders_and_book_open_by_arrow_presses (__main__.NavigationTests.test_03_update_groups_folders_and_book_open_by_arrow_presses) ... ok
+test_04_r12_cache_compatibility_both_page_pairs_and_empty_lists (__main__.NavigationTests.test_04_r12_cache_compatibility_both_page_pairs_and_empty_lists) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.216s
+
+OK

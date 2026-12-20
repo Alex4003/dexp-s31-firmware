@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "methods": 3,
+  "hardware_tested": false,
+  "packaged_image_checked": true,
+  "base_sha256": "025b59051a45273f7f1fa57291a30963745a3916d12c1e25c247983279bfce80",
+  "bmp_sha256": "928dbd209b67c9286221182da54dd3451e9a34a559eaf6159c541fd558ab4b2b",
+  "version_stamp": {
+    "path": "RESOURCE/BID/BMP0.BIN",
+    "record": "0x458",
+    "offset": 87405787,
+    "size": 255374,
+    "version": "21'06'02 - R12.5",
+    "suffix": " - R12.5",
+    "rect": [
+      152,
+      108,
+      280,
+      124
+    ],
+    "changed_pixels": 480,
+    "original_record_sha256": "2c757c0761af325be9a9fe62fa08c50fc4182411bc2477d1124ab0ad0bae1bb8",
+    "updated_record_sha256": "1d7eb56a81e3d6f3e0c89241ee22c967b1f90e7fe9cefa199a2f3fc2eab8d356"
+  }
+}

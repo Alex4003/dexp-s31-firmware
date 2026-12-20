@@ -1,0 +1,11 @@
+test_epub_multiple_creators_subjects (__main__.Tests.test_epub_multiple_creators_subjects) ... ok
+test_fb2_book_authors_genres_and_encoding (__main__.Tests.test_fb2_book_authors_genres_and_encoding) ... ok
+test_full_key_case_whitespace_prefix_and_yo (__main__.Tests.test_full_key_case_whitespace_prefix_and_yo) ... ok
+test_group_10000_records_and_budget_model (__main__.Tests.test_group_10000_records_and_budget_model) ... ok
+test_multiple_memberships_same_book_no_physical_moves (__main__.Tests.test_multiple_memberships_same_book_no_physical_moves) ... ok
+test_unknown_and_volumes_are_distinct (__main__.Tests.test_unknown_and_volumes_are_distinct) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.206s
+
+OK

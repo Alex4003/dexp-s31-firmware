@@ -1,0 +1,178 @@
+{
+  "scope": "One synthetic FB2 over 128 KiB per test, title-info entirely within the first 4 KiB except in the late case. ARM block slots of decoder and XML parsing. File transport and GUI replaced by fixtures.",
+  "hardware_tested": false,
+  "variants": {
+    "SYSTEM": {
+      "module_sha256": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+      "prototype_sha256": "74cd2da022000c33da569bd75ad26e089469a6063af1e914f3436df41c3fe3a2",
+      "base": {
+        "short": {
+          "module_arm_slots": 2369569,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            131072
+          ]
+        },
+        "late": {
+          "module_arm_slots": 2407063,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            131072
+          ]
+        },
+        "cp1251": {
+          "module_arm_slots": 2369194,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            131072
+          ]
+        },
+        "utf16": {
+          "module_arm_slots": 1123461,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            131072
+          ]
+        },
+        "russian": {
+          "module_arm_slots": 3183424,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            131072
+          ]
+        }
+      },
+      "experiment": {
+        "short": {
+          "module_arm_slots": 88059,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            4096
+          ]
+        },
+        "late": {
+          "module_arm_slots": 2671346,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            4096,
+            131072
+          ]
+        },
+        "cp1251": {
+          "module_arm_slots": 87784,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            4096
+          ]
+        },
+        "utf16": {
+          "module_arm_slots": 46225,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            4096
+          ]
+        },
+        "russian": {
+          "module_arm_slots": 108180,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            4096
+          ]
+        }
+      },
+      "slot_ratios": {
+        "short": 26.91,
+        "late": 0.9,
+        "cp1251": 26.99,
+        "utf16": 24.3,
+        "russian": 29.43
+      }
+    },
+    "SYSTEM00": {
+      "module_sha256": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43",
+      "prototype_sha256": "120a629b578b4a5983d7965ff028aef6c5767820c0f27b2a7a6eac206fb0babc",
+      "base": {
+        "short": {
+          "module_arm_slots": 2369569,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            131072
+          ]
+        },
+        "late": {
+          "module_arm_slots": 2407063,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            131072
+          ]
+        },
+        "cp1251": {
+          "module_arm_slots": 2369194,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            131072
+          ]
+        },
+        "utf16": {
+          "module_arm_slots": 1123461,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            131072
+          ]
+        },
+        "russian": {
+          "module_arm_slots": 3183424,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            131072
+          ]
+        }
+      },
+      "experiment": {
+        "short": {
+          "module_arm_slots": 88059,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            4096
+          ]
+        },
+        "late": {
+          "module_arm_slots": 2671346,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            4096,
+            131072
+          ]
+        },
+        "cp1251": {
+          "module_arm_slots": 87784,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            4096
+          ]
+        },
+        "utf16": {
+          "module_arm_slots": 46225,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            4096
+          ]
+        },
+        "russian": {
+          "module_arm_slots": 108180,
+          "result_sha256": "776be7ac707548222dae6d29be8029fdc116d3421b442c7467b74352b3cfb0fd",
+          "read_requests": [
+            4096
+          ]
+        }
+      },
+      "slot_ratios": {
+        "short": 26.91,
+        "late": 0.9,
+        "cp1251": 26.99,
+        "utf16": 24.3,
+        "russian": 29.43
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "BUILD.md": "5a12fcd253ee08e74ead730022cf70b859ade8e5925374b1677294469bbe8a15",
+  "checks.json": "810ce5c24612546c62f2b854be802f6e665da1991cf45e368a57b661340eea9b",
+  "checks.log": "b9efc05141e7e89e62cdee019c901712f0553e1c78de440577805761e940a825",
+  "DEXP-S31-info-r12-7-20261216.img": "c0e74c03abd151cd2b6aff7dfee93d3d55ba9e20d106a5831d520c70ddf0ca97",
+  "manifest.json": "dd9a5d792252c815f9391f0c44470bffaec13265edb03d7dfd89824e3b77a577",
+  "preview.png": "8b49f6ab8993909ba25a81454c070865ab9492afef4cc5eb2bdab4843027297c",
+  "README.md": "a02351cc565017bef475c72fe849489464ede5fb213bd053401be7ab99a43926",
+  "SHA256SUMS.txt": "ad50539c41a4cbdcb8e49daab45ff05e431d32ee3340db7259e5df354624d2fa",
+  "SYSTEM.json": "cdbcc0a9702bcc2278be2f3a05bf64e37cad7647b19a4a4936fef4bf88d2ed97",
+  "SYSTEM00.json": "8664cf48adbbffaae4dc72146c20854e97232dfe421129f550b85081172e89ea",
+  "source/build.py": "f7e1683f15b45368a9ecfd417d5ce548cdd843c847f3deb5ddcce658b4096f24",
+  "source/information.py": "4cd58da6496461e1f3fd6f6c81db0df5512fa2470033903b561d070e3856924c",
+  "source/regress.py": "23ae5c866daeb14afd6539df4dfae09e2b5df930bc19a8caec7a45e6b91fe2e3",
+  "source/test_info_screen.py": "3ec74499bc3fcdd7c6e95ded7c0e89ad055d5626a33ca9112b7dedabd8e4181d",
+  "source/test_storage.py": "e76cf78346aa1363c7e59e27a0da6a6446afff3b5d84c029cc20d6d4bf8737e3",
+  "source/verify.py": "3446440c093fd5e883b1bba887ea2baf319d0c40d30e22456e9519ad5849b1b6",
+  "source/version_stamp.py": "cce1633d26ed09a8cd30dc61767fcd4f65dfb6b9086804b6f03bdd108685b7b6"
+}

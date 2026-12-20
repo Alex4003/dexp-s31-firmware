@@ -1,0 +1,351 @@
+{
+  "scope": "ARM slots in the relocated module while opening Authors or Genres from a loaded synthetic cache. No E Ink or disk timing.",
+  "variants": {
+    "SYSTEM": {
+      "cases": [
+        {
+          "books": 20,
+          "authors": 20,
+          "genres": 10,
+          "before": {
+            "authors": {
+              "rows_sha256": "3bb19361f9aadef17715e1f383045bd41bf34b735f03e785e6aa2dd1563af6ff",
+              "module_arm_slots": 44358,
+              "comparator_entries": 140
+            },
+            "genres": {
+              "rows_sha256": "53bcc8f5ac314229748190814297c1d3fa69db713bf89c6fbfc349aec8b372e9",
+              "module_arm_slots": 38359,
+              "comparator_entries": 141
+            }
+          },
+          "after": {
+            "authors": {
+              "rows_sha256": "3bb19361f9aadef17715e1f383045bd41bf34b735f03e785e6aa2dd1563af6ff",
+              "module_arm_slots": 42689,
+              "comparator_entries": 140
+            },
+            "genres": {
+              "rows_sha256": "53bcc8f5ac314229748190814297c1d3fa69db713bf89c6fbfc349aec8b372e9",
+              "module_arm_slots": 36759,
+              "comparator_entries": 141
+            }
+          },
+          "ratios": {
+            "authors": 1.0391,
+            "genres": 1.0435
+          }
+        },
+        {
+          "books": 100,
+          "authors": 100,
+          "genres": 10,
+          "before": {
+            "authors": {
+              "rows_sha256": "e4ef70b1b5ab0f239ea72d9452b8b5e940791f2db352509cab56eef51ca9d452",
+              "module_arm_slots": 343930,
+              "comparator_entries": 1180
+            },
+            "genres": {
+              "rows_sha256": "eaa19a9a02c07c24afcab986d1da559531e97161dbd6065bd0064b9e39481ea0",
+              "module_arm_slots": 286639,
+              "comparator_entries": 1108
+            }
+          },
+          "after": {
+            "authors": {
+              "rows_sha256": "e4ef70b1b5ab0f239ea72d9452b8b5e940791f2db352509cab56eef51ca9d452",
+              "module_arm_slots": 336653,
+              "comparator_entries": 1180
+            },
+            "genres": {
+              "rows_sha256": "eaa19a9a02c07c24afcab986d1da559531e97161dbd6065bd0064b9e39481ea0",
+              "module_arm_slots": 19142,
+              "comparator_entries": 50
+            }
+          },
+          "ratios": {
+            "authors": 1.0216,
+            "genres": 14.9743
+          }
+        },
+        {
+          "books": 500,
+          "authors": 100,
+          "genres": 10,
+          "before": {
+            "authors": {
+              "rows_sha256": "948980c10ffc8926b6debba0b1c7225c58896f5b3b11c12da273fc886c60a006",
+              "module_arm_slots": 2295456,
+              "comparator_entries": 7926
+            },
+            "genres": {
+              "rows_sha256": "13f60d7afd54deec921acdb878ca7e03e31a336997bdac25e95fdd84563840f6",
+              "module_arm_slots": 1904105,
+              "comparator_entries": 7527
+            }
+          },
+          "after": {
+            "authors": {
+              "rows_sha256": "948980c10ffc8926b6debba0b1c7225c58896f5b3b11c12da273fc886c60a006",
+              "module_arm_slots": 360653,
+              "comparator_entries": 1180
+            },
+            "genres": {
+              "rows_sha256": "13f60d7afd54deec921acdb878ca7e03e31a336997bdac25e95fdd84563840f6",
+              "module_arm_slots": 43142,
+              "comparator_entries": 50
+            }
+          },
+          "ratios": {
+            "authors": 6.3647,
+            "genres": 44.1358
+          }
+        },
+        {
+          "books": 500,
+          "authors": 500,
+          "genres": 10,
+          "before": {
+            "authors": {
+              "rows_sha256": "9878374cb1d714c272012dbbaa32d66a85a64d427f7cfefb8c880f69c18f733a",
+              "module_arm_slots": 2200390,
+              "comparator_entries": 8255
+            },
+            "genres": {
+              "rows_sha256": "b3ca2c1f39f69c0a53b08298ede0f479e49f1662d97a36f19f620ed85060d986",
+              "module_arm_slots": 1904105,
+              "comparator_entries": 7527
+            }
+          },
+          "after": {
+            "authors": {
+              "rows_sha256": "9878374cb1d714c272012dbbaa32d66a85a64d427f7cfefb8c880f69c18f733a",
+              "module_arm_slots": 2164153,
+              "comparator_entries": 8255
+            },
+            "genres": {
+              "rows_sha256": "b3ca2c1f39f69c0a53b08298ede0f479e49f1662d97a36f19f620ed85060d986",
+              "module_arm_slots": 43142,
+              "comparator_entries": 50
+            }
+          },
+          "ratios": {
+            "authors": 1.0167,
+            "genres": 44.1358
+          }
+        },
+        {
+          "books": 1000,
+          "authors": 100,
+          "genres": 10,
+          "before": {
+            "authors": {
+              "rows_sha256": "ad0bd2b59418ac3c5ca3a424a1dba2e4ec12b41fe647bd63f25b882759baf129",
+              "module_arm_slots": 5121985,
+              "comparator_entries": 17737
+            },
+            "genres": {
+              "rows_sha256": "7e7bf9faeba9bd774b00d874fb235ccf0a94331c2eb9ecd6c2b316a3e8e39274",
+              "module_arm_slots": 4218809,
+              "comparator_entries": 16787
+            }
+          },
+          "after": {
+            "authors": {
+              "rows_sha256": "ad0bd2b59418ac3c5ca3a424a1dba2e4ec12b41fe647bd63f25b882759baf129",
+              "module_arm_slots": 390653,
+              "comparator_entries": 1180
+            },
+            "genres": {
+              "rows_sha256": "7e7bf9faeba9bd774b00d874fb235ccf0a94331c2eb9ecd6c2b316a3e8e39274",
+              "module_arm_slots": 73142,
+              "comparator_entries": 50
+            }
+          },
+          "ratios": {
+            "authors": 13.1113,
+            "genres": 57.6797
+          }
+        }
+      ],
+      "files": {
+        ".rkw": "bb97cd6dafca0e5a6deac9d10ec147b050436820212195f9e87c7e02285c85d0",
+        "-SLEEP.BIN": "dce8952da09c39d58dbadd6f763b738933fb94379ba7de8d14cddb205151cf05"
+      }
+    },
+    "SYSTEM00": {
+      "cases": [
+        {
+          "books": 20,
+          "authors": 20,
+          "genres": 10,
+          "before": {
+            "authors": {
+              "rows_sha256": "3bb19361f9aadef17715e1f383045bd41bf34b735f03e785e6aa2dd1563af6ff",
+              "module_arm_slots": 44358,
+              "comparator_entries": 140
+            },
+            "genres": {
+              "rows_sha256": "53bcc8f5ac314229748190814297c1d3fa69db713bf89c6fbfc349aec8b372e9",
+              "module_arm_slots": 38359,
+              "comparator_entries": 141
+            }
+          },
+          "after": {
+            "authors": {
+              "rows_sha256": "3bb19361f9aadef17715e1f383045bd41bf34b735f03e785e6aa2dd1563af6ff",
+              "module_arm_slots": 42689,
+              "comparator_entries": 140
+            },
+            "genres": {
+              "rows_sha256": "53bcc8f5ac314229748190814297c1d3fa69db713bf89c6fbfc349aec8b372e9",
+              "module_arm_slots": 36759,
+              "comparator_entries": 141
+            }
+          },
+          "ratios": {
+            "authors": 1.0391,
+            "genres": 1.0435
+          }
+        },
+        {
+          "books": 100,
+          "authors": 100,
+          "genres": 10,
+          "before": {
+            "authors": {
+              "rows_sha256": "e4ef70b1b5ab0f239ea72d9452b8b5e940791f2db352509cab56eef51ca9d452",
+              "module_arm_slots": 343930,
+              "comparator_entries": 1180
+            },
+            "genres": {
+              "rows_sha256": "eaa19a9a02c07c24afcab986d1da559531e97161dbd6065bd0064b9e39481ea0",
+              "module_arm_slots": 286639,
+              "comparator_entries": 1108
+            }
+          },
+          "after": {
+            "authors": {
+              "rows_sha256": "e4ef70b1b5ab0f239ea72d9452b8b5e940791f2db352509cab56eef51ca9d452",
+              "module_arm_slots": 336653,
+              "comparator_entries": 1180
+            },
+            "genres": {
+              "rows_sha256": "eaa19a9a02c07c24afcab986d1da559531e97161dbd6065bd0064b9e39481ea0",
+              "module_arm_slots": 19142,
+              "comparator_entries": 50
+            }
+          },
+          "ratios": {
+            "authors": 1.0216,
+            "genres": 14.9743
+          }
+        },
+        {
+          "books": 500,
+          "authors": 100,
+          "genres": 10,
+          "before": {
+            "authors": {
+              "rows_sha256": "948980c10ffc8926b6debba0b1c7225c58896f5b3b11c12da273fc886c60a006",
+              "module_arm_slots": 2295456,
+              "comparator_entries": 7926
+            },
+            "genres": {
+              "rows_sha256": "13f60d7afd54deec921acdb878ca7e03e31a336997bdac25e95fdd84563840f6",
+              "module_arm_slots": 1904105,
+              "comparator_entries": 7527
+            }
+          },
+          "after": {
+            "authors": {
+              "rows_sha256": "948980c10ffc8926b6debba0b1c7225c58896f5b3b11c12da273fc886c60a006",
+              "module_arm_slots": 360653,
+              "comparator_entries": 1180
+            },
+            "genres": {
+              "rows_sha256": "13f60d7afd54deec921acdb878ca7e03e31a336997bdac25e95fdd84563840f6",
+              "module_arm_slots": 43142,
+              "comparator_entries": 50
+            }
+          },
+          "ratios": {
+            "authors": 6.3647,
+            "genres": 44.1358
+          }
+        },
+        {
+          "books": 500,
+          "authors": 500,
+          "genres": 10,
+          "before": {
+            "authors": {
+              "rows_sha256": "9878374cb1d714c272012dbbaa32d66a85a64d427f7cfefb8c880f69c18f733a",
+              "module_arm_slots": 2200390,
+              "comparator_entries": 8255
+            },
+            "genres": {
+              "rows_sha256": "b3ca2c1f39f69c0a53b08298ede0f479e49f1662d97a36f19f620ed85060d986",
+              "module_arm_slots": 1904105,
+              "comparator_entries": 7527
+            }
+          },
+          "after": {
+            "authors": {
+              "rows_sha256": "9878374cb1d714c272012dbbaa32d66a85a64d427f7cfefb8c880f69c18f733a",
+              "module_arm_slots": 2164153,
+              "comparator_entries": 8255
+            },
+            "genres": {
+              "rows_sha256": "b3ca2c1f39f69c0a53b08298ede0f479e49f1662d97a36f19f620ed85060d986",
+              "module_arm_slots": 43142,
+              "comparator_entries": 50
+            }
+          },
+          "ratios": {
+            "authors": 1.0167,
+            "genres": 44.1358
+          }
+        },
+        {
+          "books": 1000,
+          "authors": 100,
+          "genres": 10,
+          "before": {
+            "authors": {
+              "rows_sha256": "ad0bd2b59418ac3c5ca3a424a1dba2e4ec12b41fe647bd63f25b882759baf129",
+              "module_arm_slots": 5121985,
+              "comparator_entries": 17737
+            },
+            "genres": {
+              "rows_sha256": "7e7bf9faeba9bd774b00d874fb235ccf0a94331c2eb9ecd6c2b316a3e8e39274",
+              "module_arm_slots": 4218809,
+              "comparator_entries": 16787
+            }
+          },
+          "after": {
+            "authors": {
+              "rows_sha256": "ad0bd2b59418ac3c5ca3a424a1dba2e4ec12b41fe647bd63f25b882759baf129",
+              "module_arm_slots": 390653,
+              "comparator_entries": 1180
+            },
+            "genres": {
+              "rows_sha256": "7e7bf9faeba9bd774b00d874fb235ccf0a94331c2eb9ecd6c2b316a3e8e39274",
+              "module_arm_slots": 73142,
+              "comparator_entries": 50
+            }
+          },
+          "ratios": {
+            "authors": 13.1113,
+            "genres": 57.6797
+          }
+        }
+      ],
+      "files": {
+        ".rkw": "b408c443f57542b78adc87fc82459a0cccd76ecf1f1cf450e45c53d0151fd272",
+        "-SLEEP.BIN": "1aed1fe44696f905a8c1aa685497e397bec0e095fe7f01e7db95df7a8144ca2d"
+      }
+    }
+  }
+}

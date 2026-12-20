@@ -1,0 +1,404 @@
+{
+  "source": ".\\FW_L31&amp;amp;S31_xcd_v21.06.02\\firmware",
+  "code_mapping_bias": "0x6000be54",
+  "strings_sha256": "89db4457148cd7c3634159914c32def18458cd8b1b0be1ec513d5ef590ddab91",
+  "variants": {
+    "SYSTEM": {
+      "sha256": "951ab3cd255ca6054f6ca1c87ce61cbe9c8372837848030c6f86ff351d7c2a0d",
+      "size": 4272428,
+      "table_file_offset": "0x34d7ac",
+      "table_virtual_address": "0x60359600",
+      "count_instruction_file_offset": "0x43b0c",
+      "count_instruction_va": "0x6004f960",
+      "selection_y": [
+        176,
+        291,
+        406,
+        521,
+        637,
+        752,
+        867,
+        982
+      ],
+      "rows": [
+        {
+          "slot": 1,
+          "offset": "0x34d7ac",
+          "bitmap_id": "0xb1f2",
+          "x": 345,
+          "y": 108,
+          "string_id": "0xa23d",
+          "action": 0,
+          "text": "История",
+          "string_offset": "0x414cc",
+          "string_size": 16
+        },
+        {
+          "slot": 2,
+          "offset": "0x34d7bc",
+          "bitmap_id": "0xb1f4",
+          "x": 345,
+          "y": 224,
+          "string_id": "0xa30f",
+          "action": 1,
+          "text": "Книги",
+          "string_offset": "0x426d0",
+          "string_size": 12
+        },
+        {
+          "slot": 3,
+          "offset": "0x34d7cc",
+          "bitmap_id": "0xb204",
+          "x": 345,
+          "y": 340,
+          "string_id": "0xa316",
+          "action": 10,
+          "text": "Поиск книг",
+          "string_offset": "0x42760",
+          "string_size": 22
+        },
+        {
+          "slot": 4,
+          "offset": "0x34d7dc",
+          "bitmap_id": "0xb1fe",
+          "x": 345,
+          "y": 455,
+          "string_id": "0xa312",
+          "action": 3,
+          "text": "Файлы",
+          "string_offset": "0x4271c",
+          "string_size": 12
+        },
+        {
+          "slot": 5,
+          "offset": "0x34d7ec",
+          "bitmap_id": "0xb203",
+          "x": 345,
+          "y": 570,
+          "string_id": "0xa314",
+          "action": 2,
+          "text": "Фото",
+          "string_offset": "0x42734",
+          "string_size": 10
+        },
+        {
+          "slot": 6,
+          "offset": "0x34d7fc",
+          "bitmap_id": "0xb202",
+          "x": 345,
+          "y": 685,
+          "string_id": "0xa02b",
+          "action": 13,
+          "text": "Игры",
+          "string_offset": "0x3e838",
+          "string_size": 10
+        },
+        {
+          "slot": 7,
+          "offset": "0x34d80c",
+          "bitmap_id": "0xb1fe",
+          "x": 345,
+          "y": 800,
+          "string_id": "0xa1dc",
+          "action": 14,
+          "text": "Календарь",
+          "string_offset": "0x40d54",
+          "string_size": 20
+        },
+        {
+          "slot": 8,
+          "offset": "0x34d81c",
+          "bitmap_id": "0xb1fe",
+          "x": 345,
+          "y": 915,
+          "string_id": "0xa031",
+          "action": 5,
+          "text": "Опции",
+          "string_offset": "0x3e888",
+          "string_size": 12
+        }
+      ],
+      "checksums": {
+        "header": {
+          "computed": "0xcf08689",
+          "stored": "0xcf08689",
+          "field_offset": "0x7c"
+        },
+        "body": {
+          "computed": "0x8714307d",
+          "stored": "0x8714307d",
+          "field_offset": "0x413124"
+        },
+        "whole_file": {
+          "computed": "0x35424602",
+          "stored": "0x35424602",
+          "field_offset": "0x413128"
+        }
+      },
+      "previous_patch_checksums": {
+        "header": {
+          "computed": "0xcf08689",
+          "stored": "0xcf08689",
+          "field_offset": "0x7c"
+        },
+        "body": {
+          "computed": "0x7fd0462d",
+          "stored": "0x8714307d",
+          "field_offset": "0x413124"
+        },
+        "whole_file": {
+          "computed": "0x6984e072",
+          "stored": "0x35424602",
+          "field_offset": "0x413128"
+        }
+      }
+    },
+    "SYSTEM00": {
+      "sha256": "8f9b6092372fd234766241c5cbcdc4ee95b6bc4286ff8fde5f53ca965df05a8a",
+      "size": 4273516,
+      "table_file_offset": "0x34da00",
+      "table_virtual_address": "0x60359854",
+      "count_instruction_file_offset": "0x43af0",
+      "count_instruction_va": "0x6004f944",
+      "selection_y": [
+        176,
+        291,
+        406,
+        521,
+        637,
+        752,
+        867,
+        982
+      ],
+      "rows": [
+        {
+          "slot": 1,
+          "offset": "0x34da00",
+          "bitmap_id": "0xb1f2",
+          "x": 345,
+          "y": 108,
+          "string_id": "0xa23d",
+          "action": 0,
+          "text": "История",
+          "string_offset": "0x414cc",
+          "string_size": 16
+        },
+        {
+          "slot": 2,
+          "offset": "0x34da10",
+          "bitmap_id": "0xb1f4",
+          "x": 345,
+          "y": 224,
+          "string_id": "0xa30f",
+          "action": 1,
+          "text": "Книги",
+          "string_offset": "0x426d0",
+          "string_size": 12
+        },
+        {
+          "slot": 3,
+          "offset": "0x34da20",
+          "bitmap_id": "0xb204",
+          "x": 345,
+          "y": 340,
+          "string_id": "0xa316",
+          "action": 10,
+          "text": "Поиск книг",
+          "string_offset": "0x42760",
+          "string_size": 22
+        },
+        {
+          "slot": 4,
+          "offset": "0x34da30",
+          "bitmap_id": "0xb1fe",
+          "x": 345,
+          "y": 455,
+          "string_id": "0xa312",
+          "action": 3,
+          "text": "Файлы",
+          "string_offset": "0x4271c",
+          "string_size": 12
+        },
+        {
+          "slot": 5,
+          "offset": "0x34da40",
+          "bitmap_id": "0xb203",
+          "x": 345,
+          "y": 570,
+          "string_id": "0xa314",
+          "action": 2,
+          "text": "Фото",
+          "string_offset": "0x42734",
+          "string_size": 10
+        },
+        {
+          "slot": 6,
+          "offset": "0x34da50",
+          "bitmap_id": "0xb202",
+          "x": 345,
+          "y": 685,
+          "string_id": "0xa02b",
+          "action": 13,
+          "text": "Игры",
+          "string_offset": "0x3e838",
+          "string_size": 10
+        },
+        {
+          "slot": 7,
+          "offset": "0x34da60",
+          "bitmap_id": "0xb1fe",
+          "x": 345,
+          "y": 800,
+          "string_id": "0xa1dc",
+          "action": 14,
+          "text": "Календарь",
+          "string_offset": "0x40d54",
+          "string_size": 20
+        },
+        {
+          "slot": 8,
+          "offset": "0x34da70",
+          "bitmap_id": "0xb1fe",
+          "x": 345,
+          "y": 915,
+          "string_id": "0xa031",
+          "action": 5,
+          "text": "Опции",
+          "string_offset": "0x3e888",
+          "string_size": 12
+        }
+      ],
+      "checksums": {
+        "header": {
+          "computed": "0x843809d0",
+          "stored": "0x843809d0",
+          "field_offset": "0x7c"
+        },
+        "body": {
+          "computed": "0xc7395dfc",
+          "stored": "0xc7395dfc",
+          "field_offset": "0x413564"
+        },
+        "whole_file": {
+          "computed": "0xd9f767a7",
+          "stored": "0xd9f767a7",
+          "field_offset": "0x413568"
+        }
+      },
+      "previous_patch_checksums": {
+        "header": {
+          "computed": "0x843809d0",
+          "stored": "0x843809d0",
+          "field_offset": "0x7c"
+        },
+        "body": {
+          "computed": "0xd28a3f3f",
+          "stored": "0xc7395dfc",
+          "field_offset": "0x413564"
+        },
+        "whole_file": {
+          "computed": "0xf45b8adb",
+          "stored": "0xd9f767a7",
+          "field_offset": "0x413568"
+        }
+      }
+    }
+  },
+  "graphics": {
+    "sha256": "cecf7ebb7fe1c0fa707cd93c39b1da1eb4d98da050c3991b0d82c6d9b3ced29c",
+    "verified_images": 672,
+    "index_offset": "0x800",
+    "exported": [
+      {
+        "id": "0xb1c8",
+        "index": 456,
+        "record_offset": "0x1640",
+        "data_offset": "0x1eb3ac0",
+        "size": 776206,
+        "width": 758,
+        "height": 1024
+      },
+      {
+        "id": "0xb1ed",
+        "index": 493,
+        "record_offset": "0x1768",
+        "data_offset": "0x3a05bc4",
+        "size": 776206,
+        "width": 758,
+        "height": 1024
+      },
+      {
+        "id": "0xb1f2",
+        "index": 498,
+        "record_offset": "0x1790",
+        "data_offset": "0x3db9414",
+        "size": 34014,
+        "width": 170,
+        "height": 200
+      },
+      {
+        "id": "0xb1f4",
+        "index": 500,
+        "record_offset": "0x17a0",
+        "data_offset": "0x3e36c04",
+        "size": 34014,
+        "width": 170,
+        "height": 200
+      },
+      {
+        "id": "0xb1f8",
+        "index": 504,
+        "record_offset": "0x17c0",
+        "data_offset": "0x3ec1494",
+        "size": 776206,
+        "width": 758,
+        "height": 1024
+      },
+      {
+        "id": "0xb1fd",
+        "index": 509,
+        "record_offset": "0x17e8",
+        "data_offset": "0x422c7e4",
+        "size": 1694,
+        "width": 280,
+        "height": 6
+      },
+      {
+        "id": "0xb1fe",
+        "index": 510,
+        "record_offset": "0x17f0",
+        "data_offset": "0x422ce84",
+        "size": 34014,
+        "width": 170,
+        "height": 200
+      },
+      {
+        "id": "0xb202",
+        "index": 514,
+        "record_offset": "0x1810",
+        "data_offset": "0x4235ae0",
+        "size": 34014,
+        "width": 170,
+        "height": 200
+      },
+      {
+        "id": "0xb203",
+        "index": 515,
+        "record_offset": "0x1818",
+        "data_offset": "0x423dfc0",
+        "size": 34014,
+        "width": 170,
+        "height": 200
+      },
+      {
+        "id": "0xb204",
+        "index": 516,
+        "record_offset": "0x1820",
+        "data_offset": "0x42464a0",
+        "size": 34014,
+        "width": 170,
+        "height": 200
+      }
+    ]
+  }
+}

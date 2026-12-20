@@ -1,0 +1,45 @@
+"""Package tested R9.5 UI-font/wallpaper BASE pair on the confirmed R9.4 IMG."""
+import json,hashlib,shutil
+from native_sleep import HERE,EDITOR,BASE_DIR,BASE_HASH,NAME,fw
+
+def build():
+    verified=json.loads((HERE/'picker-verification.json').read_text());redraw=json.loads((HERE/'redraw-verification.json').read_text());reg=json.loads((HERE/'regressions.json').read_text());persist=json.loads((HERE/'persistence-verification.json').read_text());off=json.loads((HERE/'poweroff-verification.json').read_text());offmenu=json.loads((HERE/'poweroff-menu-verification.json').read_text());fonts=json.loads((HERE/'font-verification.json').read_text());assert fonts['methods']==9 and fonts['native_ui_initializer']
+    assert verified['cpu']=='ARM926EJ-S' and verified['methods']==14 and redraw['methods']==4 and persist['methods']==3 and persist['actual_native_file_wrappers'] and off['methods']==4 and offmenu['methods']==3
+    for name in ('picker-tests.log','redraw-tests.log','persistence-tests.log','poweroff-tests.log','poweroff-menu-tests.log','font-tests.log'):assert (HERE/name).read_text(encoding='utf-8').rstrip().endswith('OK'),name
+    out=EDITOR/'builds'/NAME;assert not out.exists(),'Preserve published builds'
+    oldm=json.loads((BASE_DIR/'manifest.json').read_text(encoding='utf-8'));image=(BASE_DIR/oldm['image_filename']).read_bytes();assert fw.digest(image)==BASE_HASH
+    volume=fw.Fat16(memoryview(image)[fw.VOLUME:-32]);entries=volume.files();before=bytes(volume.data);changes={};new={}
+    for v in fw.VARIANTS:
+        raw=(HERE/(v+'.rkw')).read_bytes();meta=json.loads((HERE/(v+'.json')).read_text());payload=(HERE/(v+'-SLEEP.BIN')).read_bytes()
+        assert fw.digest(raw)==meta['output_sha256']==verified['files'][v]==redraw['files'][v]==reg[v]['base_sha256']==persist['files'][v]==off['files'][v]==offmenu['files'][v]==fonts['files'][v] and fw.check_crc(raw)
+        assert fw.digest(payload)==meta['module']['sha256']
+        path=v+'/BASE.RKW';assert len(raw)==entries[path][2];volume.write(entries[path],raw);changes[path]=raw
+        path=v+'/SLEEP.BIN';volume.write(entries[path],payload);changes[path]=payload
+    after=volume.files();assert set(after)==set(entries)|set(new)
+    for path,(_,chain,size) in after.items():
+        if path in changes:expected=changes[path]
+        else:
+            _,oldchain,n=entries[path];expected=b''.join(before[volume.offset(c):volume.offset(c)+4096] for c in oldchain)[:n]
+        assert volume.read(chain,size)==expected,path
+    cursor=0
+    for a,b in sorted(volume.allowed):assert before[cursor:a]==volume.data[cursor:a];cursor=max(cursor,b)
+    assert before[cursor:]==volume.data[cursor:]
+    result=bytearray(image);result[fw.VOLUME:-32]=volume.data;result[-32:]=hashlib.md5(result[:-32]).hexdigest().encode('ascii')
+    assert len(result)==len(image) and result[:fw.VOLUME]==image[:fw.VOLUME]
+    out.mkdir(parents=True);name=fw.image_filename(NAME);(out/name).write_bytes(result);assert fw.digest((out/name).read_bytes())==fw.digest(result)
+    check=fw.Fat16(memoryview(result)[fw.VOLUME:-32]);final=check.files()
+    for p,b in changes.items():assert check.read(final[p][1],final[p][2])==b
+    manifest={'image_filename':name,'output_sha256':fw.digest(result),'size':len(result),'base_image':str(BASE_DIR/oldm['image_filename']),'base_sha256':BASE_HASH,'base_boot_and_sleep_hardware_confirmed':True,'hardware_tested':False,'files':{p:{'sha256':fw.digest(b),'size':len(b)} for p,b in changes.items()},'added_files':list(new),'unchanged_files':len(entries)-4,'boot_prefix_unchanged':True,'bitmaps_and_fonts_identical_to_r9_4':True,'ui_font_init_uses_cache_only':True,'no_configuration_io_during_boot':True,'picker_load_trigger':'explicit Options menu, first main-menu input or native shutdown creation','frame':'native rectangle fill 680x68 at x=32, rowY-14, border=3','normal_font':26,'selected_font':29,'setting':'Опции → Обои → Сон → Выбрать файл','formats':['BMP 758x1024 8-bit BI_RGB'],'settings':['SLEEP.SET','SLEEP.PTH','POWEROFF.SET','POWEROFF.PTH','UIFONT.SET','UIFONT.PTH'],'font_verification':fonts,'ui_font_setting':'Опции → Шрифты → Шрифт интерфейса','ui_font_default':'PressStart','ui_font_limit_bytes':2097152,'ui_font_path_encoding':'printable ASCII','ui_font_restore':'first main-menu key input after startup','poweroff_verification':off,'poweroff_menu_verification':offmenu,'poweroff_native_bitmap':True,'poweroff_setting':'Опции → Обои → Выключение → Выбрать файл','poweroff_default':'stock','menu_choices':['По умолчанию','Выбрать файл'],'current_path_footer':True,'native_rename_api_removed':True,'final_destination_readback':True,'persistence_verification':persist,'backward_compatible_default':'Screens/sleep.bmp on D/E if SLEEP.PTH is absent','picker_verification':verified,'redraw_verification':redraw,'regression_cases':sum(x['arm_cases'] for x in reg.values())}
+    (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8');(out/'SHA256SUMS.txt').write_text(fw.digest(result)+'  '+name+'\n',encoding='ascii')
+    for file in ('README.md','scope.md','timeline.md','2026-12-04_reverse-dexp-ui-font-report.md','picker-verification.json','picker-tests.log','persistence-verification.json','persistence-tests.log','poweroff-verification.json','poweroff-tests.log','poweroff-menu-verification.json','poweroff-menu-tests.log','font-verification.json','font-tests.log','redraw-verification.json','redraw-tests.log','regressions.json','regression-tests.log','SYSTEM.json','SYSTEM00.json','preview-options.png','preview-wallpapers.png','preview-fonts.png','preview-ui-font.png','preview-ttf-picker.png','preview-sleep-choice.png','preview-poweroff-choice.png','preview-file-picker.png'):
+        shutil.copy2(HERE/file,out/file)
+    source=out/'source';source.mkdir()
+    for file in list(HERE.glob('*.py'))+[HERE/'picker.c',HERE/'ui.c']:shutil.copy2(file,source/file.name)
+    for v in fw.VARIANTS:
+        (source/v).mkdir()
+        for file in ('api.h','picker.o','compile.log'):shutil.copy2(HERE/v/file,source/v/file)
+    shutil.copy2(HERE.parent/'dexp-minimal-r6/convert_screen.py',out/'convert_screen.py')
+    inventory={str(p.relative_to(out)).replace('\\','/'):fw.digest(p.read_bytes()) for p in out.rglob('*') if p.is_file()}
+    (out/'artifact-hashes.json').write_text(json.dumps(inventory,ensure_ascii=False,indent=2),encoding='utf-8');(HERE/'artifacts.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
+    print(json.dumps({'image':str(out/name),'sha256':fw.digest(result),'size':len(result),'added_files':list(new),'unchanged_files':len(entries)-4},ensure_ascii=False),flush=True)
+if __name__=='__main__':build()

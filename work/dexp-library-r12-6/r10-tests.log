@@ -1,0 +1,16 @@
+test_all_eight_css_bindings_persist_native_files_and_string_copy (__main__.R10Tests.test_all_eight_css_bindings_persist_native_files_and_string_copy) ... ok
+test_brightness_layout_and_original_hardware_keys (__main__.R10Tests.test_brightness_layout_and_original_hardware_keys) ... ok
+test_css_bad_selection_and_write_failure_leave_previous_setting (__main__.R10Tests.test_css_bad_selection_and_write_failure_leave_previous_setting) ... ok
+test_css_format_numbers_match_actual_native_format_names (__main__.R10Tests.test_css_format_numbers_match_actual_native_format_names) ... ok
+test_css_missing_corrupt_default_and_no_boot_configuration (__main__.R10Tests.test_css_missing_corrupt_default_and_no_boot_configuration) ... ok
+test_css_utf8_bom_comments_quotes_and_extension_filter (__main__.R10Tests.test_css_utf8_bom_comments_quotes_and_extension_filter) ... ok
+test_customization_hierarchy_and_root_wrap_both_variants (__main__.R10Tests.test_customization_hierarchy_and_root_wrap_both_variants) ... ok
+test_eight_actual_firmware_css_files_can_be_selected (__main__.R10Tests.test_eight_actual_firmware_css_files_can_be_selected) ... ok
+test_list_counter_adapters_format_hide_single_and_preserve_book (__main__.R10Tests.test_list_counter_adapters_format_hide_single_and_preserve_book) ... ok
+test_search_pagination_computed_without_footer (__main__.R10Tests.test_search_pagination_computed_without_footer) ... ok
+test_wallpaper_requirements_and_removed_footer (__main__.R10Tests.test_wallpaper_requirements_and_removed_footer) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 112.252s
+
+OK

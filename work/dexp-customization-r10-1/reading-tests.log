@@ -1,0 +1,14 @@
+test_absolute_cpp_path_and_both_callers_use_same_helper (__main__.ReadingTests.test_absolute_cpp_path_and_both_callers_use_same_helper) ... ok
+test_all_slots_paths_reset_and_reread (__main__.ReadingTests.test_all_slots_paths_reset_and_reread) ... ok
+test_four_files_modes_and_manual_style_family_assignment (__main__.ReadingTests.test_four_files_modes_and_manual_style_family_assignment) ... ok
+test_missing_bad_font_or_bad_record_keeps_stock (__main__.ReadingTests.test_missing_bad_font_or_bad_record_keeps_stock) ... ok
+test_native_labels_only_reading_menu_and_repeat_selection (__main__.ReadingTests.test_native_labels_only_reading_menu_and_repeat_selection) ... ok
+test_regular_default_and_cancel_free_context (__main__.ReadingTests.test_regular_default_and_cancel_free_context) ... ok
+test_regular_ttf_all_styles_independent_and_cold (__main__.ReadingTests.test_regular_ttf_all_styles_independent_and_cold) ... ok
+test_six_slots_native_descriptor_default_and_boot (__main__.ReadingTests.test_six_slots_native_descriptor_default_and_boot) ... ok
+test_write_failure_previous_paths_preserved (__main__.ReadingTests.test_write_failure_previous_paths_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 72.696s
+
+OK

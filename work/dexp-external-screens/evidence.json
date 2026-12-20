@@ -1,0 +1,199 @@
+{
+  "analysis_type": "static, local, no flashing",
+  "modules": {
+    "SYSTEM": {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02\\firmware\\SYSTEM\\BASE.RKW",
+      "size": 4272428,
+      "sha256": "951ab3cd255ca6054f6ca1c87ce61cbe9c8372837848030c6f86ff351d7c2a0d",
+      "signature": "KRDL",
+      "bias": "0x6000be54",
+      "regions": {
+        "shutdown_lifecycle": [
+          "0x60011cd8",
+          "0x60012014"
+        ],
+        "sleep_create": [
+          "0x60049184",
+          "0x600492e4"
+        ],
+        "sleep_destroy_paint": [
+          "0x60049aa8",
+          "0x60049c08"
+        ],
+        "resource_load": [
+          "0x600755b0",
+          "0x60075880"
+        ],
+        "draw_gray_buffer": [
+          "0x60077be0",
+          "0x60077c6c"
+        ],
+        "draw_resource": [
+          "0x600783b4",
+          "0x60078470"
+        ],
+        "file_wrappers": [
+          "0x6009d17c",
+          "0x6009d1fc"
+        ],
+        "resource_file_read": [
+          "0x600a692c",
+          "0x600a69e4"
+        ],
+        "png_reader": [
+          "0x60133ef8",
+          "0x60134168"
+        ]
+      },
+      "fresh_disassembly_instructions_checked": 879,
+      "byte_mismatches": [],
+      "shutdown_background_rid": "0xb1db",
+      "shutdown_first_frame_rid": "0xb1eb",
+      "sleep_config_va": "0x602e019c",
+      "sleep_config": [
+        "0x80000",
+        "0x8ff00",
+        "0x8ff00",
+        "0x8ff00",
+        "0xb1ec",
+        "0xb1ec"
+      ],
+      "resource_draw_calls": {
+        "0x60011f48": "0x600783b4",
+        "0x60011fa4": "0x600783b4",
+        "0x60011fc4": "0x600783b4",
+        "0x60011fe4": "0x600783b4",
+        "0x60049bd4": "0x600783b4",
+        "0x60049bf4": "0x600783b4"
+      }
+    },
+    "SYSTEM00": {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02\\firmware\\SYSTEM00\\BASE.RKW",
+      "size": 4273516,
+      "sha256": "8f9b6092372fd234766241c5cbcdc4ee95b6bc4286ff8fde5f53ca965df05a8a",
+      "signature": "KRDL",
+      "bias": "0x6000be54",
+      "regions": {
+        "shutdown_lifecycle": [
+          "0x60011cd8",
+          "0x60012014"
+        ],
+        "sleep_create": [
+          "0x60049174",
+          "0x600492d4"
+        ],
+        "sleep_destroy_paint": [
+          "0x60049a98",
+          "0x60049bf8"
+        ],
+        "resource_load": [
+          "0x60075594",
+          "0x60075864"
+        ],
+        "draw_gray_buffer": [
+          "0x60077bc4",
+          "0x60077c50"
+        ],
+        "draw_resource": [
+          "0x60078398",
+          "0x60078454"
+        ]
+      },
+      "fresh_disassembly_instructions_checked": 645,
+      "byte_mismatches": [],
+      "shutdown_background_rid": "0xb1db",
+      "shutdown_first_frame_rid": "0xb1d7",
+      "sleep_config_va": "0x602e03e0",
+      "sleep_config": [
+        "0x80000",
+        "0x8ff00",
+        "0x8ff00",
+        "0x8ff00",
+        "0xb1d8",
+        "0xb1d8"
+      ],
+      "resource_draw_calls": {
+        "0x60011f48": "0x60078398",
+        "0x60011fa4": "0x60078398",
+        "0x60011fc4": "0x60078398",
+        "0x60011fe4": "0x60078398",
+        "0x60049bc4": "0x60078398",
+        "0x60049be4": "0x60078398"
+      }
+    }
+  },
+  "resources": {
+    "0xb1db": {
+      "offset": "0x2cb2aa4",
+      "size": 776206,
+      "width": 758,
+      "height": 1024,
+      "bits_per_pixel": 8,
+      "storage_type": 4,
+      "header_hex": "f602000408000400cdcdcdcdcdcd",
+      "record_sha256": "c314fed2455d07bab41d286a5567ab54d073c2ab6f13ecde3aff0d7d7a82deca",
+      "preview": "original-b1db.png",
+      "preview_sha256": "f514431fc6e95e533e425822e1e95d085699773f73fc5fdafff19c6ad9486f7e"
+    },
+    "0xb1eb": {
+      "offset": "0x388aba4",
+      "size": 776206,
+      "width": 758,
+      "height": 1024,
+      "bits_per_pixel": 8,
+      "storage_type": 4,
+      "header_hex": "f602000408000400cdcdcdcdcdcd",
+      "record_sha256": "b2bc4f6ed8ed27cdbed29ac02bf10a1de1ae68ca0f7e1d90679e9a153d54cb16",
+      "preview": "original-b1eb.png",
+      "preview_sha256": "d590e84a908232422eb3653fafe7d7a556d5c638056d838054cef4ac3aed016e"
+    },
+    "0xb1ec": {
+      "offset": "0x39483b4",
+      "size": 776206,
+      "width": 758,
+      "height": 1024,
+      "bits_per_pixel": 8,
+      "storage_type": 4,
+      "header_hex": "f602000408000400cdcdcdcdcdcd",
+      "record_sha256": "456d8a2aa5af14c77c9249498ec2f68d3f5f0f8007742825589c4456f6e3c2c5",
+      "preview": "original-b1ec.png",
+      "preview_sha256": "23417a957b506d58279c40bb0dc60fe989fa7418630d0f2dbcdc3c26c29141d4"
+    },
+    "0xb1d7": {
+      "offset": "0x29bca64",
+      "size": 776206,
+      "width": 758,
+      "height": 1024,
+      "bits_per_pixel": 8,
+      "storage_type": 4,
+      "header_hex": "f602000408000400cdcdcdcdcdcd",
+      "record_sha256": "b72c1be2c0ddb448f862cba5046b51d65bfc8b04b0328d6c01b7c98c755f74a1",
+      "preview": "original-b1d7.png",
+      "preview_sha256": "aade4ca1ac977ba8d9d605c9071450542e885833295da1f3c46c0ce37da878d9"
+    },
+    "0xb1d8": {
+      "offset": "0x2a7a274",
+      "size": 776206,
+      "width": 758,
+      "height": 1024,
+      "bits_per_pixel": 8,
+      "storage_type": 4,
+      "header_hex": "f602000408000400cdcdcdcdcdcd",
+      "record_sha256": "a633b87486d04ed6c04c857311a67cf0beef957e825b598502ca95340887e050",
+      "preview": "original-b1d8.png",
+      "preview_sha256": "268400b4c5fca03bb86f4257449996413666d3cde4753dda162ab59c9584d10e"
+    }
+  },
+  "bitmap": {
+    "path": "firmware/RESOURCE/BID/BMP0.BIN",
+    "sha256": "cecf7ebb7fe1c0fa707cd93c39b1da1eb4d98da050c3991b0d82c6d9b3ced29c",
+    "size": 81059732
+  },
+  "limits": [
+    "No patch or flashable image produced.",
+    "Filesystem availability of the user volume at the proposed hook needs a hardware test.",
+    "BMP filenames and folder are a proposed interface, not existing firmware support.",
+    "Internal/user volume letter and available RAM were not verified on hardware.",
+    "PNG code exists, but arbitrary PNG modes and full-screen reuse are not validated."
+  ]
+}

@@ -1,0 +1,4456 @@
+{
+  "variant": "SYSTEM",
+  "base_sha256": "5f7c35d50706906b6cd73095d35f47bf9a71912be9dfe91410bcc1004d182ae0",
+  "output_sha256": "949f2f063ebc5cfebc74c78ecb73a0274ea86adfe634d7c663e07037a95b4ede",
+  "allocations": [
+    {
+      "name": "sleep setting paths",
+      "address": 1611687456,
+      "size": 56
+    },
+    {
+      "name": "sleep setting rb",
+      "address": 1610786176,
+      "size": 4
+    },
+    {
+      "name": "sleep title",
+      "address": 1610881812,
+      "size": 28
+    },
+    {
+      "name": "sleep read setting fragment 0",
+      "address": 1611578432,
+      "size": 180
+    },
+    {
+      "name": "sleep native 0x60029b00",
+      "address": 1610773844,
+      "size": 8
+    },
+    {
+      "name": "sleep native 0x60026a84",
+      "address": 1610779680,
+      "size": 8
+    },
+    {
+      "name": "sleep key fragment 0",
+      "address": 1611604204,
+      "size": 272
+    },
+    {
+      "name": "sleep key fragment 1",
+      "address": 1611604476,
+      "size": 172
+    },
+    {
+      "name": "sleep choose decoder fragment 0",
+      "address": 1611578612,
+      "size": 44
+    },
+    {
+      "name": "sleep label fragment 0",
+      "address": 1610783320,
+      "size": 116
+    },
+    {
+      "name": "choice paint dispatch",
+      "address": 1611710048,
+      "size": 64
+    },
+    {
+      "name": "choice explicit module load",
+      "address": 1611613540,
+      "size": 48
+    },
+    {
+      "name": "picker safe opendir",
+      "address": 1610783436,
+      "size": 12
+    },
+    {
+      "name": "picker strict BMP fragment 0",
+      "address": 1611604648,
+      "size": 280
+    },
+    {
+      "name": "picker strict BMP fragment 1",
+      "address": 1611565352,
+      "size": 264
+    },
+    {
+      "name": "picker strict BMP fragment 2",
+      "address": 1610775148,
+      "size": 276
+    },
+    {
+      "name": "picker strict BMP fragment 3",
+      "address": 1611565288,
+      "size": 52
+    },
+    {
+      "name": "coordinate focus frame",
+      "address": 1611565616,
+      "size": 116
+    },
+    {
+      "name": "sleep path record name",
+      "address": 1611729412,
+      "size": 28
+    },
+    {
+      "name": "configured sleep BMP fragment 0",
+      "address": 1611577888,
+      "size": 272
+    },
+    {
+      "name": "configured sleep BMP fragment 1",
+      "address": 1610775424,
+      "size": 104
+    },
+    {
+      "name": "picker module cache",
+      "address": 1610755236,
+      "size": 4
+    },
+    {
+      "name": "picker internal module path",
+      "address": 1611674540,
+      "size": 20
+    },
+    {
+      "name": "poweroff creator dispatch",
+      "address": 1610910368,
+      "size": 56
+    },
+    {
+      "name": "poweroff paint dispatch",
+      "address": 1610912836,
+      "size": 28
+    },
+    {
+      "name": "poweroff destroy dispatch",
+      "address": 1610912932,
+      "size": 28
+    },
+    {
+      "name": "poweroff resource dispatch",
+      "address": 1611687396,
+      "size": 52
+    },
+    {
+      "name": "legacy menu writer dispatch",
+      "address": 1610912800,
+      "size": 32
+    },
+    {
+      "name": "original poweroff create",
+      "address": 1610760832,
+      "size": 8
+    },
+    {
+      "name": "original poweroff paint",
+      "address": 1611565340,
+      "size": 8
+    },
+    {
+      "name": "original poweroff destroy",
+      "address": 1611687448,
+      "size": 8
+    },
+    {
+      "name": "original poweroff resource",
+      "address": 1611447580,
+      "size": 8
+    },
+    {
+      "name": "original reading descriptor",
+      "address": 1611447588,
+      "size": 8
+    },
+    {
+      "name": "original reading join",
+      "address": 1611609520,
+      "size": 8
+    },
+    {
+      "name": "original reading label",
+      "address": 1611609528,
+      "size": 8
+    },
+    {
+      "name": "original reading battery_paint",
+      "address": 1611695224,
+      "size": 8
+    },
+    {
+      "name": "original reading dialog_create",
+      "address": 1611695232,
+      "size": 8
+    },
+    {
+      "name": "original reading ft_new",
+      "address": 1611729440,
+      "size": 8
+    },
+    {
+      "name": "original reading ft_destroy",
+      "address": 1611729448,
+      "size": 8
+    },
+    {
+      "name": "original reading css",
+      "address": 1610913324,
+      "size": 8
+    },
+    {
+      "name": "original reading light",
+      "address": 1610913332,
+      "size": 8
+    },
+    {
+      "name": "original reading search",
+      "address": 1610913340,
+      "size": 8
+    },
+    {
+      "name": "original reading open",
+      "address": 1610913528,
+      "size": 8
+    },
+    {
+      "name": "original reading sid",
+      "address": 1610913536,
+      "size": 8
+    },
+    {
+      "name": "reading label SIDs",
+      "address": 1610913544,
+      "size": 12
+    },
+    {
+      "name": "render original update",
+      "address": 1611674560,
+      "size": 8
+    },
+    {
+      "name": "render original aa",
+      "address": 1611674568,
+      "size": 8
+    },
+    {
+      "name": "render original weight",
+      "address": 1611674576,
+      "size": 8
+    },
+    {
+      "name": "render original command",
+      "address": 1610913292,
+      "size": 8
+    },
+    {
+      "name": "render original glyph",
+      "address": 1610913300,
+      "size": 8
+    },
+    {
+      "name": "reader rendering menu item",
+      "address": 1610774992,
+      "size": 108
+    },
+    {
+      "name": "catalog original BookShelf",
+      "address": 1610913308,
+      "size": 8
+    },
+    {
+      "name": "screens explicit load fragment 0",
+      "address": 1611578160,
+      "size": 272
+    },
+    {
+      "name": "screens explicit load fragment 1",
+      "address": 1611747344,
+      "size": 92
+    },
+    {
+      "name": "screens root paint fragment 0",
+      "address": 1610785692,
+      "size": 260
+    },
+    {
+      "name": "cached UI font dispatch fragment 0",
+      "address": 1611723716,
+      "size": 32
+    },
+    {
+      "name": "deferred UI first main input fragment 0",
+      "address": 1610912968,
+      "size": 40
+    },
+    {
+      "name": "reading cached descriptor fragment 0",
+      "address": 1610913012,
+      "size": 32
+    },
+    {
+      "name": "reading cached join fragment 0",
+      "address": 1610913436,
+      "size": 32
+    },
+    {
+      "name": "reading cached label fragment 0",
+      "address": 1611565732,
+      "size": 32
+    },
+    {
+      "name": "reading cached battery_paint fragment 0",
+      "address": 1611708356,
+      "size": 32
+    },
+    {
+      "name": "reading cached ft_new fragment 0",
+      "address": 1610914236,
+      "size": 32
+    },
+    {
+      "name": "reading cached ft_destroy fragment 0",
+      "address": 1610912884,
+      "size": 32
+    },
+    {
+      "name": "reading cached css fragment 0",
+      "address": 1610775100,
+      "size": 32
+    },
+    {
+      "name": "reading cached light fragment 0",
+      "address": 1610910440,
+      "size": 32
+    },
+    {
+      "name": "reading cached search fragment 0",
+      "address": 1610772944,
+      "size": 32
+    },
+    {
+      "name": "reading cached open fragment 0",
+      "address": 1610772976,
+      "size": 32
+    },
+    {
+      "name": "reading cached sid fragment 0",
+      "address": 1611747436,
+      "size": 32
+    },
+    {
+      "name": "empty list footer fallback",
+      "address": 1610912916,
+      "size": 12
+    },
+    {
+      "name": "list header counter dispatch fragment 0",
+      "address": 1611747468,
+      "size": 32
+    },
+    {
+      "name": "sleep settings explicit preload fragment 0",
+      "address": 1611604928,
+      "size": 24
+    },
+    {
+      "name": "dialog module preload fragment 0",
+      "address": 1611604952,
+      "size": 20
+    },
+    {
+      "name": "render cached update fragment 0",
+      "address": 1611604972,
+      "size": 32
+    },
+    {
+      "name": "render cached aa fragment 0",
+      "address": 1613627828,
+      "size": 32
+    },
+    {
+      "name": "render cached weight fragment 0",
+      "address": 1613627860,
+      "size": 32
+    },
+    {
+      "name": "render cached glyph fragment 0",
+      "address": 1613627916,
+      "size": 32
+    },
+    {
+      "name": "reader render menu unavailable fallback fragment 0",
+      "address": 1613628004,
+      "size": 56
+    },
+    {
+      "name": "render cached command fragment 0",
+      "address": 1613627948,
+      "size": 32
+    },
+    {
+      "name": "render common GUI glyph fragment 0",
+      "address": 1610775528,
+      "size": 64
+    },
+    {
+      "name": "catalog cached entry fragment 0",
+      "address": 1611709872,
+      "size": 32
+    },
+    {
+      "name": "preserve native history mode fragment 0",
+      "address": 1613628060,
+      "size": 28
+    },
+    {
+      "name": "catalog media completion fragment 0",
+      "address": 1611709904,
+      "size": 36
+    },
+    {
+      "name": "library menu title",
+      "address": 1610775592,
+      "size": 24
+    },
+    {
+      "name": "library label adapter fragment 0",
+      "address": 1611709940,
+      "size": 76
+    }
+  ],
+  "reserves": [
+    [
+      1610786176,
+      1610786180
+    ],
+    [
+      1610773844,
+      1610773852
+    ],
+    [
+      1610774992,
+      1610775616
+    ],
+    [
+      1610778636,
+      1610778640
+    ],
+    [
+      1610779680,
+      1610779688
+    ],
+    [
+      1610781500,
+      1610781504
+    ],
+    [
+      1610783320,
+      1610783448
+    ],
+    [
+      1610788476,
+      1610788480
+    ],
+    [
+      1610760832,
+      1610760840
+    ],
+    [
+      1610757932,
+      1610757936
+    ],
+    [
+      1610755236,
+      1610755240
+    ],
+    [
+      1610881812,
+      1610881840
+    ],
+    [
+      1611447580,
+      1611447596
+    ],
+    [
+      1611565288,
+      1611565348
+    ],
+    [
+      1611565740,
+      1611565768
+    ],
+    [
+      1611578432,
+      1611578656
+    ],
+    [
+      1611604204,
+      1611605008
+    ],
+    [
+      1611609520,
+      1611609536
+    ],
+    [
+      1611613540,
+      1611613588
+    ],
+    [
+      1611674540,
+      1611674588
+    ],
+    [
+      1611687456,
+      1611687512
+    ],
+    [
+      1611694332,
+      1611694336
+    ],
+    [
+      1611695224,
+      1611695240
+    ],
+    [
+      1611698676,
+      1611698680
+    ],
+    [
+      1611708356,
+      1611708392
+    ],
+    [
+      1611709872,
+      1611710116
+    ],
+    [
+      1611723716,
+      1611723748
+    ],
+    [
+      1611729412,
+      1611729456
+    ]
+  ],
+  "released": [
+    {
+      "name": "poweroff window BMP pointer",
+      "address": 1611694332,
+      "size": 4
+    },
+    {
+      "name": "external poweroff BMP path",
+      "address": 1611613540,
+      "size": 48
+    },
+    {
+      "name": "external poweroff paint",
+      "address": 1611709872,
+      "size": 216
+    },
+    {
+      "name": "external poweroff preload",
+      "address": 1611565288,
+      "size": 60
+    },
+    {
+      "name": "external poweroff release",
+      "address": 1611729412,
+      "size": 44
+    }
+  ],
+  "restored_shutdown": [
+    {
+      "address": 1610686168,
+      "before": 3926124468,
+      "after": 3912056880
+    },
+    {
+      "address": 1610685748,
+      "before": 3926088427,
+      "after": 3844988932
+    },
+    {
+      "address": 1610685656,
+      "before": 3926129481,
+      "after": 3912056848
+    }
+  ],
+  "hooks": [
+    {
+      "address": 1610783488,
+      "before": 3912060400,
+      "after": 3926073832,
+      "adapter": 1611604648
+    },
+    {
+      "address": 1610771076,
+      "before": 3912060920,
+      "after": 3926076824,
+      "adapter": 1611604204
+    },
+    {
+      "address": 1611580136,
+      "before": 3942642061,
+      "after": 3942645377,
+      "adapter": 1611578612
+    }
+  ],
+  "api": {
+    "open": 1611931288,
+    "close": 1611928848,
+    "malloc": 1611049380,
+    "free": 1611051508,
+    "gray": 1611709684,
+    "clear": 1611136392,
+    "read": 1611928944,
+    "write": 1611929000,
+    "create": 1611140420,
+    "close_win": 1611133668,
+    "invalidate": 1611133184,
+    "normalize": 1611203972,
+    "select": 1610770568,
+    "bitmap": 1611705000,
+    "label": 1611708196,
+    "fill": 1611099316,
+    "sid_draw": 1611705616,
+    "utf_draw": 1611705376,
+    "sid_width": 1611107640,
+    "utf_width": 1611104136,
+    "angle_get": 1611704676,
+    "format_get": 1611552580,
+    "getitem": 1611216584,
+    "frame": 1611565616,
+    "decode": 1611604648,
+    "mode_write": 1610912800,
+    "opendir": 1611929416,
+    "readdir": 1611929852,
+    "closedir": 1611929960,
+    "unlink": 1611931608,
+    "seek": 1611929056,
+    "tell": 1611929232,
+    "font_make": 1611153076,
+    "font_free": 1611153316,
+    "font_load": 1611153500,
+    "ui_init": 1611151048,
+    "ft_error": 1614136800,
+    "ft_face": 1614136604,
+    "original_poweroff_create": 1610760832,
+    "original_poweroff_paint": 1611565340,
+    "original_poweroff_destroy": 1611687448,
+    "window_bitmap": 1611105204,
+    "window_bitmap90": 1611087184,
+    "window_bitmap180": 1611083888,
+    "window_bitmap270": 1611082800,
+    "bitmap_header": 1615453640,
+    "original_descriptor": 1611447588,
+    "descriptor_new": 1612024408,
+    "descriptor_free": 1612024684,
+    "original_join": 1611609520,
+    "string_copy": 1613560852,
+    "original_label": 1611609528,
+    "original_battery_paint": 1611695224,
+    "reading_table": 1614172460,
+    "reading_sids": 1610913544,
+    "original_ft_new": 1611729440,
+    "original_ft_destroy": 1611729448,
+    "ft_done": 1611954520,
+    "font_face": 1611154292,
+    "font_update": 1611154488,
+    "font_cmap": 1611154652,
+    "font_glyph": 1611155248,
+    "glyph_done": 1611989516,
+    "original_css": 1610913324,
+    "original_light": 1610913332,
+    "original_search": 1610913340,
+    "string_ctor": 1612506236,
+    "udiv": 1613441284,
+    "options_state": 1614113968,
+    "light_on": 1614136384,
+    "original_open": 1610913528,
+    "original_sid": 1610913536,
+    "mkdir": 1611932224,
+    "attr_get": 1611922832,
+    "attr_set": 1611922180,
+    "header0_start": 1610885552,
+    "header0_end": 1610887600,
+    "header1_start": 1611422112,
+    "header1_end": 1611424856,
+    "header2_start": 1611444404,
+    "header2_end": 1611445476,
+    "header3_start": 1611596236,
+    "header3_end": 1611598424,
+    "header4_start": 1611602240,
+    "header4_end": 1611603396,
+    "header5_start": 1611614220,
+    "header5_end": 1611615744,
+    "header6_start": 1611670860,
+    "header6_end": 1611673864,
+    "header7_start": 1611683392,
+    "header7_end": 1611686648,
+    "header8_start": 1611689812,
+    "header8_end": 1611691936,
+    "render_original_update": 1611674560,
+    "render_original_aa": 1611674568,
+    "render_original_weight": 1611674576,
+    "render_original_command": 1610913292,
+    "render_original_glyph": 1610913300,
+    "render_ui_state": 1614136400,
+    "render_manager": 1614526332,
+    "render_weight_get": 1612765480,
+    "render_font_index": 1611704852,
+    "render_font_reset": 1611550996,
+    "render_bitmap_convert": 1611977444,
+    "render_bitmap_done": 1611977368,
+    "catalog_original": 1610913308,
+    "cat_memclear": 1613386892,
+    "timer_set": 1611289444,
+    "timer_kill": 1611289768,
+    "book_new": 1612016208,
+    "book_free": 1612016272,
+    "book_name": 1612014840,
+    "book_dir": 1612014924,
+    "book_id": 1612013984,
+    "book_info": 1611656824,
+    "book_parse": 1612020764,
+    "book_info_path": 1611662752,
+    "app_launch": 1611136468
+  },
+  "root": 10113,
+  "choice": 27168,
+  "count": 7,
+  "sids": [
+    41558,
+    41682,
+    41686,
+    41684,
+    41761,
+    41798,
+    41683
+  ],
+  "prototype": 1614114548,
+  "table": 1614113992,
+  "read": 1611578432,
+  "write": 1610912800,
+  "paint": 1611710048,
+  "key": 1611604204,
+  "create": 1611613540,
+  "draw": 1610783320,
+  "oldpaint": 1610773844,
+  "oldkey": 1610779680,
+  "oldload": 1611565348,
+  "sleep": 1611578612,
+  "paths": 1611687456,
+  "strings": {
+    "title": 1610881812,
+    "stock": 1611708356,
+    "disk": 1611723716,
+    "error": 1611565740
+  },
+  "file": "SLEEP.SET",
+  "format": {
+    "stock": "S0",
+    "disk": "S1",
+    "default": "disk"
+  },
+  "boot_io": false,
+  "external_poweroff": false,
+  "custom_module": false,
+  "extra_touch_reserves": false,
+  "code_bytes": 1724,
+  "free_bytes": 200,
+  "paint_fix_hooks": [
+    {
+      "address": 1610783488,
+      "before": 3942643673,
+      "after": 3926073832,
+      "adapter": 1611604648
+    }
+  ],
+  "paint_fix_allocations": [
+    {
+      "name": "sleep label fragment 0",
+      "address": 1610783320,
+      "size": 116
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1611604648,
+      "size": 308
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1610775148,
+      "size": 132
+    }
+  ],
+  "released_paint": [
+    {
+      "name": "sleep label fragment 0",
+      "address": 1610783320,
+      "size": 92
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1610775148,
+      "size": 308
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1610775456,
+      "size": 108
+    }
+  ],
+  "native_full_fill": true,
+  "normal_font": 26,
+  "selected_font": 29,
+  "text_left": 48,
+  "frame_x": 32,
+  "first_y": 112,
+  "pitch": 96,
+  "unchanged_sleep_logic": true,
+  "released_menu_code": [
+    {
+      "name": "sleep stock label",
+      "address": 1611447580,
+      "size": 16
+    },
+    {
+      "name": "sleep disk label",
+      "address": 1611609520,
+      "size": 16
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1611604648,
+      "size": 308
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1610775148,
+      "size": 132
+    }
+  ],
+  "new_allocations": [
+    {
+      "name": "poweroff creator dispatch",
+      "address": 1610910368,
+      "size": 56
+    },
+    {
+      "name": "poweroff paint dispatch",
+      "address": 1610912836,
+      "size": 28
+    },
+    {
+      "name": "poweroff destroy dispatch",
+      "address": 1610912932,
+      "size": 28
+    },
+    {
+      "name": "poweroff resource dispatch",
+      "address": 1611687396,
+      "size": 52
+    },
+    {
+      "name": "legacy menu writer dispatch",
+      "address": 1610912800,
+      "size": 32
+    },
+    {
+      "name": "original poweroff create",
+      "address": 1610760832,
+      "size": 8
+    },
+    {
+      "name": "original poweroff paint",
+      "address": 1611565340,
+      "size": 8
+    },
+    {
+      "name": "original poweroff destroy",
+      "address": 1611687448,
+      "size": 8
+    },
+    {
+      "name": "original poweroff resource",
+      "address": 1611447580,
+      "size": 8
+    },
+    {
+      "name": "original reading descriptor",
+      "address": 1611447588,
+      "size": 8
+    },
+    {
+      "name": "original reading join",
+      "address": 1611609520,
+      "size": 8
+    },
+    {
+      "name": "original reading label",
+      "address": 1611609528,
+      "size": 8
+    },
+    {
+      "name": "original reading battery_paint",
+      "address": 1611695224,
+      "size": 8
+    },
+    {
+      "name": "original reading dialog_create",
+      "address": 1611695232,
+      "size": 8
+    },
+    {
+      "name": "original reading ft_new",
+      "address": 1611729440,
+      "size": 8
+    },
+    {
+      "name": "original reading ft_destroy",
+      "address": 1611729448,
+      "size": 8
+    },
+    {
+      "name": "original reading css",
+      "address": 1610913324,
+      "size": 8
+    },
+    {
+      "name": "original reading light",
+      "address": 1610913332,
+      "size": 8
+    },
+    {
+      "name": "original reading search",
+      "address": 1610913340,
+      "size": 8
+    },
+    {
+      "name": "original reading open",
+      "address": 1610913528,
+      "size": 8
+    },
+    {
+      "name": "original reading sid",
+      "address": 1610913536,
+      "size": 8
+    },
+    {
+      "name": "reading label SIDs",
+      "address": 1610913544,
+      "size": 12
+    },
+    {
+      "name": "render original update",
+      "address": 1611674560,
+      "size": 8
+    },
+    {
+      "name": "render original aa",
+      "address": 1611674568,
+      "size": 8
+    },
+    {
+      "name": "render original weight",
+      "address": 1611674576,
+      "size": 8
+    },
+    {
+      "name": "render original command",
+      "address": 1610913292,
+      "size": 8
+    },
+    {
+      "name": "render original glyph",
+      "address": 1610913300,
+      "size": 8
+    },
+    {
+      "name": "reader rendering menu item",
+      "address": 1610774992,
+      "size": 108
+    },
+    {
+      "name": "catalog original BookShelf",
+      "address": 1610913308,
+      "size": 8
+    },
+    {
+      "name": "screens explicit load fragment 0",
+      "address": 1611578160,
+      "size": 272
+    },
+    {
+      "name": "screens explicit load fragment 1",
+      "address": 1611747344,
+      "size": 92
+    },
+    {
+      "name": "screens root paint fragment 0",
+      "address": 1610785692,
+      "size": 260
+    },
+    {
+      "name": "cached UI font dispatch fragment 0",
+      "address": 1611723716,
+      "size": 32
+    },
+    {
+      "name": "deferred UI first main input fragment 0",
+      "address": 1610912968,
+      "size": 40
+    },
+    {
+      "name": "reading cached descriptor fragment 0",
+      "address": 1610913012,
+      "size": 32
+    },
+    {
+      "name": "reading cached join fragment 0",
+      "address": 1610913436,
+      "size": 32
+    },
+    {
+      "name": "reading cached label fragment 0",
+      "address": 1611565732,
+      "size": 32
+    },
+    {
+      "name": "reading cached battery_paint fragment 0",
+      "address": 1611708356,
+      "size": 32
+    },
+    {
+      "name": "reading cached ft_new fragment 0",
+      "address": 1610914236,
+      "size": 32
+    },
+    {
+      "name": "reading cached ft_destroy fragment 0",
+      "address": 1610912884,
+      "size": 32
+    },
+    {
+      "name": "reading cached css fragment 0",
+      "address": 1610775100,
+      "size": 32
+    },
+    {
+      "name": "reading cached light fragment 0",
+      "address": 1610910440,
+      "size": 32
+    },
+    {
+      "name": "reading cached search fragment 0",
+      "address": 1610772944,
+      "size": 32
+    },
+    {
+      "name": "reading cached open fragment 0",
+      "address": 1610772976,
+      "size": 32
+    },
+    {
+      "name": "reading cached sid fragment 0",
+      "address": 1611747436,
+      "size": 32
+    },
+    {
+      "name": "empty list footer fallback",
+      "address": 1610912916,
+      "size": 12
+    },
+    {
+      "name": "list header counter dispatch fragment 0",
+      "address": 1611747468,
+      "size": 32
+    },
+    {
+      "name": "sleep settings explicit preload fragment 0",
+      "address": 1611604928,
+      "size": 24
+    },
+    {
+      "name": "dialog module preload fragment 0",
+      "address": 1611604952,
+      "size": 20
+    },
+    {
+      "name": "render cached update fragment 0",
+      "address": 1611604972,
+      "size": 32
+    },
+    {
+      "name": "render cached aa fragment 0",
+      "address": 1613627828,
+      "size": 32
+    },
+    {
+      "name": "render cached weight fragment 0",
+      "address": 1613627860,
+      "size": 32
+    },
+    {
+      "name": "render cached glyph fragment 0",
+      "address": 1613627916,
+      "size": 32
+    },
+    {
+      "name": "reader render menu unavailable fallback fragment 0",
+      "address": 1613628004,
+      "size": 56
+    },
+    {
+      "name": "render cached command fragment 0",
+      "address": 1613627948,
+      "size": 32
+    },
+    {
+      "name": "render common GUI glyph fragment 0",
+      "address": 1610775528,
+      "size": 64
+    },
+    {
+      "name": "catalog cached entry fragment 0",
+      "address": 1611709872,
+      "size": 32
+    },
+    {
+      "name": "preserve native history mode fragment 0",
+      "address": 1613628060,
+      "size": 28
+    },
+    {
+      "name": "catalog media completion fragment 0",
+      "address": 1611709904,
+      "size": 36
+    },
+    {
+      "name": "library menu title",
+      "address": 1610775592,
+      "size": 24
+    },
+    {
+      "name": "library label adapter fragment 0",
+      "address": 1611709940,
+      "size": 76
+    }
+  ],
+  "new_reserves": [
+    [
+      1610757932,
+      1610757936
+    ],
+    [
+      1610760832,
+      1610760840
+    ],
+    [
+      1610772944,
+      1610773016
+    ],
+    [
+      1610774992,
+      1610775148
+    ],
+    [
+      1610775528,
+      1610775616
+    ],
+    [
+      1610778636,
+      1610778640
+    ],
+    [
+      1610781500,
+      1610781504
+    ],
+    [
+      1610785692,
+      1610785952
+    ],
+    [
+      1610788476,
+      1610788480
+    ],
+    [
+      1610910368,
+      1610910428
+    ],
+    [
+      1610910440,
+      1610910488
+    ],
+    [
+      1610912800,
+      1610912832
+    ],
+    [
+      1610912836,
+      1610912864
+    ],
+    [
+      1610912884,
+      1610912928
+    ],
+    [
+      1610912932,
+      1610912960
+    ],
+    [
+      1610912968,
+      1610913008
+    ],
+    [
+      1610913012,
+      1610913048
+    ],
+    [
+      1610913292,
+      1610913324
+    ],
+    [
+      1610913324,
+      1610913352
+    ],
+    [
+      1610913436,
+      1610913472
+    ],
+    [
+      1610913528,
+      1610913556
+    ],
+    [
+      1610914236,
+      1610914276
+    ],
+    [
+      1611447580,
+      1611447596
+    ],
+    [
+      1611565340,
+      1611565348
+    ],
+    [
+      1611565732,
+      1611565768
+    ],
+    [
+      1611578160,
+      1611578432
+    ],
+    [
+      1611604928,
+      1611605008
+    ],
+    [
+      1611609520,
+      1611609536
+    ],
+    [
+      1611674560,
+      1611674588
+    ],
+    [
+      1611687396,
+      1611687456
+    ],
+    [
+      1611694332,
+      1611694336
+    ],
+    [
+      1611695224,
+      1611695240
+    ],
+    [
+      1611698676,
+      1611698680
+    ],
+    [
+      1611708356,
+      1611708392
+    ],
+    [
+      1611709872,
+      1611710048
+    ],
+    [
+      1611710112,
+      1611710116
+    ],
+    [
+      1611723716,
+      1611723748
+    ],
+    [
+      1611729440,
+      1611729456
+    ],
+    [
+      1611747344,
+      1611747512
+    ],
+    [
+      1613627828,
+      1613627912
+    ],
+    [
+      1613627916,
+      1613628000
+    ],
+    [
+      1613628004,
+      1613628088
+    ]
+  ],
+  "released_picker_code": [
+    {
+      "name": "external BMP decoder fragment 0",
+      "address": 1611565348,
+      "size": 280
+    },
+    {
+      "name": "external BMP decoder fragment 1",
+      "address": 1611577888,
+      "size": 268
+    },
+    {
+      "name": "external BMP decoder fragment 2",
+      "address": 1611578156,
+      "size": 276
+    },
+    {
+      "name": "external BMP decoder fragment 3",
+      "address": 1611565628,
+      "size": 112
+    }
+  ],
+  "released_options_data": [
+    {
+      "name": "descriptor options",
+      "address": 1610772944,
+      "size": 72
+    },
+    {
+      "name": "localized fields options",
+      "address": 1610785692,
+      "size": 260
+    }
+  ],
+  "edits": [
+    {
+      "address": 1610685748,
+      "before": 3844988932,
+      "after": 3925924697
+    },
+    {
+      "address": 1610686168,
+      "before": 3912056880,
+      "after": 3925925209
+    },
+    {
+      "address": 1610685656,
+      "before": 3912056848,
+      "after": 3925925361
+    },
+    {
+      "address": 1611093916,
+      "before": 3912057848,
+      "after": 3926016912
+    },
+    {
+      "address": 1611604568,
+      "before": 3942438498,
+      "after": 3925868557
+    },
+    {
+      "address": 1611604476,
+      "before": 3818917896,
+      "after": 3818917896
+    },
+    {
+      "address": 1611604552,
+      "before": 3959214478,
+      "after": 3959214478
+    },
+    {
+      "address": 1611710048,
+      "before": 3788554936,
+      "after": 3788554936
+    },
+    {
+      "address": 1611710052,
+      "before": 3852415008,
+      "after": 3852415008
+    },
+    {
+      "address": 1611710056,
+      "before": 3780902915,
+      "after": 3780902915
+    },
+    {
+      "address": 1611710060,
+      "before": 452753761,
+      "after": 452753738
+    },
+    {
+      "address": 1611710064,
+      "before": 3852451864,
+      "after": 3852451864
+    },
+    {
+      "address": 1611710068,
+      "before": 3852255232,
+      "after": 3852255232
+    },
+    {
+      "address": 1611710072,
+      "before": 3814457344,
+      "after": 3814457344
+    },
+    {
+      "address": 1611710076,
+      "before": 184318301,
+      "after": 184318278
+    },
+    {
+      "address": 1611710080,
+      "before": 3852414988,
+      "after": 3852414988
+    },
+    {
+      "address": 1611710084,
+      "before": 3767320579,
+      "after": 3767320579
+    },
+    {
+      "address": 1611710088,
+      "before": 3778019100,
+      "after": 3778019100
+    },
+    {
+      "address": 1611710092,
+      "before": 27168,
+      "after": 27168
+    },
+    {
+      "address": 1611710096,
+      "before": 1610755236,
+      "after": 1610755236
+    },
+    {
+      "address": 1611710100,
+      "before": 152,
+      "after": 1356
+    },
+    {
+      "address": 1611151216,
+      "before": 3942646329,
+      "after": 3942788883
+    },
+    {
+      "address": 1611151244,
+      "before": 3942646322,
+      "after": 3942788876
+    },
+    {
+      "address": 1610941492,
+      "before": 3912057328,
+      "after": 3942638627
+    },
+    {
+      "address": 1611550164,
+      "before": 3912056840,
+      "after": 3942486470
+    },
+    {
+      "address": 1613537248,
+      "before": 3912057328,
+      "after": 3941989805
+    },
+    {
+      "address": 1611708196,
+      "before": 3912057840,
+      "after": 3942610142
+    },
+    {
+      "address": 1611225480,
+      "before": 3912057072,
+      "after": 3925989261
+    },
+    {
+      "address": 1611959760,
+      "before": 3813736448,
+      "after": 3942384377
+    },
+    {
+      "address": 1611953664,
+      "before": 3912057328,
+      "after": 3942385563
+    },
+    {
+      "address": 1612726460,
+      "before": 3912057086,
+      "after": 3942157918
+    },
+    {
+      "address": 1610757996,
+      "before": 3912060400,
+      "after": 3925906653
+    },
+    {
+      "address": 1611422112,
+      "before": 3912060400,
+      "after": 3942483466
+    },
+    {
+      "address": 1611931288,
+      "before": 3912056894,
+      "after": 3942356180
+    },
+    {
+      "address": 1611110908,
+      "before": 3912060415,
+      "after": 3926027674
+    },
+    {
+      "address": 1610887468,
+      "before": 3801026668,
+      "after": 3785363461
+    },
+    {
+      "address": 1610887472,
+      "before": 3943268940,
+      "after": 3942860757
+    },
+    {
+      "address": 1610888440,
+      "before": 3796835894,
+      "after": 3785363461
+    },
+    {
+      "address": 1610888444,
+      "before": 3943268697,
+      "after": 3942860514
+    },
+    {
+      "address": 1611598360,
+      "before": 3801030530,
+      "after": 3785363460
+    },
+    {
+      "address": 1611598364,
+      "before": 3943091217,
+      "after": 3942683034
+    },
+    {
+      "address": 1611603324,
+      "before": 3852408460,
+      "after": 3785363464
+    },
+    {
+      "address": 1611603336,
+      "before": 3943089974,
+      "after": 3942681791
+    },
+    {
+      "address": 1611615484,
+      "before": 3852407016,
+      "after": 3785363460
+    },
+    {
+      "address": 1611615496,
+      "before": 3943086934,
+      "after": 3942678751
+    },
+    {
+      "address": 1611673620,
+      "before": 3801030518,
+      "after": 3785363460
+    },
+    {
+      "address": 1611673624,
+      "before": 3943072402,
+      "after": 3942664219
+    },
+    {
+      "address": 1611685792,
+      "before": 3801026700,
+      "after": 3785363460
+    },
+    {
+      "address": 1611685796,
+      "before": 3943069359,
+      "after": 3942661176
+    },
+    {
+      "address": 1611691596,
+      "before": 3852407108,
+      "after": 3785363460
+    },
+    {
+      "address": 1611691608,
+      "before": 3943067906,
+      "after": 3942659723
+    },
+    {
+      "address": 1610887516,
+      "before": 3942845728,
+      "after": 3818913793
+    },
+    {
+      "address": 1611578432,
+      "before": 3912056944,
+      "after": 3925875166
+    },
+    {
+      "address": 1611226632,
+      "before": 3912056944,
+      "after": 3925963122
+    },
+    {
+      "address": 1611581196,
+      "before": 167772173,
+      "after": 3785359360
+    },
+    {
+      "address": 1611154488,
+      "before": 3818925058,
+      "after": 3925981163
+    },
+    {
+      "address": 1613537104,
+      "before": 3912057328,
+      "after": 3925891223
+    },
+    {
+      "address": 1612765440,
+      "before": 3813670912,
+      "after": 3926084147
+    },
+    {
+      "address": 1611155248,
+      "before": 3912060415,
+      "after": 3926486709
+    },
+    {
+      "address": 1611581140,
+      "before": 3912056944,
+      "after": 3926380244
+    },
+    {
+      "address": 1611109000,
+      "before": 3959340638,
+      "after": 3959339606
+    },
+    {
+      "address": 1610906680,
+      "before": 3788782010,
+      "after": 3788519354
+    },
+    {
+      "address": 1610906684,
+      "before": 3780247555,
+      "after": 3766493315
+    },
+    {
+      "address": 1610906688,
+      "before": 2315255816,
+      "after": 3788650672
+    },
+    {
+      "address": 1610906692,
+      "before": 3788519354,
+      "after": 3813867520
+    },
+    {
+      "address": 1610906696,
+      "before": 3795984385,
+      "after": 184549354
+    },
+    {
+      "address": 1610906700,
+      "before": 3766554755,
+      "after": 3788769722
+    },
+    {
+      "address": 1610906704,
+      "before": 3800112163,
+      "after": 3813670912
+    },
+    {
+      "address": 1610906708,
+      "before": 3787532464,
+      "after": 184549351
+    },
+    {
+      "address": 1610906712,
+      "before": 3788507064,
+      "after": 3796054017
+    },
+    {
+      "address": 1610906716,
+      "before": 3795845121,
+      "after": 3787602096
+    },
+    {
+      "address": 1610906720,
+      "before": 3787721144,
+      "after": 3795845121
+    },
+    {
+      "address": 1610906724,
+      "before": 3925868564,
+      "after": 3787721144
+    },
+    {
+      "address": 1610906728,
+      "before": 3788556218,
+      "after": 3785359365
+    },
+    {
+      "address": 1610906732,
+      "before": 3766554764,
+      "after": 3904716912
+    },
+    {
+      "address": 1610906736,
+      "before": 3800112163,
+      "after": 3925868546
+    },
+    {
+      "address": 1610907004,
+      "before": 2852126728,
+      "after": 2868903925
+    },
+    {
+      "address": 1610907092,
+      "before": 2852126733,
+      "after": 2868903903
+    },
+    {
+      "address": 1610907136,
+      "before": 3763081217,
+      "after": 3800875009
+    },
+    {
+      "address": 1610907140,
+      "before": 3787659440,
+      "after": 3787704496
+    },
+    {
+      "address": 1610907144,
+      "before": 3787483576,
+      "after": 3787483576
+    },
+    {
+      "address": 1610907148,
+      "before": 3925868547,
+      "after": 3785363460
+    },
+    {
+      "address": 1610907152,
+      "before": 3788511672,
+      "after": 3785359367
+    },
+    {
+      "address": 1610907156,
+      "before": 3763081217,
+      "after": 3904717048
+    },
+    {
+      "address": 1610907160,
+      "before": 3787659440,
+      "after": 3942645656
+    },
+    {
+      "address": 1610906752,
+      "before": 2852126727,
+      "after": 3912056848
+    },
+    {
+      "address": 1610906756,
+      "before": 3795984385,
+      "after": 3785375744
+    },
+    {
+      "address": 1610906760,
+      "before": 3787532464,
+      "after": 3851427864
+    },
+    {
+      "address": 1610906764,
+      "before": 3788773818,
+      "after": 3818926081
+    },
+    {
+      "address": 1610906768,
+      "before": 3788507064,
+      "after": 3854708804
+    },
+    {
+      "address": 1610906772,
+      "before": 3943279386,
+      "after": 3785359361
+    },
+    {
+      "address": 1610906776,
+      "before": 3795910657,
+      "after": 3959422000
+    },
+    {
+      "address": 1610906780,
+      "before": 3787721144,
+      "after": 3785359364
+    },
+    {
+      "address": 1610906784,
+      "before": 3925868549,
+      "after": 3818917888
+    },
+    {
+      "address": 1610906788,
+      "before": 3767271427,
+      "after": 3818921984
+    },
+    {
+      "address": 1610906792,
+      "before": 3795845121,
+      "after": 3904716816
+    },
+    {
+      "address": 1610906796,
+      "before": 3787524272,
+      "after": 3942638953
+    },
+    {
+      "address": 1611600320,
+      "before": 3788767928,
+      "after": 3818926080
+    },
+    {
+      "address": 1611600324,
+      "before": 3813670913,
+      "after": 3796054017
+    },
+    {
+      "address": 1611600328,
+      "before": 2583691357,
+      "after": 3925868592
+    },
+    {
+      "address": 1611600524,
+      "before": 3851685932,
+      "after": 3818926081
+    },
+    {
+      "address": 1611600528,
+      "before": 3851690036,
+      "after": 3851685940
+    },
+    {
+      "address": 1611600532,
+      "before": 3780182018,
+      "after": 3813736448
+    },
+    {
+      "address": 1611600536,
+      "before": 2315255820,
+      "after": 167772313
+    },
+    {
+      "address": 1611600540,
+      "before": 3788767928,
+      "after": 3788767924
+    },
+    {
+      "address": 1611600544,
+      "before": 3780116481,
+      "after": 3766484995
+    },
+    {
+      "address": 1611600548,
+      "before": 704643077,
+      "after": 3851690028
+    },
+    {
+      "address": 1611600552,
+      "before": 3800039425,
+      "after": 3780116482
+    },
+    {
+      "address": 1611600556,
+      "before": 3787719352,
+      "after": 704643220
+    },
+    {
+      "address": 1611600560,
+      "before": 3788767924,
+      "after": 3813672961
+    },
+    {
+      "address": 1611600564,
+      "before": 3800039425,
+      "after": 704643218
+    },
+    {
+      "address": 1611600568,
+      "before": 3787719348,
+      "after": 3787719348
+    },
+    {
+      "address": 1611600572,
+      "before": 3925868571,
+      "after": 3943105936
+    },
+    {
+      "address": 1611600576,
+      "before": 3787752116,
+      "after": 3800109057
+    },
+    {
+      "address": 1611600580,
+      "before": 3787748024,
+      "after": 3787723448
+    },
+    {
+      "address": 1611600584,
+      "before": 3854856260,
+      "after": 3818921985
+    },
+    {
+      "address": 1611600588,
+      "before": 3925868567,
+      "after": 3854835780
+    },
+    {
+      "address": 1611600592,
+      "before": 3788767924,
+      "after": 3854966912
+    },
+    {
+      "address": 1611600596,
+      "before": 3795914753,
+      "after": 3818917889
+    },
+    {
+      "address": 1611600600,
+      "before": 3780116481,
+      "after": 3785359365
+    },
+    {
+      "address": 1611600604,
+      "before": 704643085,
+      "after": 3959306119
+    },
+    {
+      "address": 1611600608,
+      "before": 3788772024,
+      "after": 3925868679
+    },
+    {
+      "address": 1611616084,
+      "before": 3788767928,
+      "after": 3818926080
+    },
+    {
+      "address": 1611616088,
+      "before": 3813670913,
+      "after": 3796054017
+    },
+    {
+      "address": 1611616092,
+      "before": 2583691330,
+      "after": 3925868565
+    },
+    {
+      "address": 1611616180,
+      "before": 3851685932,
+      "after": 3818926081
+    },
+    {
+      "address": 1611616184,
+      "before": 3851690036,
+      "after": 3851685940
+    },
+    {
+      "address": 1611616188,
+      "before": 3780182018,
+      "after": 3813736448
+    },
+    {
+      "address": 1611616192,
+      "before": 2315255820,
+      "after": 167772278
+    },
+    {
+      "address": 1611616196,
+      "before": 3788767928,
+      "after": 3788767924
+    },
+    {
+      "address": 1611616200,
+      "before": 3780116481,
+      "after": 3766484995
+    },
+    {
+      "address": 1611616204,
+      "before": 704643077,
+      "after": 3851690028
+    },
+    {
+      "address": 1611616208,
+      "before": 3800039425,
+      "after": 3780116482
+    },
+    {
+      "address": 1611616212,
+      "before": 3787719352,
+      "after": 704643185
+    },
+    {
+      "address": 1611616216,
+      "before": 3788767924,
+      "after": 3813672961
+    },
+    {
+      "address": 1611616220,
+      "before": 3800039425,
+      "after": 704643183
+    },
+    {
+      "address": 1611616224,
+      "before": 3787719348,
+      "after": 3787719348
+    },
+    {
+      "address": 1611616228,
+      "before": 3925868571,
+      "after": 3943102022
+    },
+    {
+      "address": 1611616232,
+      "before": 3787748020,
+      "after": 3800109057
+    },
+    {
+      "address": 1611616236,
+      "before": 3787743928,
+      "after": 3787723448
+    },
+    {
+      "address": 1611616240,
+      "before": 3854852164,
+      "after": 3818921985
+    },
+    {
+      "address": 1611616244,
+      "before": 3925868567,
+      "after": 3854835780
+    },
+    {
+      "address": 1611616248,
+      "before": 3788767924,
+      "after": 3854901376
+    },
+    {
+      "address": 1611616252,
+      "before": 3795914753,
+      "after": 3818917889
+    },
+    {
+      "address": 1611616256,
+      "before": 3780116481,
+      "after": 3785359370
+    },
+    {
+      "address": 1611616260,
+      "before": 704643085,
+      "after": 3959302205
+    },
+    {
+      "address": 1611616264,
+      "before": 3788772024,
+      "after": 3925868644
+    },
+    {
+      "address": 1611607624,
+      "before": 3912056944,
+      "after": 3926373651
+    },
+    {
+      "address": 1610927664,
+      "before": 3959422045,
+      "after": 3942841318
+    },
+    {
+      "address": 1610940256,
+      "before": 3942688421,
+      "after": 3942838179
+    }
+  ],
+  "native_paint": 1610785692,
+  "entry_key": 1611604204,
+  "picker_apply": 1611604628,
+  "frame": 1611565616,
+  "configured": 1611577888,
+  "strict": 1611604648,
+  "module_loader": 1611578160,
+  "module_cache": 1610755236,
+  "module": {
+    "exports": {
+      "$a.0": 160,
+      "$d.1": 284,
+      "$a.2": 288,
+      "$d.3": 304,
+      "$a.4": 308,
+      "technical": 572,
+      "storage_volume": 1092,
+      "$d.5": 560,
+      "storage_volumes": 54688,
+      "$a.6": 572,
+      "equal_name": 24748,
+      "$d.7": 1056,
+      "filename.names": 81044,
+      "$a.8": 1092,
+      "$d.9": 1336,
+      "$a.10": 1356,
+      "selected_path": 2900,
+      "$d.11": 2812,
+      "ui_active": 54692,
+      "ui_path": 54693,
+      "$a.12": 2900,
+      "$d.13": 3432,
+      "$a.14": 3456,
+      "open_menu": 3472,
+      "$d.15": 3468,
+      "$a.16": 3472,
+      "$d.17": 4832,
+      "prototype": 83480,
+      "$a.18": 4872,
+      "record": 4924,
+      "$d.19": 4916,
+      "$a.20": 4924,
+      "$d.21": 5220,
+      "$a.22": 5236,
+      "ui_apply": 5560,
+      "$d.23": 5532,
+      "ui_transaction": 66092,
+      "ui_previous": 66093,
+      "$a.24": 5560,
+      "narrow": 29952,
+      "$d.25": 5804,
+      "$a.26": 5824,
+      "choice_window": 5832,
+      "setting_for": 8868,
+      "$d.27": 6100,
+      "off_prototype": 83572,
+      "$a.28": 6120,
+      "open_group": 6148,
+      "$d.29": 6356,
+      "group_prototype": 83664,
+      "$a.30": 6376,
+      "$d.31": 6508,
+      "$a.32": 6524,
+      "migrate_record": 37756,
+      "reading_ready": 7148,
+      "css_ready": 7872,
+      "render_ready": 8388,
+      "ui_validate": 9228,
+      "$d.33": 7112,
+      "ui_seen": 54936,
+      "storage_seen": 66336,
+      "$a.34": 7148,
+      "$d.35": 7828,
+      "reading_seen": 61592,
+      "reading": 54944,
+      "reading_files": 65848,
+      "reading_valid": 61472,
+      "$a.36": 7872,
+      "$d.37": 8348,
+      "css_seen": 61596,
+      "styles": 61600,
+      "css_records": 65592,
+      "$a.38": 8388,
+      "render_ok": 39732,
+      "render_apply_ui": 39884,
+      "render_apply_reader": 40012,
+      "$d.39": 8820,
+      "render_seen": 65536,
+      "render_cfg": 65540,
+      "render_file": 66338,
+      "render_backup": 66372,
+      "render_last_mode": 83476,
+      "render_last_weight": 65572,
+      "$a.40": 8868,
+      "$d.41": 9212,
+      "$a.42": 9228,
+      "cmap_has": 38684,
+      "$d.43": 10736,
+      "font_family": 61496,
+      "$a.44": 10788,
+      "$d.45": 11256,
+      "alias_faces": 54940,
+      "alias_family": 80952,
+      "$a.46": 11276,
+      "$d.47": 11408,
+      "$a.48": 11420,
+      "$d.49": 12124,
+      "$a.50": 12164,
+      "$d.51": 12252,
+      "$a.52": 12260,
+      "$d.53": 12508,
+      "$a.54": 12532,
+      "panel_rect": 13248,
+      "$d.55": 13204,
+      "$a.56": 13248,
+      "$d.57": 13436,
+      "$a.58": 13440,
+      "css_read": 13688,
+      "$d.59": 13660,
+      "$a.60": 13688,
+      "$d.61": 14632,
+      "$a.62": 14652,
+      "$d.63": 15232,
+      "$a.64": 15264,
+      "$d.65": 15604,
+      "$a.66": 15680,
+      "$d.67": 15800,
+      "$a.68": 15808,
+      "$d.69": 16448,
+      "$a.70": 16504,
+      "$d.71": 16596,
+      "$a.72": 16612,
+      "$d.73": 16664,
+      "$a.74": 16680,
+      "$d.75": 16736,
+      "$a.76": 16752,
+      "$d.77": 17212,
+      "$a.78": 17228,
+      "$d.79": 18020,
+      "$a.80": 18028,
+      "render_window": 40196,
+      "$d.81": 18132,
+      "open_render": 18136,
+      "$a.82": 18136,
+      "cat_load": 18308,
+      "catalog_view": 18448,
+      "cat_free": 20188,
+      "$d.83": 18292,
+      "cat_root": 65576,
+      "catalog_dirty": 65580,
+      "cat_model": 65584,
+      "$a.84": 18308,
+      "cat_load_one": 42728,
+      "cat_text": 43972,
+      "cat_cmp": 44116,
+      "cat_sift": 44460,
+      "cat_row_cmp": 44380,
+      "$d.85": 20148,
+      "catalog_view.titles": 81244,
+      "cat_prototype": 84032,
+      "$a.86": 20188,
+      "$d.87": 20284,
+      "$a.88": 20288,
+      "cat_batch": 20528,
+      "cat_stop": 23108,
+      "cat_save": 23232,
+      "$d.89": 20516,
+      "$a.90": 20528,
+      "cat_ext": 48912,
+      "cat_read_meta": 49008,
+      "cat_book": 48672,
+      "cat_put": 53616,
+      "cat_reserve": 54432,
+      "$d.91": 23044,
+      "cat_supported.ext": 81300,
+      "cat_genre.keys": 81612,
+      "cat_genre.names": 82508,
+      "$a.92": 23108,
+      "$d.93": 23224,
+      "$a.94": 23232,
+      "$d.95": 24200,
+      "$a.96": 24240,
+      "$d.97": 24404,
+      "off_pixels": 65588,
+      "$a.98": 24420,
+      "$d.99": 24528,
+      "$a.100": 24540,
+      "$d.101": 24596,
+      "$a.102": 24608,
+      "$d.103": 24728,
+      "sample_active": 66088,
+      "$a.104": 24748,
+      "init": 24832,
+      "destroy": 24844,
+      "$d.105": 24908,
+      "paint": 24912,
+      "$a.106": 24912,
+      "$d.107": 25848,
+      "key": 25904,
+      "$a.108": 25904,
+      "css_commit": 29216,
+      "reading_save_file": 26972,
+      "save": 27244,
+      "reading_prepare_sample": 27932,
+      "$d.109": 26932,
+      "$a.110": 26972,
+      "reading_commit": 30052,
+      "$d.111": 27236,
+      "$a.112": 27244,
+      "storage_unlink": 29816,
+      "$d.113": 27908,
+      "$a.114": 27932,
+      "reading_release_samples": 30628,
+      "sample_path": 30724,
+      "$d.115": 29184,
+      "$a.116": 29216,
+      "$d.117": 29784,
+      "$a.118": 29816,
+      "$d.119": 29944,
+      "$a.120": 29952,
+      "$d.121": 30592,
+      "$a.122": 30628,
+      "$d.123": 30720,
+      "$a.124": 30724,
+      "$d.125": 30932,
+      "off_destroy": 30944,
+      "$a.126": 30944,
+      "$d.127": 30988,
+      "off_key": 30992,
+      "$a.128": 30992,
+      "$d.129": 31236,
+      "group_paint": 31248,
+      "$a.130": 31248,
+      "$d.131": 31800,
+      "group_key": 31864,
+      "$a.132": 31864,
+      "open_reading": 32360,
+      "css_window": 32400,
+      "$d.133": 32348,
+      "$a.134": 32360,
+      "reading_window": 34236,
+      "$d.135": 32708,
+      "css_prototype": 83756,
+      "css_paint": 32736,
+      "$a.136": 32736,
+      "$d.137": 33780,
+      "css_names": 81092,
+      "css_key": 33836,
+      "$a.138": 33836,
+      "$d.139": 34224,
+      "$a.140": 34236,
+      "$d.141": 34588,
+      "reading_prototype": 83848,
+      "reading_destroy": 34616,
+      "$a.142": 34616,
+      "$d.143": 34676,
+      "reading_paint": 34680,
+      "$a.144": 34680,
+      "reading_draw_sample": 37556,
+      "$d.145": 36528,
+      "stock_names": 81124,
+      "face_names": 81148,
+      "reading_key": 36616,
+      "$a.146": 36616,
+      "$d.147": 37532,
+      "$a.148": 37556,
+      "$d.149": 37736,
+      "$a.150": 37756,
+      "stored_equal": 38412,
+      "$d.151": 38380,
+      "$a.152": 38412,
+      "$d.153": 38672,
+      "$a.154": 38684,
+      "$d.155": 39872,
+      "$a.156": 39884,
+      "$d.157": 39996,
+      "$a.158": 40012,
+      "$d.159": 40168,
+      "$a.160": 40196,
+      "$d.161": 40500,
+      "render_prototype": 83940,
+      "render_paint": 40524,
+      "$a.162": 40524,
+      "$d.163": 41496,
+      "render_aa_name.ui": 81212,
+      "render_aa_name.reader": 81228,
+      "render_sat_name.names": 81192,
+      "render_key": 41576,
+      "$a.164": 41576,
+      "render_commit": 42028,
+      "$d.165": 42020,
+      "$a.166": 42028,
+      "$d.167": 42692,
+      "$a.168": 42728,
+      "cat_string_valid": 43848,
+      "$d.169": 43816,
+      "$a.170": 43848,
+      "$d.171": 44456,
+      "$a.172": 44460,
+      "catalog_init": 44656,
+      "catalog_destroy": 44668,
+      "$d.173": 44788,
+      "catalog_paint": 44800,
+      "$a.174": 44800,
+      "cat_line": 48256,
+      "cat_counter": 48024,
+      "$d.175": 46356,
+      "catalog_paint.root": 81276,
+      "catalog_deactivate": 46460,
+      "$a.176": 46460,
+      "catalog_key": 46524,
+      "$d.177": 47748,
+      "catalog_tick": 47820,
+      "$a.178": 47820,
+      "$d.179": 48016,
+      "$a.180": 48024,
+      "$d.181": 48244,
+      "$a.182": 48256,
+      "$d.183": 48660,
+      "$a.184": 48672,
+      "$d.185": 48904,
+      "$a.186": 48912,
+      "$d.187": 52988,
+      "$a.188": 53004,
+      "$d.189": 53532,
+      "cat_cp1251": 81356,
+      "$a.190": 53616,
+      "$d.191": 54412,
+      "$a.192": 54432,
+      "$d.193": 54684,
+      "events": 83492,
+      "off_events": 83584,
+      "group_events": 83676,
+      "css_events": 83768,
+      "reading_events": 83860,
+      "render_events": 83952,
+      "cat_events": 84044,
+      "__aeabi_memclr4": 160,
+      "memcpy": 188,
+      "__aeabi_memcpy": 220,
+      "__aeabi_memcpy4": 248,
+      "__aeabi_uidivmod": 276,
+      "__aeabi_uidiv": 288,
+      "storage_open": 308,
+      "paint_choice": 1356,
+      "open_picker": 3456,
+      "mode_write": 4872,
+      "choice_enter": 5236,
+      "open_sleep_choice": 5824,
+      "open_poweroff_choice": 6120,
+      "open_ui_choice": 6128,
+      "open_wallpapers": 6136,
+      "open_fonts": 6376,
+      "open_customization": 6388,
+      "ui_font_load": 6400,
+      "ui_ready": 6524,
+      "reading_ft_new": 10788,
+      "reading_ft_destroy": 11276,
+      "reading_descriptor": 11420,
+      "absolute_font_join": 12164,
+      "reading_label": 12260,
+      "battery_paint": 12532,
+      "css_style": 13440,
+      "list_pages": 14652,
+      "list_header_sid": 15264,
+      "search_paint": 15680,
+      "light_paint": 15808,
+      "render_font_update": 16504,
+      "render_reader_aa": 16612,
+      "render_reader_weight": 16680,
+      "render_font_glyph": 16752,
+      "render_glyph": 17228,
+      "render_reader_command": 18028,
+      "catalog_open": 18180,
+      "catalog_usb": 20288,
+      "poweroff_create": 24240,
+      "poweroff_paint": 24420,
+      "poweroff_destroy": 24540,
+      "poweroff_resource": 24608
+    },
+    "bridges": {
+      "poweroff_create": 32,
+      "poweroff_paint": 36,
+      "poweroff_destroy": 40,
+      "poweroff_resource": 44,
+      "choice_enter": 48,
+      "open_fonts": 52,
+      "mode_write": 56,
+      "ui_font_load": 60,
+      "ui_ready": 64,
+      "open_customization": 68,
+      "reading_descriptor": 72,
+      "absolute_font_join": 76,
+      "reading_label": 80,
+      "battery_paint": 84,
+      "reading_ft_new": 88,
+      "reading_ft_destroy": 92,
+      "css_style": 96,
+      "list_pages": 100,
+      "light_paint": 104,
+      "search_paint": 108,
+      "storage_open": 112,
+      "list_header_sid": 116,
+      "render_font_update": 120,
+      "render_glyph": 124,
+      "render_reader_aa": 128,
+      "render_reader_weight": 132,
+      "render_reader_command": 136,
+      "render_font_glyph": 140,
+      "catalog_open": 144,
+      "catalog_usb": 148
+    },
+    "relocations": [
+      564,
+      568,
+      1056,
+      1060,
+      1064,
+      1068,
+      1072,
+      1076,
+      1080,
+      1084,
+      1088,
+      1336,
+      1352,
+      2828,
+      2832,
+      2836,
+      2844,
+      2848,
+      2852,
+      2856,
+      2860,
+      2864,
+      2868,
+      2872,
+      2876,
+      2880,
+      2884,
+      2888,
+      2892,
+      2896,
+      3432,
+      3444,
+      3452,
+      3468,
+      4848,
+      4852,
+      4856,
+      4916,
+      4920,
+      5220,
+      5232,
+      5536,
+      5540,
+      5544,
+      5548,
+      5556,
+      5804,
+      5808,
+      5812,
+      5820,
+      6104,
+      6360,
+      6508,
+      6512,
+      6520,
+      7112,
+      7116,
+      7120,
+      7124,
+      7128,
+      7132,
+      7136,
+      7140,
+      7144,
+      7828,
+      7832,
+      7844,
+      7848,
+      7852,
+      7856,
+      8348,
+      8352,
+      8360,
+      8364,
+      8368,
+      8820,
+      8824,
+      8828,
+      8832,
+      8840,
+      8848,
+      8856,
+      8864,
+      9212,
+      9216,
+      10736,
+      10764,
+      10772,
+      11264,
+      11268,
+      11408,
+      12124,
+      12132,
+      12136,
+      12140,
+      12148,
+      12152,
+      12156,
+      12508,
+      12512,
+      12516,
+      12524,
+      13224,
+      13232,
+      13236,
+      13240,
+      13660,
+      13664,
+      13668,
+      13672,
+      14632,
+      15240,
+      15248,
+      16464,
+      16480,
+      16484,
+      16488,
+      16496,
+      16500,
+      16596,
+      16600,
+      16664,
+      16668,
+      16672,
+      16736,
+      16740,
+      16744,
+      18020,
+      18024,
+      18292,
+      18296,
+      18300,
+      20156,
+      20160,
+      20164,
+      20168,
+      20172,
+      20524,
+      23048,
+      23052,
+      23060,
+      23064,
+      23068,
+      23072,
+      23076,
+      23080,
+      23084,
+      23100,
+      23104,
+      24220,
+      24228,
+      24232,
+      24404,
+      24528,
+      24596,
+      24732,
+      24736,
+      24740,
+      24744,
+      25864,
+      25868,
+      25872,
+      25880,
+      25884,
+      25888,
+      25892,
+      25896,
+      25900,
+      26948,
+      26952,
+      26956,
+      26964,
+      26968,
+      27236,
+      27240,
+      27908,
+      27916,
+      27928,
+      29212,
+      29796,
+      29800,
+      29812,
+      29944,
+      30596,
+      30608,
+      30612,
+      30624,
+      30932,
+      30940,
+      31816,
+      31820,
+      31824,
+      31832,
+      31836,
+      31840,
+      31844,
+      31848,
+      31852,
+      31856,
+      31860,
+      32712,
+      32716,
+      32720,
+      33796,
+      33800,
+      33808,
+      33812,
+      33816,
+      33820,
+      33824,
+      33828,
+      33832,
+      34228,
+      34592,
+      34596,
+      34600,
+      36540,
+      36544,
+      36548,
+      36552,
+      36560,
+      36564,
+      36568,
+      36572,
+      36576,
+      36584,
+      36588,
+      36592,
+      36596,
+      36600,
+      36604,
+      36608,
+      36612,
+      37536,
+      37544,
+      37552,
+      37736,
+      37748,
+      38380,
+      38396,
+      38400,
+      38404,
+      38672,
+      40004,
+      40168,
+      40176,
+      40184,
+      40504,
+      40508,
+      41512,
+      41516,
+      41520,
+      41524,
+      41532,
+      41536,
+      41540,
+      41544,
+      41548,
+      41552,
+      41556,
+      41560,
+      41564,
+      41568,
+      41572,
+      42692,
+      42708,
+      42712,
+      42724,
+      43816,
+      43820,
+      44456,
+      44792,
+      44796,
+      46376,
+      46380,
+      46384,
+      46388,
+      46392,
+      46396,
+      46400,
+      46404,
+      46408,
+      46412,
+      46416,
+      46420,
+      46424,
+      46428,
+      46432,
+      46436,
+      46440,
+      46444,
+      46448,
+      46452,
+      46456,
+      47756,
+      47760,
+      47764,
+      47788,
+      47796,
+      48016,
+      52988,
+      53544,
+      53548,
+      53552,
+      53556,
+      53560,
+      53564,
+      53568,
+      53572,
+      53576,
+      53580,
+      53584,
+      53588,
+      53592,
+      53596,
+      53600,
+      53604,
+      53608,
+      53612,
+      81044,
+      81048,
+      81052,
+      81056,
+      81060,
+      81064,
+      81068,
+      81072,
+      81076,
+      81080,
+      81084,
+      81088,
+      81092,
+      81096,
+      81100,
+      81104,
+      81108,
+      81112,
+      81116,
+      81120,
+      81124,
+      81128,
+      81132,
+      81136,
+      81140,
+      81144,
+      81148,
+      81152,
+      81156,
+      81160,
+      81192,
+      81196,
+      81200,
+      81204,
+      81208,
+      81212,
+      81216,
+      81220,
+      81224,
+      81228,
+      81232,
+      81236,
+      81240,
+      81244,
+      81248,
+      81252,
+      81256,
+      81260,
+      81264,
+      81268,
+      81272,
+      81276,
+      81280,
+      81284,
+      81288,
+      81292,
+      81296,
+      81300,
+      81304,
+      81308,
+      81312,
+      81316,
+      81320,
+      81324,
+      81328,
+      81332,
+      81336,
+      81340,
+      81344,
+      81348,
+      81352,
+      81612,
+      81616,
+      81620,
+      81624,
+      81628,
+      81632,
+      81636,
+      81640,
+      81644,
+      81648,
+      81652,
+      81656,
+      81660,
+      81664,
+      81668,
+      81672,
+      81676,
+      81680,
+      81684,
+      81688,
+      81692,
+      81696,
+      81700,
+      81704,
+      81708,
+      81712,
+      81716,
+      81720,
+      81724,
+      81728,
+      81732,
+      81736,
+      81740,
+      81744,
+      81748,
+      81752,
+      81756,
+      81760,
+      81764,
+      81768,
+      81772,
+      81776,
+      81780,
+      81784,
+      81788,
+      81792,
+      81796,
+      81800,
+      81804,
+      81808,
+      81812,
+      81816,
+      81820,
+      81824,
+      81828,
+      81832,
+      81836,
+      81840,
+      81844,
+      81848,
+      81852,
+      81856,
+      81860,
+      81864,
+      81868,
+      81872,
+      81876,
+      81880,
+      81884,
+      81888,
+      81892,
+      81896,
+      81900,
+      81904,
+      81908,
+      81912,
+      81916,
+      81920,
+      81924,
+      81928,
+      81932,
+      81936,
+      81940,
+      81944,
+      81948,
+      81952,
+      81956,
+      81960,
+      81964,
+      81968,
+      81972,
+      81976,
+      81980,
+      81984,
+      81988,
+      81992,
+      81996,
+      82000,
+      82004,
+      82008,
+      82012,
+      82016,
+      82020,
+      82024,
+      82028,
+      82032,
+      82036,
+      82040,
+      82044,
+      82048,
+      82052,
+      82056,
+      82060,
+      82064,
+      82068,
+      82072,
+      82076,
+      82080,
+      82084,
+      82088,
+      82092,
+      82096,
+      82100,
+      82104,
+      82108,
+      82112,
+      82116,
+      82120,
+      82124,
+      82128,
+      82132,
+      82136,
+      82140,
+      82144,
+      82148,
+      82152,
+      82156,
+      82160,
+      82164,
+      82168,
+      82172,
+      82176,
+      82180,
+      82184,
+      82188,
+      82192,
+      82196,
+      82200,
+      82204,
+      82208,
+      82212,
+      82216,
+      82220,
+      82224,
+      82228,
+      82232,
+      82236,
+      82240,
+      82244,
+      82248,
+      82252,
+      82256,
+      82260,
+      82264,
+      82268,
+      82272,
+      82276,
+      82280,
+      82284,
+      82288,
+      82292,
+      82296,
+      82300,
+      82304,
+      82308,
+      82312,
+      82316,
+      82320,
+      82324,
+      82328,
+      82332,
+      82336,
+      82340,
+      82344,
+      82348,
+      82352,
+      82356,
+      82360,
+      82364,
+      82368,
+      82372,
+      82376,
+      82380,
+      82384,
+      82388,
+      82392,
+      82396,
+      82400,
+      82404,
+      82408,
+      82412,
+      82416,
+      82420,
+      82424,
+      82428,
+      82432,
+      82436,
+      82440,
+      82444,
+      82448,
+      82452,
+      82456,
+      82460,
+      82464,
+      82468,
+      82472,
+      82476,
+      82480,
+      82484,
+      82488,
+      82492,
+      82496,
+      82500,
+      82504,
+      82508,
+      82512,
+      82516,
+      82520,
+      82524,
+      82528,
+      82532,
+      82536,
+      82540,
+      82544,
+      82548,
+      82552,
+      82556,
+      82560,
+      82564,
+      82568,
+      82572,
+      82576,
+      82580,
+      82584,
+      82588,
+      82592,
+      82596,
+      82600,
+      82604,
+      82608,
+      82612,
+      82616,
+      82620,
+      82624,
+      82628,
+      82632,
+      82636,
+      82640,
+      82644,
+      82648,
+      82652,
+      82656,
+      82660,
+      82664,
+      82668,
+      82672,
+      82676,
+      82680,
+      82684,
+      82688,
+      82692,
+      82696,
+      82700,
+      82704,
+      82708,
+      82712,
+      82716,
+      82720,
+      82724,
+      82728,
+      82732,
+      82736,
+      82740,
+      82744,
+      82748,
+      82752,
+      82756,
+      82760,
+      82764,
+      82768,
+      82772,
+      82776,
+      82780,
+      82784,
+      82788,
+      82792,
+      82796,
+      82800,
+      82804,
+      82808,
+      82812,
+      82816,
+      82820,
+      82824,
+      82828,
+      82832,
+      82836,
+      82840,
+      82844,
+      82848,
+      82852,
+      82856,
+      82860,
+      82864,
+      82868,
+      82872,
+      82876,
+      82880,
+      82884,
+      82888,
+      82892,
+      82896,
+      82900,
+      82904,
+      82908,
+      82912,
+      82916,
+      82920,
+      82924,
+      82928,
+      82932,
+      82936,
+      82940,
+      82944,
+      82948,
+      82952,
+      82956,
+      82960,
+      82964,
+      82968,
+      82972,
+      82976,
+      82980,
+      82984,
+      82988,
+      82992,
+      82996,
+      83000,
+      83004,
+      83008,
+      83012,
+      83016,
+      83020,
+      83024,
+      83028,
+      83032,
+      83036,
+      83040,
+      83044,
+      83048,
+      83052,
+      83056,
+      83060,
+      83064,
+      83068,
+      83072,
+      83076,
+      83080,
+      83084,
+      83088,
+      83092,
+      83096,
+      83100,
+      83104,
+      83108,
+      83112,
+      83116,
+      83120,
+      83124,
+      83128,
+      83132,
+      83136,
+      83140,
+      83144,
+      83148,
+      83152,
+      83156,
+      83160,
+      83164,
+      83168,
+      83172,
+      83176,
+      83180,
+      83184,
+      83188,
+      83192,
+      83196,
+      83200,
+      83204,
+      83208,
+      83212,
+      83216,
+      83220,
+      83224,
+      83228,
+      83232,
+      83236,
+      83240,
+      83244,
+      83248,
+      83252,
+      83256,
+      83260,
+      83264,
+      83268,
+      83272,
+      83276,
+      83280,
+      83284,
+      83288,
+      83292,
+      83296,
+      83300,
+      83304,
+      83308,
+      83312,
+      83316,
+      83320,
+      83324,
+      83328,
+      83332,
+      83336,
+      83340,
+      83344,
+      83348,
+      83352,
+      83356,
+      83360,
+      83364,
+      83368,
+      83372,
+      83376,
+      83380,
+      83384,
+      83388,
+      83392,
+      83396,
+      83400,
+      83464,
+      83468,
+      83472,
+      83484,
+      83504,
+      83520,
+      83536,
+      83552,
+      83576,
+      83596,
+      83612,
+      83628,
+      83644,
+      83668,
+      83688,
+      83704,
+      83720,
+      83736,
+      83760,
+      83780,
+      83796,
+      83812,
+      83828,
+      83852,
+      83872,
+      83888,
+      83904,
+      83920,
+      83944,
+      83964,
+      83980,
+      83996,
+      84012,
+      84036,
+      84056,
+      84072,
+      84088,
+      84104,
+      84120,
+      84136
+    ],
+    "relocation_offset": 84156,
+    "size": 87668,
+    "api": {
+      "open": 1611931288,
+      "close": 1611928848,
+      "malloc": 1611049380,
+      "free": 1611051508,
+      "gray": 1611709684,
+      "clear": 1611136392,
+      "read": 1611928944,
+      "write": 1611929000,
+      "create": 1611140420,
+      "close_win": 1611133668,
+      "invalidate": 1611133184,
+      "normalize": 1611203972,
+      "select": 1610770568,
+      "bitmap": 1611705000,
+      "label": 1611708196,
+      "fill": 1611099316,
+      "sid_draw": 1611705616,
+      "utf_draw": 1611705376,
+      "sid_width": 1611107640,
+      "utf_width": 1611104136,
+      "angle_get": 1611704676,
+      "format_get": 1611552580,
+      "getitem": 1611216584,
+      "frame": 1611565616,
+      "decode": 1611604648,
+      "mode_write": 1610912800,
+      "opendir": 1611929416,
+      "readdir": 1611929852,
+      "closedir": 1611929960,
+      "unlink": 1611931608,
+      "seek": 1611929056,
+      "tell": 1611929232,
+      "font_make": 1611153076,
+      "font_free": 1611153316,
+      "font_load": 1611153500,
+      "ui_init": 1611151048,
+      "ft_error": 1614136800,
+      "ft_face": 1614136604,
+      "original_poweroff_create": 1610760832,
+      "original_poweroff_paint": 1611565340,
+      "original_poweroff_destroy": 1611687448,
+      "window_bitmap": 1611105204,
+      "window_bitmap90": 1611087184,
+      "window_bitmap180": 1611083888,
+      "window_bitmap270": 1611082800,
+      "bitmap_header": 1615453640,
+      "original_descriptor": 1611447588,
+      "descriptor_new": 1612024408,
+      "descriptor_free": 1612024684,
+      "original_join": 1611609520,
+      "string_copy": 1613560852,
+      "original_label": 1611609528,
+      "original_battery_paint": 1611695224,
+      "reading_table": 1614172460,
+      "reading_sids": 1610913544,
+      "original_ft_new": 1611729440,
+      "original_ft_destroy": 1611729448,
+      "ft_done": 1611954520,
+      "font_face": 1611154292,
+      "font_update": 1611154488,
+      "font_cmap": 1611154652,
+      "font_glyph": 1611155248,
+      "glyph_done": 1611989516,
+      "original_css": 1610913324,
+      "original_light": 1610913332,
+      "original_search": 1610913340,
+      "string_ctor": 1612506236,
+      "udiv": 1613441284,
+      "options_state": 1614113968,
+      "light_on": 1614136384,
+      "original_open": 1610913528,
+      "original_sid": 1610913536,
+      "mkdir": 1611932224,
+      "attr_get": 1611922832,
+      "attr_set": 1611922180,
+      "header0_start": 1610885552,
+      "header0_end": 1610887600,
+      "header1_start": 1611422112,
+      "header1_end": 1611424856,
+      "header2_start": 1611444404,
+      "header2_end": 1611445476,
+      "header3_start": 1611596236,
+      "header3_end": 1611598424,
+      "header4_start": 1611602240,
+      "header4_end": 1611603396,
+      "header5_start": 1611614220,
+      "header5_end": 1611615744,
+      "header6_start": 1611670860,
+      "header6_end": 1611673864,
+      "header7_start": 1611683392,
+      "header7_end": 1611686648,
+      "header8_start": 1611689812,
+      "header8_end": 1611691936,
+      "render_original_update": 1611674560,
+      "render_original_aa": 1611674568,
+      "render_original_weight": 1611674576,
+      "render_original_command": 1610913292,
+      "render_original_glyph": 1610913300,
+      "render_ui_state": 1614136400,
+      "render_manager": 1614526332,
+      "render_weight_get": 1612765480,
+      "render_font_index": 1611704852,
+      "render_font_reset": 1611550996,
+      "render_bitmap_convert": 1611977444,
+      "render_bitmap_done": 1611977368,
+      "catalog_original": 1610913308,
+      "cat_memclear": 1613386892,
+      "timer_set": 1611289444,
+      "timer_kill": 1611289768,
+      "book_new": 1612016208,
+      "book_free": 1612016272,
+      "book_name": 1612014840,
+      "book_dir": 1612014924,
+      "book_id": 1612013984,
+      "book_info": 1611656824,
+      "book_parse": 1612020764,
+      "book_info_path": 1611662752,
+      "app_launch": 1611136468
+    },
+    "command": [
+      ".\\work\\toolchain\\ziglang\\zig.exe",
+      "cc",
+      "-target",
+      "arm-freestanding-eabi",
+      "-mcpu=arm926ej_s",
+      "-marm",
+      "-Oz",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-stack-protector",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-I",
+      ".\\work\\dexp-library-r12-4\\SYSTEM",
+      "-c",
+      ".\\work\\dexp-library-r12-4\\picker.c",
+      "-o",
+      ".\\work\\dexp-library-r12-4\\SYSTEM\\picker.o"
+    ],
+    "sha256": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+    "fnv": 297931044
+  },
+  "pick_label": 1611723716,
+  "no_boot_hooks": true,
+  "picker_loaded_only_on_explicit_input": true,
+  "choice_rows": 2,
+  "choice_footer": true,
+  "no_rename_api": true,
+  "released_r9_3": [
+    {
+      "name": "sleep setting wb",
+      "address": 1610778636,
+      "size": 4
+    },
+    {
+      "name": "sleep write error",
+      "address": 1611565740,
+      "size": 28
+    },
+    {
+      "name": "sleep write setting fragment 0",
+      "address": 1611709872,
+      "size": 176
+    },
+    {
+      "name": "sleep create window fragment 0",
+      "address": 1610774992,
+      "size": 156
+    },
+    {
+      "name": "picker choice label",
+      "address": 1611723716,
+      "size": 28
+    },
+    {
+      "name": "sleep default label",
+      "address": 1611708356,
+      "size": 28
+    },
+    {
+      "name": "picker explicit load fragment 0",
+      "address": 1611578160,
+      "size": 272
+    },
+    {
+      "name": "picker explicit load fragment 1",
+      "address": 1610785692,
+      "size": 92
+    },
+    {
+      "name": "picker explicit choice fragment 0",
+      "address": 1610775528,
+      "size": 84
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1610785784,
+      "size": 168
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1611604928,
+      "size": 80
+    },
+    {
+      "name": "sleep paint fragment 2",
+      "address": 1611674560,
+      "size": 20
+    }
+  ],
+  "ui": {
+    "main_entry": 1610941492,
+    "shim": 1610912968,
+    "load_sites": [
+      1611151216,
+      1611151244
+    ],
+    "load_tail": 1611723716,
+    "apply_after_main_input": true
+  },
+  "data_edits": [
+    {
+      "address": 1610881812,
+      "size": 26
+    },
+    {
+      "address": 1611613540,
+      "size": 48
+    },
+    {
+      "address": 1611747336,
+      "size": 8
+    }
+  ],
+  "reading": {
+    "entries": {
+      "descriptor": 1611550164,
+      "join": 1613537248,
+      "label": 1611708196,
+      "battery_paint": 1611225480,
+      "dialog_create": 1611226632,
+      "ft_new": 1611959760,
+      "ft_destroy": 1611953664,
+      "css": 1612726460,
+      "light": 1610757996,
+      "search": 1611422112,
+      "open": 1611931288,
+      "sid": 1611110908
+    },
+    "trampolines": {
+      "descriptor": 1611447588,
+      "join": 1611609520,
+      "label": 1611609528,
+      "battery_paint": 1611695224,
+      "dialog_create": 1611695232,
+      "ft_new": 1611729440,
+      "ft_destroy": 1611729448,
+      "css": 1610913324,
+      "light": 1610913332,
+      "search": 1610913340,
+      "open": 1610913528,
+      "sid": 1610913536
+    },
+    "same_slot": 1611581196,
+    "dialog_preload": 1611604952
+  },
+  "sleep_preload": 1611604928,
+  "root_rows": 8,
+  "root_pitch": 96,
+  "list_pages": [
+    {
+      "call": 1610887472,
+      "window_register": 5,
+      "argument": 1610887468
+    },
+    {
+      "call": 1610888444,
+      "window_register": 5,
+      "argument": 1610888440
+    },
+    {
+      "call": 1611598364,
+      "window_register": 4,
+      "argument": 1611598360
+    },
+    {
+      "call": 1611603336,
+      "window_register": 8,
+      "argument": 1611603324
+    },
+    {
+      "call": 1611615496,
+      "window_register": 4,
+      "argument": 1611615484
+    },
+    {
+      "call": 1611673624,
+      "window_register": 4,
+      "argument": 1611673620
+    },
+    {
+      "call": 1611685796,
+      "window_register": 4,
+      "argument": 1611685792
+    },
+    {
+      "call": 1611691608,
+      "window_register": 4,
+      "argument": 1611691596
+    }
+  ],
+  "game_touch_reserve": [
+    1611747336,
+    1611747512
+  ],
+  "off": {
+    "entries": {
+      "create": 1610685748,
+      "paint": 1610686168,
+      "destroy": 1610685656,
+      "resource": 1611093916
+    },
+    "trampolines": {
+      "create": 1610760832,
+      "paint": 1611565340,
+      "destroy": 1611687448,
+      "resource": 1611447580
+    },
+    "creator": 1610910368,
+    "paint": 1610912836,
+    "destroy": 1610912932,
+    "resource": 1611687396,
+    "choice_select": 1610770568,
+    "resource_id": 32766,
+    "settings": [
+      "POWEROFF.SET",
+      "POWEROFF.PTH"
+    ],
+    "native_bitmap_pipeline": true
+  },
+  "catalog": {
+    "media_site": 1610927664,
+    "progress": 1610923948,
+    "label_site": 1610940256,
+    "sid": 1611110908,
+    "utf": 1611110096,
+    "dispatch": 1610937672,
+    "flags": 1614124516,
+    "entry": 1611607624,
+    "original": 1610913308,
+    "bridge": 144,
+    "continuous": {
+      "files": 1610882932,
+      "load": 1610902880,
+      "draw": 1610879576,
+      "volume": 1611174888,
+      "send": 1611131912,
+      "shelves": [
+        1611599976,
+        1611615744
+      ]
+    },
+    "shim": 1611709872,
+    "gate": 1613628060,
+    "cursor_offset": 128,
+    "media": 1611709904,
+    "label": 1611709940,
+    "name": 1610775592
+  },
+  "render": {
+    "entries": {
+      "update": 1611154488,
+      "aa": 1613537104,
+      "weight": 1612765440,
+      "command": 1611581140,
+      "glyph": 1611155248
+    },
+    "trampolines": {
+      "update": 1611674560,
+      "aa": 1611674568,
+      "weight": 1611674576,
+      "command": 1610913292,
+      "glyph": 1610913300
+    },
+    "menu": {
+      "constructor": 1611581352,
+      "table": 1610774992,
+      "table_pointer": 1611581876,
+      "count": 9,
+      "index": 7,
+      "label": 27200
+    },
+    "gui_call": 1611109000,
+    "gui_previous": 1610779656,
+    "gui_shim": 1610775528,
+    "command_fallback": 1613628004,
+    "bridges": {
+      "render_font_update": 120,
+      "render_glyph": 124,
+      "render_reader_aa": 128,
+      "render_reader_weight": 132,
+      "render_reader_command": 136,
+      "render_font_glyph": 140
+    },
+    "diagnostic_reserves": [
+      {
+        "start": 1610910368,
+        "end": 1610910428,
+        "text": "IdleDetect:Rtc_ChkPowerOff Enter set IdleSleep_flag=1;%d:%d",
+        "diagnostic_refs": [
+          1610909932
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610910440,
+        "end": 1610910488,
+        "text": "IdleDetect:SysAutoSleep Enter set IdleSleep_flag=1",
+        "diagnostic_refs": [
+          1610910136
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610912800,
+        "end": 1610912832,
+        "text": "IdleDetect: BackLightSet come on",
+        "diagnostic_refs": [
+          1610912488
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610912836,
+        "end": 1610912864,
+        "text": "IdleDetect: BackLightSet enter",
+        "diagnostic_refs": [
+          1610912496
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610912884,
+        "end": 1610912928,
+        "text": "BackLightSet:IdleDetect: SleepWin();running !",
+        "diagnostic_refs": [
+          1610912592
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610912932,
+        "end": 1610912960,
+        "text": "IdleDetect: BLmode;running !",
+        "diagnostic_refs": [
+          1610912644
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610912968,
+        "end": 1610913008,
+        "text": "IdleDetect: Lcd standby ok ! (armFreq=%d)",
+        "diagnostic_refs": [
+          1610912668
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610913012,
+        "end": 1610913048,
+        "text": "IdleDetect:backlight  is activity !",
+        "diagnostic_refs": [
+          1610912716
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610913292,
+        "end": 1610913324,
+        "text": "IdleDetect: Audio is activity !",
+        "diagnostic_refs": [
+          1610913064
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610913324,
+        "end": 1610913352,
+        "text": "IdleDetect: Vbus is activity !",
+        "diagnostic_refs": [
+          1610913088
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610913436,
+        "end": 1610913472,
+        "text": "IdleDetect: stop mode handler set ok !",
+        "diagnostic_refs": [
+          1610913180
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610913528,
+        "end": 1610913556,
+        "text": "IdleDetect: Lcd resume ok !",
+        "diagnostic_refs": [
+          1610913276
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610914236,
+        "end": 1610914276,
+        "text": "IdleDetect:usb inster,can not power off",
+        "diagnostic_refs": [
+          1610913632
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1613627828,
+        "end": 1613627912,
+        "text": "IdleDetect: batt %d(L%d)[%d:%d:%d]RTCWakeUp [%d]h[%d]m later wake up [display sleep]",
+        "diagnostic_refs": [
+          1610911792
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1613627916,
+        "end": 1613628000,
+        "text": "IdleDetect: batt %d(L%d)[%d:%d:%d]RTCWakeUp [%d]h[%d]m later wake up [auto poweroff]",
+        "diagnostic_refs": [
+          1610911836
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1613628004,
+        "end": 1613628088,
+        "text": "IdleDetect: batt %d(L%d)[%d:%d:%d]RTCWakeUp [%d]h[%d]m later wake up [battry detect]",
+        "diagnostic_refs": [
+          1610911880
+        ],
+        "debug": 1611214864
+      }
+    ]
+  },
+  "sleep_v2_plan": {
+    "database": "offline-SYSTEM",
+    "variant": "SYSTEM",
+    "input_sha256": "0d3c812e44fdb4e952b08be7602f0c667772deaf499e65dfcc322f9f5895274c",
+    "mapping": "VA = file_offset + 0x6000BE54",
+    "items": [
+      {
+        "addr": "0x60048df4",
+        "file_offset": "0x3cfa0",
+        "before": "8300000a",
+        "bytes": "8700000a",
+        "reason": "Preserve mode-zero active-screen updates; use long sleep policy only with an open sleep window"
+      },
+      {
+        "addr": "0x60048e00",
+        "file_offset": "0x3cfac",
+        "before": "381090e5",
+        "bytes": "880000ea",
+        "reason": "Select display deadline only when the sleep window is absent"
+      },
+      {
+        "addr": "0x60049014",
+        "file_offset": "0x3d1c0",
+        "before": "010056e3",
+        "bytes": "290000ea",
+        "reason": "Skip the no-op diagnostic dispatch; release its dead block for the helper"
+      },
+      {
+        "addr": "0x60049018",
+        "file_offset": "0x3d1c4",
+        "before": "0800001a24009de528109de533008de820309de5b010d7e19c039fe50820a0e1f42701eb1f0000ea020056e30800001a",
+        "bytes": "241090e5000051e3f8ffff0a73ffffea0080a0e1241090e5000051e387ffff1a381090e5040051e184ffff0a71ffffea",
+        "reason": "Active-screen guard and window-aware display-deadline helper in dead diagnostic block"
+      }
+    ]
+  },
+  "version": "R12.7",
+  "release_edits": [
+    {
+      "addr": "0x60022964",
+      "file_offset": "0x16b10",
+      "before": "595c01eb",
+      "bytes": "0000a0e1",
+      "reason": "Omit additional centred Exit"
+    },
+    {
+      "addr": "0x60024cfc",
+      "file_offset": "0x18ea8",
+      "before": "2665a0e1",
+      "bytes": "0000a0e1",
+      "reason": "Keep original used KiB until language selection"
+    },
+    {
+      "addr": "0x60024eec",
+      "file_offset": "0x19098",
+      "before": "2665a0e1",
+      "bytes": "0000a0e1",
+      "reason": "Keep original used KiB until language selection"
+    },
+    {
+      "addr": "0x60024db0",
+      "file_offset": "0x18f5c",
+      "before": "0600a0e1",
+      "bytes": "2605a0e1",
+      "reason": "Apply original MiB shift in non-Russian path"
+    },
+    {
+      "addr": "0x60025014",
+      "file_offset": "0x191c0",
+      "before": "0600a0e1",
+      "bytes": "2605a0e1",
+      "reason": "Apply original MiB shift in non-Russian path"
+    },
+    {
+      "addr": "0x60024f94",
+      "file_offset": "0x19140",
+      "before": "2800170430043d044f0442043e0429000000",
+      "bytes": "170430043d044f0442043e04200000000000",
+      "reason": "Russian field prefix"
+    },
+    {
+      "addr": "0x60024fc0",
+      "file_offset": "0x1916c",
+      "before": "280012044104350433043e0429000000",
+      "bytes": "12044104350433043e04200000000000",
+      "reason": "Russian field prefix"
+    },
+    {
+      "addr": "0x60024fa8",
+      "file_offset": "0x19154",
+      "before": "25642e2530336400",
+      "bytes": "25642c2530326400",
+      "reason": "Decimal GB with two fractional digits"
+    },
+    {
+      "addr": "0x60024d14",
+      "file_offset": "0x18ec0",
+      "before": "1420a0e39d1f8fe204008de29c010aebfa1fa0e30600a0e1",
+      "bytes": "0600a0e108109fe5020000eb040085e52f0000ea944f0260",
+      "reason": "Format occupied storage from native KiB"
+    },
+    {
+      "addr": "0x60024e08",
+      "file_offset": "0x18fb4",
+      "before": "08608de26b1f8fe22c1091e82c1086e8fa1fa0e3",
+      "bytes": "20009de504109fe5c5ffffeb1d0000eac04f0260",
+      "reason": "Format total storage from native KiB"
+    },
+    {
+      "addr": "0x60024f04",
+      "file_offset": "0x190b0",
+      "before": "1420a0e384108fe204008de220010aebfa1fa0e30600a0e1",
+      "bytes": "0600a0e108109fe586ffffeb040085e54c0000ea944f0260",
+      "reason": "Format occupied storage from native KiB"
+    },
+    {
+      "addr": "0x6002506c",
+      "file_offset": "0x19218",
+      "before": "08608de2b8104fe22c1091e82c1086e8fa1fa0e3",
+      "bytes": "20009de504109fe52cffffeb1d0000eac04f0260",
+      "reason": "Format total storage from native KiB"
+    },
+    {
+      "addr": "0x60024d2c",
+      "file_offset": "0x18ed8",
+      "before": "f4360aeb0130a0e10020a0e128008de2991f8fe248fb09eb0060a0e11200a0e3860080e0131701ebb080c0e1b280c0e10010a0e3060051e10400002a0120dbe7813080e0b020c3e1011081e2f8ffffea0020a0e304c08de282308ce0b030d3e102e081e08ee080e0",
+      "bytes": "70402de90140a0e14c509fe50510a0e1f0360aeb0060a0e140009fe5810180e00510a0e1eb360aeb860180e06410a0e3e8360aeb0130a0e10020a0e120109fe50b00a0e13cfb09eb2400a0e3091701eb000050e37080bd08250000ea2d31010096980000a84f0260",
+      "reason": "Round to hundredths of one billion bytes"
+    },
+    {
+      "addr": "0x60024e20",
+      "file_offset": "0x18fcc",
+      "before": "0130a0e10020a0e128008de25d1f8fe20cfb09eb0050a0e11000a0e3850080e0d71601ebb080c0e1b280c0e10010a0e3050051e10400002a0120dbe7813080e0b020c3e1011081e2f8ffffea0020a0e3",
+      "bytes": "0010a0e1b220d4e0000052e3b220c110fbffff1a0b40a0e10120d4e4000052e3b220c110fbffff1a2020a0e3b020c1e114209fe5b220c1e1022042e2b420c1e10020a0e3b620c1e17080bde813040000",
+      "reason": "Write native UTF16 labels, quantities and units"
+    },
+    {
+      "addr": "0x6002ae44",
+      "file_offset": "0x1eff0",
+      "before": "1000",
+      "bytes": "0e00",
+      "reason": "Fit longest field within 246 pixels"
+    },
+    {
+      "addr": "0x6002ae64",
+      "file_offset": "0x1f010",
+      "before": "1000",
+      "bytes": "0e00",
+      "reason": "Fit longest field within 246 pixels"
+    },
+    {
+      "addr": "0x6002a808",
+      "file_offset": "0x1e9b4",
+      "before": "1000",
+      "bytes": "0e00",
+      "reason": "Fit longest field within 246 pixels"
+    },
+    {
+      "addr": "0x6002a828",
+      "file_offset": "0x1e9d4",
+      "before": "1000",
+      "bytes": "0e00",
+      "reason": "Fit longest field within 246 pixels"
+    },
+    {
+      "addr": "0x6002a848",
+      "file_offset": "0x1e9f4",
+      "before": "1000",
+      "bytes": "0e00",
+      "reason": "Fit longest field within 246 pixels"
+    },
+    {
+      "addr": "0x6002a868",
+      "file_offset": "0x1ea14",
+      "before": "1000",
+      "bytes": "0e00",
+      "reason": "Fit longest field within 246 pixels"
+    },
+    {
+      "addr": "0x6002a888",
+      "file_offset": "0x1ea34",
+      "before": "1000",
+      "bytes": "0e00",
+      "reason": "Fit longest field within 246 pixels"
+    },
+    {
+      "addr": "0x6002a8a8",
+      "file_offset": "0x1ea54",
+      "before": "1000",
+      "bytes": "0e00",
+      "reason": "Fit longest field within 246 pixels"
+    },
+    {
+      "addr": "0x6041ef78",
+      "file_offset": "0x413124",
+      "before": "5cfdccd3",
+      "bytes": "209669f5",
+      "reason": "RKW CRC"
+    },
+    {
+      "addr": "0x6041ef7c",
+      "file_offset": "0x413128",
+      "before": "b1ce0417",
+      "bytes": "0b663eaa",
+      "reason": "RKW CRC"
+    }
+  ],
+  "search_power": {
+    "site": 1611617024,
+    "target": 1611596092,
+    "before": 3852403180,
+    "after": 3942640525,
+    "event": 33153,
+    "pmu_id": 32,
+    "changed_bytes_limit": 4
+  },
+  "sleep_retry": {
+    "variant": "SYSTEM",
+    "items": [
+      {
+        "addr": "0x60049048",
+        "file_offset": "0x3d1f4",
+        "reason": "Window-gated retry of the native BackLightSet timer",
+        "before": "24009de528109de533008de820309de5b010d7e174039fe50820a0e1e92701eb140000ea030056e3",
+        "bytes": "e4c51fe524109ce5000051e31eff2f0120109ce51c209ce5021091e11eff2f1190051fe527feffea"
+      },
+      {
+        "addr": "0x600493d0",
+        "file_offset": "0x3d57c",
+        "reason": "light",
+        "before": "0e2701ea",
+        "bytes": "1cffffea"
+      },
+      {
+        "addr": "0x6004952c",
+        "file_offset": "0x3d6d8",
+        "reason": "audio",
+        "before": "b72601ea",
+        "bytes": "c5feffea"
+      },
+      {
+        "addr": "0x60049544",
+        "file_offset": "0x3d6f0",
+        "reason": "USB",
+        "before": "b12601ea",
+        "bytes": "bffeffea"
+      },
+      {
+        "addr": "0x60049574",
+        "file_offset": "0x3d720",
+        "reason": "frequency",
+        "before": "a52601ea",
+        "bytes": "b3feffea"
+      }
+    ],
+    "helper": "0x60049048",
+    "enable": "0x60048910",
+    "callback": "0x600492e4",
+    "native_period_ticks": 1000,
+    "code_bytes": 56
+  },
+  "wake_power": {
+    "items": [
+      {
+        "addr": "0x60049070",
+        "file_offset": "0x3d21c",
+        "reason": "First scan on the next active tick without wallpaper",
+        "before": "0800001a24009de528109de533008de820309de5b010d7e1",
+        "bytes": "240095e5000050e304109fe5b470c1015f0100eac0e64160"
+      },
+      {
+        "addr": "0x600495fc",
+        "file_offset": "0x3d7a8",
+        "reason": "to 0x60049070",
+        "before": "f4008fe2",
+        "bytes": "9bfeffea"
+      },
+      {
+        "addr": "0x60049088",
+        "file_offset": "0x3d234",
+        "reason": "Remember cached ADC and selected RTC interval",
+        "before": "4c039fe50820a0e1de2701eb090000ea040056e30700001a24009de528109de533008de820309de5b010d7e124039fe50820a0e1d32701eb",
+        "bytes": "28109fe5241091e5000051e30500000a1c109fe5b020d7e1b420c1e1040264e0000185e0b600c1e124009de51eff2fe1048c3560a0240260"
+      },
+      {
+        "addr": "0x600490c0",
+        "file_offset": "0x3d26c",
+        "reason": "to 0x60049088",
+        "before": "24009de5",
+        "bytes": "f0ffffeb"
+      },
+      {
+        "addr": "0x60022360",
+        "file_offset": "0x1650c",
+        "reason": "Information panel, one ASCII line at local y=128",
+        "before": "bc12d4e10400a0e1f65501eb316e8de2bc12d4e10620a0e16430a0e3151202eb1810a0e30600a0e1fe5601eba0e39fe50e0050e1020000aa0e0060e0a00f80e0c050a0e1f002d4e1050080e032c080e2bc02d4e10030a0e3c22f8de21810a0e30f008de8f202d4e10e30a0e10c10a0e1012c80e2722082e20400a0e10000a0e1",
+        "bytes": "096d8de268109fe5b020d1e1b230d1e1080091e500008de5b400d1e104008de5b600d1e108008de50600a0e144109fe5b4050aeb00608de50e00a0e304008de534009fe508008de50000a0e30c008de50400a0e1b012d4e1181081e2b222d4e1802082e2023ca0e34a5d01ebc35f8de23a0000eaa02402608024026098240260"
+      },
+      {
+        "addr": "0x6002240c",
+        "file_offset": "0x165b8",
+        "reason": "Windowed SCU returns",
+        "before": "1810a0e322008de90030a0e30c308de500608de5f202d4e19630a0e30c10a0e1022080e2",
+        "bytes": "240095e5000050e31eff2f010c109fe5b020d1e1012082e2b020c1e11eff2fe1a0240260"
+      },
+      {
+        "addr": "0x600495ac",
+        "file_offset": "0x3d758",
+        "reason": "to 0x600495bc",
+        "before": "0000001a",
+        "bytes": "0200001a"
+      },
+      {
+        "addr": "0x600495b8",
+        "file_offset": "0x3d764",
+        "reason": "to 0x6002240c",
+        "before": "942601eb",
+        "bytes": "9363ffeb"
+      },
+      {
+        "addr": "0x60022430",
+        "file_offset": "0x165dc",
+        "reason": "Windowed frequency veto and high PMU word",
+        "before": "0400a0e10000a0e1fc029fe5096d8de2000090e5700090e50038a0e12338a0e10014a0e100308de5213ca0e1202ca0e10600a0e1b51f8fe2",
+        "bytes": "001098e5180051e31eff2f01240095e5000050e31eff2f0114209fe5b230d2e1013083e2b230c2e1043018e5083082e51eff2fe1a0240260"
+      },
+      {
+        "addr": "0x60049560",
+        "file_offset": "0x3d70c",
+        "reason": "to 0x60022430",
+        "before": "001098e5",
+        "bytes": "b263ffeb"
+      },
+      {
+        "addr": "0x60022480",
+        "file_offset": "0x1662c",
+        "reason": "ASCII format",
+        "before": "b012d4e1a00f80e0c00081e01410a0e30030a0e3",
+        "bytes": "5325752046257520502558204125752054257500"
+      },
+      {
+        "addr": "0x60022498",
+        "file_offset": "0x16644",
+        "reason": "Text style",
+        "before": "08308de5b212d4e1",
+        "bytes": "ff00e300ffff0800"
+      },
+      {
+        "addr": "0x600224a0",
+        "file_offset": "0x1664c",
+        "reason": "Volatile counters initialised at boot",
+        "before": "0008a0e1b422d4e11c1081e2",
+        "bytes": "000000000000000000000000"
+      }
+    ],
+    "stats": "0x600224a0",
+    "timer": "0x6041e6c0",
+    "state": "0x60358c04",
+    "counter_bits": 16,
+    "scan_reload": 9,
+    "first_scan": 1
+  },
+  "adaptive_f": {
+    "items": [
+      {
+        "addr": "0x6001fe44",
+        "file_offset": "0x13ff0",
+        "reason": "Coordinate-only event 1002 on button reader",
+        "before": "f8402de90070a0e1",
+        "bytes": "0100a0e31eff2fe1"
+      },
+      {
+        "addr": "0x600213a0",
+        "file_offset": "0x1554c",
+        "reason": "Coordinate-only event 1002 on button reader",
+        "before": "f04d2de95dc0a0e3",
+        "bytes": "0100a0e31eff2fe1"
+      },
+      {
+        "addr": "0x600214d4",
+        "file_offset": "0x15680",
+        "reason": "Volatile PMU sequence marker",
+        "before": "01808ee2",
+        "bytes": "00000000"
+      },
+      {
+        "addr": "0x600213a8",
+        "file_offset": "0x15554",
+        "reason": "First phase on active display after idle",
+        "before": "c9408ce20030a0e3030051e3b300001a00e0a0e320a51fe5f010d2e1325084e25370a0e310b08ae297ce26e0060051e11b0000da01608ee297c626e0060051e1170000aaf260d2e1040056e1140000da050056e1120000aa83308be0b0c0d3e1f410dae10c0051e10300000a8e108be0b010d1e1000051e30300001a1210a0e30effffeb0100a0e3f08dbde8b010d3e1b410cae10110a0e32e7701eb0100a0e3f8ffffea01e08ee2013083e207005ee3dcffffba00e0a0e3646084e297ce28e0080051e10f0000da01808ee297c828e0080051e10b0000aaf280d2e1050058e1080000da060058e1060000aa83108be0b010d1e1b410cae10110a0e3157701eb0100a0e3dfffffea01e08ee2013083e207005ee3e8ffffba",
+        "bytes": "10402de90040a0e1b810dde1010051e33600001a281044e2030051e33300009ad4109fe5001091e5180051e32f00001aa80902ebc4109fe5002091e50f0012e32900001ab8109fe5182091e5000052e32500001a1c2091e5000052e32200001a202091e5000052e31f00001a242091e5000052e31c00001a88109fe5001091e5000051e31800000abe23d1e1000052e31500001a70009fe5db9c00eb000050e31100000a0010d0e5010051e30e00001a041090e5fa0f51e30b00001a4c109fe5002091e5020052e30700001a042091e5200052e30400001a082091e5180052e30100001a28009fe50a0000eba70902eb0400a0e11040bde8b57901eaa09c3560909c3560048c35604c9c3560e4920460989c3560c2010000"
+      },
+      {
+        "addr": "0x60080584",
+        "file_offset": "0x74730",
+        "reason": "GUI key dispatch",
+        "before": "7cfdffeb",
+        "bytes": "8783feeb"
+      },
+      {
+        "addr": "0x600214c0",
+        "file_offset": "0x1566c",
+        "reason": "Mark only own transition to 450 MHz",
+        "before": "00e0a0e3965084e297ce28e0080051e10f0000da",
+        "bytes": "08109fe50120a0e3002081e577f600ead4140260"
+      },
+      {
+        "addr": "0x6001fe4c",
+        "file_offset": "0x13ff8",
+        "reason": "PMU-selected DSP with a 550 MHz display burst",
+        "before": "0160a0e10240a0e1b000d4e1b210d4e1010056e33700000aa8229fe5cc3042e22c2083e56af9ffeb0050a0e100508de5f220d4e1f010d4e10630a0e1a20f8fe25fcc01eb281d1fe5090055e30120a0e30600001abe20c1e1f800d1e1170050e31d0000aa010080e2b800c1e11a0000ea0a0055e30600001abe20c1e1f800d1e1000050e3140000da010040e2b800c1e1110000ea0b0055e30200a0e30600001abe00c1e1fa00d1e13b0050e30a0000aa010080e2ba00c1e1070000ea0c0055e30a00001abe00c1e1fa00d1e1000050e3010000da010040e2ba00c1e1000097e50110a0e3727c01eb0100a0e3f880bde80000a0e3",
+        "bytes": "0600a0e1c8109fe5002091e5020052e32000001a043091e5b8209fe5220e53e30800000ab0c09fe50c0053e10500000a200053e30900000aa0c09fe50c0053e10600000a130000ea190e56e31100001a0230a0e3003082e584009fe51b0000ea180056e31900001a003092e5020053e31600001a083091e568c09fe50c0053e11200001a0c3091e55cc09fe50c0053e10c00a0010d0000ea50209fe5043091e5200013e30700000a003091e5020013e30400000a003092e5000053e30130a013003082e5010000ea0030a0e3003082e5c7fd00ea989c3560d4140260200a00002008000026020000c201000026020000d4140260"
+      },
+      {
+        "addr": "0x6005f63c",
+        "file_offset": "0x537e8",
+        "reason": "Replace old unconditional DSP 550",
+        "before": "b0009fe5",
+        "bytes": "0202ffea"
+      },
+      {
+        "addr": "0x600214d8",
+        "file_offset": "0x15684",
+        "reason": "Release burst at idle, including late BLmode",
+        "before": "97c828e0080051e10b0000aaf280d2e1060058e1080000da050058e1060000aa83108be0b010d1e1b410cae10110a0e3fc7601eb0100a0e3c6ffffea01e08ee2013083e207005ee3e8ffffba00e0a0e3c86084e297ce28e0080051e10f0000da01808ee297c828e0080051e10b0000aaf280d2e1050058e1080000da060058e1060000aa83108be0b010d1e1b410cae10110a0e3e37601eb0100a0e3adffffea01e08ee2013083e207005ee3e8ffffba00e0a0e3fa5084e297ce28e0080051e1160000da01808ee297c828e0080051e1120000aaf280d2e1060058e10f0000da050058e10d0000aa83108be0b030d1e1000053e30300001a0a10a0e3a3feffeb0100a0e393ffffeab010d1e1b410cae10110a0e3c37601eb0100a0e38dffffea01e08ee2013083e207005ee3e1ffffba00e0a0e34b6f84e297ce24e0040051e1160000da01408ee297c424e0040051e1120000aaf240d2e1050054e10f0000da060054e10d0000aa83108be0b030d1e1000053e30300001a",
+        "bytes": "40019fe5000090e5000050e34800000a70402de9630902eb2c419fe5000094e5000050e34000000a20119fe5180091e5000050e33c00001a1c0091e5000050e33900001a200091e5000050e33600001afc509fe5006095e5080095e5020050e30b00001a0c0095e5200050e30e00000ae0209fe5020050e12f00000ad8209fe5020050e12c00000ad0209fe5020050e12900000ac8109fe5001091e5be03d1e1000050e32400001a1f0000ea0f0016e31d00001aac109fe5001091e5be03d1e1000050e31800000a100095e598109fe5010050e11400001a140095e5180050e30500000a84109fe5010050e10e00001a000094e5020050e30b00001a010086e2000085e51800a0e332f600eb006085e5140095e5180050e30100000a1800a0e3f5f600eb0000a0e3000084e54b0902eb7040bde838009fe5579f00ea470902eb7040bde8509f00ead4140260d4140260048c3560909c35602002000020080000200a00004c9c35604c9c3560c2010000260200004c9c3560"
+      },
+      {
+        "addr": "0x60049370",
+        "file_offset": "0x3d51c",
+        "reason": "BackLightSet idle guard",
+        "before": "00091fe5",
+        "bytes": "5860ffea"
+      }
+    ],
+    "policy": "F_burst550",
+    "key": "0x600213a8",
+    "selector": "0x6001fe4c",
+    "tag": "0x600214d4",
+    "idle": "0x600214d8",
+    "ranges": [
+      [
+        1610743364,
+        1610743628
+      ],
+      [
+        1610748832,
+        1610749584
+      ]
+    ],
+    "active_arm_mhz": 450,
+    "display_mhz": 550,
+    "idle_mhz": 24,
+    "unchanged_pmu_table": true
+  },
+  "wake_time": {
+    "items": [
+      {
+        "addr": "0x60022418",
+        "file_offset": "0x165c4",
+        "reason": "Mark the RTC sample after a counted SCU return",
+        "before": "0c109fe5b020d1e1012082e2b020c1e11eff2fe1a0240260",
+        "bytes": "80108fe2b020d1e1012082e2b020c1e1be10c1e11eff2fe1"
+      },
+      {
+        "addr": "0x600224ac",
+        "file_offset": "0x16658",
+        "reason": "Volatile HH, MM, pending marker reset at boot",
+        "before": "0118a0e1",
+        "bytes": "00000000"
+      },
+      {
+        "addr": "0x600223e0",
+        "file_offset": "0x1658c",
+        "reason": "Copy stock resume RTC HH:MM only after a counted return",
+        "before": "50639fe51810a0e30400a0e10620a0e1505a01ebf412d4e1000041e0f012d4e1a00f80e0c0c081e0",
+        "bytes": "1c009fe5b4108fe2be20d1e1000052e31020dd151430dd15032482110c2081151eff2fe14c9c3560"
+      },
+      {
+        "addr": "0x60048858",
+        "file_offset": "0x3ca04",
+        "reason": "Observe native resume clock",
+        "before": "18029fe5",
+        "bytes": "e066ffeb"
+      },
+      {
+        "addr": "0x60022360",
+        "file_offset": "0x1650c",
+        "reason": "Information panel including cached ADC now and last return clock",
+        "before": "096d8de268109fe5b020d1e1b230d1e1080091e500008de5b400d1e104008de5b600d1e108008de50600a0e144109fe5b4050aeb00608de50e00a0e304008de534009fe508008de50000a0e30c008de50400a0e1b012d4e1181081e2b222d4e1802082e2023ca0e34a5d01ebc35f8de23a0000eaa024026080240260",
+        "bytes": "096d8de24d1f8fe2b020d1e1b230d1e1080091e5b450d1e1b670d1e154809fe5b080d8e10ca0d1e50dc0d1e5a1158de80600a0e1cc108fe2b2050aeb0e70a0e3240050e30a70a083e8808fe200a0a0e3c0058de80400a0e1b012d4e1181081e2b222d4e1802082e2023ca0e3495d01ebc35f8de2390000eac6ca3560"
+      },
+      {
+        "addr": "0x60022468",
+        "file_offset": "0x16614",
+        "reason": "ASCII diagnostics format",
+        "before": "7e050aeb1410a0e30600a0e11e5a01ebf412d4e1000041e05325752046257520502558",
+        "bytes": "53257520462575205025582041257520542575204325752057253032753a2530327500"
+      }
+    ],
+    "stats": "0x600224a0",
+    "time": "0x600224ac",
+    "pending": "0x600224ae",
+    "cache": "0x6035cac6",
+    "rtc_hook": "0x60048858",
+    "format": "S%u F%u P%X A%u T%u C%u W%02u:%02u"
+  }
+}

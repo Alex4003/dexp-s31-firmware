@@ -1,0 +1,148 @@
+{
+  "passed": true,
+  "methods": 4,
+  "files": {
+    "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+    "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+  },
+  "fixtures": [
+    "RTC transport",
+    "SCU return",
+    "cached ADC",
+    "draw call boundary",
+    "locks and external I/O"
+  ],
+  "hardware_tested": false,
+  "observations": {
+    "SYSTEM": {
+      "panel": [
+        "S0 F0 P0 A0 T0",
+        "S2 F1 P21 A628 T300",
+        "S65535 F65535 PFFFFFFFF A1023 T300"
+      ],
+      "panel_rect": [
+        123,
+        412,
+        512,
+        14
+      ],
+      "background_and_labels": [
+        [
+          99,
+          284,
+          46168
+        ],
+        {
+          "41407": [
+            123,
+            364
+          ],
+          "41406": [
+            123,
+            434
+          ],
+          "41441": [
+            123,
+            504
+          ],
+          "41442": [
+            123,
+            574
+          ],
+          "41309": [
+            127,
+            670
+          ],
+          "41683": [
+            117,
+            302
+          ]
+        }
+      ],
+      "manual": [
+        2,
+        1,
+        628,
+        300,
+        33
+      ],
+      "auto": [
+        2,
+        1,
+        628,
+        300,
+        33
+      ],
+      "first_tick_after_full_resume": {
+        "page": 1,
+        "wallpaper": 9,
+        "reload": 9
+      }
+    },
+    "SYSTEM00": {
+      "panel": [
+        "S0 F0 P0 A0 T0",
+        "S2 F1 P21 A628 T300",
+        "S65535 F65535 PFFFFFFFF A1023 T300"
+      ],
+      "panel_rect": [
+        123,
+        412,
+        512,
+        14
+      ],
+      "background_and_labels": [
+        [
+          99,
+          284,
+          46168
+        ],
+        {
+          "41407": [
+            123,
+            364
+          ],
+          "41406": [
+            123,
+            434
+          ],
+          "41441": [
+            123,
+            504
+          ],
+          "41442": [
+            123,
+            574
+          ],
+          "41309": [
+            127,
+            670
+          ],
+          "41683": [
+            117,
+            302
+          ]
+        }
+      ],
+      "manual": [
+        2,
+        1,
+        628,
+        300,
+        33
+      ],
+      "auto": [
+        2,
+        1,
+        628,
+        300,
+        33
+      ],
+      "first_tick_after_full_resume": {
+        "page": 1,
+        "wallpaper": 9,
+        "reload": 9
+      }
+    }
+  }
+}

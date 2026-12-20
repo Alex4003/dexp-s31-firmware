@@ -1,0 +1,979 @@
+{
+  "physical_board_tested": false,
+  "fixtures": [
+    "Synthetic windows, nonempty query and empty database",
+    "Explicit queue delivery to the registered callbacks",
+    "GUI and list binding, no further cache work or user events",
+    "Sleep window pointer and PMU setup per pmu.py, ARM initially 24 MHz",
+    "One invocation of BackLightSet, STOP intercepted"
+  ],
+  "counterfactual": "BookSearch_release_in_VM adds one PMUStopAPP(32) before sleep in the emulator only.",
+  "modules": {
+    "R11/SYSTEM": {
+      "BookShelf": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2000000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ],
+          [
+            "PMUStopAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "stop_requested": true,
+        "callback_enabled_after_attempt": true
+      },
+      "BookSearch": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2100000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            426
+          ],
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "stop_requested": false,
+        "callback_enabled_after_attempt": false
+      },
+      "BookSearch_release_in_VM": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2100000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "stop_requested": true,
+        "callback_enabled_after_attempt": true
+      }
+    },
+    "R11/SYSTEM00": {
+      "BookShelf": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2000000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ],
+          [
+            "PMUStopAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "stop_requested": true,
+        "callback_enabled_after_attempt": true
+      },
+      "BookSearch": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2100000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            426
+          ],
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "stop_requested": false,
+        "callback_enabled_after_attempt": false
+      },
+      "BookSearch_release_in_VM": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2100000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "stop_requested": true,
+        "callback_enabled_after_attempt": true
+      }
+    },
+    "R11.1/SYSTEM": {
+      "BookShelf": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2000000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ],
+          [
+            "PMUStopAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "stop_requested": true,
+        "callback_enabled_after_attempt": true
+      },
+      "BookSearch": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2100000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            426
+          ],
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "stop_requested": false,
+        "callback_enabled_after_attempt": false
+      },
+      "BookSearch_release_in_VM": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2100000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "stop_requested": true,
+        "callback_enabled_after_attempt": true
+      }
+    },
+    "R11.1/SYSTEM00": {
+      "BookShelf": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2000000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ],
+          [
+            "PMUStopAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "stop_requested": true,
+        "callback_enabled_after_attempt": true
+      },
+      "BookSearch": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2100000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            426
+          ],
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "stop_requested": false,
+        "callback_enabled_after_attempt": false
+      },
+      "BookSearch_release_in_VM": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2100000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "stop_requested": true,
+        "callback_enabled_after_attempt": true
+      }
+    },
+    "R12.4/SYSTEM": {
+      "BookShelf": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2000000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ],
+          [
+            "PMUStopAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "stop_requested": true,
+        "callback_enabled_after_attempt": true
+      },
+      "BookSearch": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2100000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            426
+          ],
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "stop_requested": false,
+        "callback_enabled_after_attempt": false
+      },
+      "BookSearch_release_in_VM": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2100000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "stop_requested": true,
+        "callback_enabled_after_attempt": true
+      }
+    },
+    "R12.4/SYSTEM00": {
+      "BookShelf": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2000000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ],
+          [
+            "PMUStopAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "stop_requested": true,
+        "callback_enabled_after_attempt": true
+      },
+      "BookSearch": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2100000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            426
+          ],
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "stop_requested": false,
+        "callback_enabled_after_attempt": false
+      },
+      "BookSearch_release_in_VM": {
+        "events": [
+          "0x8181",
+          "0x8183"
+        ],
+        "post_search_mask": "0x2100000000",
+        "handler_ops": [
+          [
+            "PMUStartAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            450
+          ],
+          [
+            "switch_ARM",
+            450
+          ]
+        ],
+        "sleep_ops": [
+          [
+            "PMUStopAPP",
+            32
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "PMUStopAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ],
+          [
+            "PMUStartAPP",
+            37
+          ],
+          [
+            "raw_frequency_request",
+            24
+          ]
+        ],
+        "stop_requested": true,
+        "callback_enabled_after_attempt": true
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "2026-12-04_reverse-dexp-sleep-only-report.md": "d6de8e6d7e2a9baafaeeed1e53c7ab6bc5115a2c1f2309bb11f372d1252c4ed4",
+  "convert_screen.py": "05587b628b092e00d329be17863620bb7804ce814ea92d7cf079f0665d562428",
+  "DEXP-S31-sleep-only-r9-20261204.img": "c054a5c1b14f8a6353caf653f8d51d57781f1ba554fe9aa53451013354e5e918",
+  "manifest.json": "881af93ac60815753f808be5a5f52b2ead1fc2b5872c2a43d4a292d88dd3a8f5",
+  "native-tests.log": "73dd677f9078e727bf8642cac005c95c75dc646ac48f833c8ab8566d5680b619",
+  "native-verification.json": "dc33679c7edc5685008680c1235b8a940d14559af023d04588e99debad8c46fc",
+  "preview-options.png": "e82882ddc41ff0c8993316f935ce12adbaa3781788130012820ea4c1e6d6b04b",
+  "preview-sleep-choice.png": "bec6d268ef21a898b547a6aefc258b9d76faa3783c9b68c2c18cf6c132b50eb2",
+  "README.md": "be5483db6b1ca801424a662012963cc7f665a60bc56b5245d5d9fe8d4be35a64",
+  "regression-tests.log": "75e654df9565e8192be73746ce7150ab376497fe1f0788bedee04edb604c29d0",
+  "regressions.json": "5f1066a65632ba9a6afefa97d1bbe2e9c2ed89ab8a60ea57c2f019f83e18307d",
+  "scope.md": "dddc2f9710bb866d7ad4cc0549252991cc1f909f70adc3a1b0cd496c407b69f0",
+  "SHA256SUMS.txt": "6711182ceea2bfdf4cdbd50816c392dd3c81c34725ad5e4a5c8f5d9f257bf1c6",
+  "SYSTEM.json": "4d1fe4fdbb65ee85f4245dd4023dcd00a4a0efee278fec1db900b01a418c3cd9",
+  "SYSTEM00.json": "c0ab1754a09fed511b4c782dfc79ca1d963f6dae7e9a7f2098f48ab3d8c0b0af",
+  "timeline.md": "ae382cfb74203ce41d31b60d217ddce7601c8650ea031abc7b298261f6af14a4",
+  "source/build.py": "be749e633a49d2526095af90e4752dea9f2f08ffd01d88d58f103ea8984a1c1a",
+  "source/native_sleep.py": "88126cb535ec963867fb058d94f069cb71fe3c5024999b5e48391bc09275cba7",
+  "source/preview.py": "ae72a7abefe27ce2ee35e043f44e5963e222db757609269da57bc153265876df",
+  "source/regression.py": "693a231961e0b35460ec6a64c81c32564f44a5ce9474a165255651dabf39fc77",
+  "source/test_native.py": "995188e76bc925614e1b5c7d6406631e8367e9efa183a071cb6ececc0b00b8ce"
+}

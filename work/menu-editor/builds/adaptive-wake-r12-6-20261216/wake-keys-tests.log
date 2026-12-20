@@ -1,0 +1,12 @@
+test_all_gpio_keys_and_no_extra_repeats (__main__.WakeKeys.test_all_gpio_keys_and_no_extra_repeats) ... ok
+test_first_key_and_interval_for_all_phases (__main__.WakeKeys.test_first_key_and_interval_for_all_phases) ... ok
+test_irq_alone_does_not_forge_an_event (__main__.WakeKeys.test_irq_alone_does_not_forge_an_event) ... ok
+test_native_initial_and_periodic_scans (__main__.WakeKeys.test_native_initial_and_periodic_scans) ... ok
+test_repeat_and_poweroff_timing_from_first_sample (__main__.WakeKeys.test_repeat_and_poweroff_timing_from_first_sample) ... ok
+test_scanner_matches_stock_and_r11 (__main__.WakeKeys.test_scanner_matches_stock_and_r11) ... ok
+test_stop_mask_and_other_gates_still_suppress_reads (__main__.WakeKeys.test_stop_mask_and_other_gates_still_suppress_reads) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 27.012s
+
+OK

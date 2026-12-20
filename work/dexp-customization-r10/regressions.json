@@ -1,0 +1,60 @@
+{
+  "SYSTEM": {
+    "base_sha256": "e652ebaf2215363ecc90d8ea47ed89bd3e0d49a5111504bb97021d0cc5882a34",
+    "cases": {
+      "lists": 251,
+      "refinements": 123,
+      "reader": 491,
+      "context": 152,
+      "rotation": 57
+    },
+    "arm_cases": 1074,
+    "legacy_view_restores_only": [
+      {
+        "address": 1610783488,
+        "before": 3912060400,
+        "after": 3926073832,
+        "adapter": 1611604648
+      },
+      {
+        "address": 1610771076,
+        "before": 3912060920,
+        "after": 3926076824,
+        "adapter": 1611604204
+      },
+      {
+        "address": 1611581196,
+        "reason": "intentional same-slot reload covered by reading tests"
+      }
+    ]
+  },
+  "SYSTEM00": {
+    "base_sha256": "63ee28d4ae282a006a1caf7a31d29e71fa3f9998e36f486a0848daa6c3c18bea",
+    "cases": {
+      "lists": 251,
+      "refinements": 123,
+      "reader": 491,
+      "context": 152,
+      "rotation": 57
+    },
+    "arm_cases": 1074,
+    "legacy_view_restores_only": [
+      {
+        "address": 1610783476,
+        "before": 3912060400,
+        "after": 3926073980,
+        "adapter": 1611605228
+      },
+      {
+        "address": 1610771064,
+        "before": 3912060920,
+        "after": 3926076972,
+        "adapter": 1611604784
+      },
+      {
+        "address": 1611581704,
+        "reason": "intentional same-slot reload covered by reading tests"
+      }
+    ]
+  }
+}

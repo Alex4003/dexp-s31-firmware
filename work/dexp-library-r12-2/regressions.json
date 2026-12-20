@@ -1,0 +1,520 @@
+{
+  "SYSTEM": {
+    "base_sha256": "62e24f019a60425709fa17a12d87be047df1302fa5e33161a329e17bbd2f4e70",
+    "cases": {
+      "lists": 251,
+      "refinements": 123,
+      "reader": 491,
+      "context": 152,
+      "rotation": 57
+    },
+    "arm_cases": 1074,
+    "legacy_view": {
+      "artifact_modified": false,
+      "restores": [
+        "old Options root",
+        "list footer/counter arguments",
+        "light/search/CSS/open/SID hooks",
+        "pre-R10.1 list-edge helper",
+        "game reserve",
+        "same-slot early return",
+        "native font-command entry and table/count",
+        "released Options data",
+        "CRC"
+      ],
+      "changed_byte_ranges": [
+        {
+          "address": "0x6002376c",
+          "size": 4
+        },
+        {
+          "address": "0x60026a84",
+          "size": 4
+        },
+        {
+          "address": "0x600271d0",
+          "size": 8
+        },
+        {
+          "address": "0x600271d9",
+          "size": 5
+        },
+        {
+          "address": "0x600271df",
+          "size": 10
+        },
+        {
+          "address": "0x600271ea",
+          "size": 10
+        },
+        {
+          "address": "0x600271f5",
+          "size": 3
+        },
+        {
+          "address": "0x600271fa",
+          "size": 4
+        },
+        {
+          "address": "0x600271ff",
+          "size": 10
+        },
+        {
+          "address": "0x6002720a",
+          "size": 6
+        },
+        {
+          "address": "0x60029b00",
+          "size": 4
+        },
+        {
+          "address": "0x6002a39c",
+          "size": 9
+        },
+        {
+          "address": "0x6002a3a6",
+          "size": 4
+        },
+        {
+          "address": "0x6002a3ab",
+          "size": 21
+        },
+        {
+          "address": "0x6002a3c1",
+          "size": 4
+        },
+        {
+          "address": "0x6002a3c6",
+          "size": 11
+        },
+        {
+          "address": "0x6002a3d2",
+          "size": 19
+        },
+        {
+          "address": "0x6002a3e6",
+          "size": 18
+        },
+        {
+          "address": "0x6002a3f9",
+          "size": 12
+        },
+        {
+          "address": "0x6002a406",
+          "size": 15
+        },
+        {
+          "address": "0x6002a416",
+          "size": 15
+        },
+        {
+          "address": "0x6002a426",
+          "size": 15
+        },
+        {
+          "address": "0x6002a436",
+          "size": 31
+        },
+        {
+          "address": "0x6002a456",
+          "size": 31
+        },
+        {
+          "address": "0x6002a476",
+          "size": 25
+        },
+        {
+          "address": "0x6002a490",
+          "size": 7
+        },
+        {
+          "address": "0x6002a498",
+          "size": 8
+        },
+        {
+          "address": "0x6004312c",
+          "size": 1
+        },
+        {
+          "address": "0x6004312e",
+          "size": 5
+        },
+        {
+          "address": "0x6004315c",
+          "size": 4
+        },
+        {
+          "address": "0x600434f8",
+          "size": 7
+        },
+        {
+          "address": "0x600799fc",
+          "size": 4
+        },
+        {
+          "address": "0x600c59a0",
+          "size": 4
+        },
+        {
+          "address": "0x600ec6d4",
+          "size": 4
+        },
+        {
+          "address": "0x600ec70c",
+          "size": 1
+        },
+        {
+          "address": "0x600ec70e",
+          "size": 2
+        },
+        {
+          "address": "0x600ec848",
+          "size": 1
+        },
+        {
+          "address": "0x600ec9b4",
+          "size": 3
+        },
+        {
+          "address": "0x600f0a18",
+          "size": 7
+        },
+        {
+          "address": "0x600f1d7c",
+          "size": 4
+        },
+        {
+          "address": "0x600f1d88",
+          "size": 3
+        },
+        {
+          "address": "0x600f4cfc",
+          "size": 1
+        },
+        {
+          "address": "0x600f4cfe",
+          "size": 2
+        },
+        {
+          "address": "0x600f4d08",
+          "size": 3
+        },
+        {
+          "address": "0x60103014",
+          "size": 7
+        },
+        {
+          "address": "0x60105fa0",
+          "size": 1
+        },
+        {
+          "address": "0x60105fa2",
+          "size": 5
+        },
+        {
+          "address": "0x601065e4",
+          "size": 27
+        },
+        {
+          "address": "0x60106600",
+          "size": 3
+        },
+        {
+          "address": "0x60106604",
+          "size": 20
+        },
+        {
+          "address": "0x60106619",
+          "size": 7
+        },
+        {
+          "address": "0x6010764c",
+          "size": 4
+        },
+        {
+          "address": "0x60107658",
+          "size": 3
+        },
+        {
+          "address": "0x60115008",
+          "size": 7
+        },
+        {
+          "address": "0x60141e98",
+          "size": 4
+        },
+        {
+          "address": "0x602040bc",
+          "size": 4
+        },
+        {
+          "address": "0x6041ef78",
+          "size": 8
+        }
+      ],
+      "new_behavior_verified_by": [
+        "test_render",
+        "test_reading",
+        "test_r10",
+        "test_r10_1"
+      ]
+    }
+  },
+  "SYSTEM00": {
+    "base_sha256": "1d571034376b09f6b951111cb606063c428d62271c9b5d4f221b5ddf0b921618",
+    "cases": {
+      "lists": 251,
+      "refinements": 123,
+      "reader": 491,
+      "context": 152,
+      "rotation": 57
+    },
+    "arm_cases": 1074,
+    "legacy_view": {
+      "artifact_modified": false,
+      "restores": [
+        "old Options root",
+        "list footer/counter arguments",
+        "light/search/CSS/open/SID hooks",
+        "pre-R10.1 list-edge helper",
+        "game reserve",
+        "same-slot early return",
+        "native font-command entry and table/count",
+        "released Options data",
+        "CRC"
+      ],
+      "changed_byte_ranges": [
+        {
+          "address": "0x60023760",
+          "size": 4
+        },
+        {
+          "address": "0x60026a78",
+          "size": 4
+        },
+        {
+          "address": "0x600271c4",
+          "size": 8
+        },
+        {
+          "address": "0x600271cd",
+          "size": 5
+        },
+        {
+          "address": "0x600271d3",
+          "size": 10
+        },
+        {
+          "address": "0x600271de",
+          "size": 10
+        },
+        {
+          "address": "0x600271e9",
+          "size": 3
+        },
+        {
+          "address": "0x600271ee",
+          "size": 4
+        },
+        {
+          "address": "0x600271f3",
+          "size": 10
+        },
+        {
+          "address": "0x600271fe",
+          "size": 6
+        },
+        {
+          "address": "0x60029af4",
+          "size": 4
+        },
+        {
+          "address": "0x6002a390",
+          "size": 9
+        },
+        {
+          "address": "0x6002a39a",
+          "size": 4
+        },
+        {
+          "address": "0x6002a39f",
+          "size": 26
+        },
+        {
+          "address": "0x6002a3ba",
+          "size": 11
+        },
+        {
+          "address": "0x6002a3c6",
+          "size": 19
+        },
+        {
+          "address": "0x6002a3da",
+          "size": 18
+        },
+        {
+          "address": "0x6002a3ed",
+          "size": 12
+        },
+        {
+          "address": "0x6002a3fa",
+          "size": 15
+        },
+        {
+          "address": "0x6002a40a",
+          "size": 15
+        },
+        {
+          "address": "0x6002a41a",
+          "size": 15
+        },
+        {
+          "address": "0x6002a42a",
+          "size": 31
+        },
+        {
+          "address": "0x6002a44a",
+          "size": 31
+        },
+        {
+          "address": "0x6002a46a",
+          "size": 25
+        },
+        {
+          "address": "0x6002a484",
+          "size": 7
+        },
+        {
+          "address": "0x6002a48c",
+          "size": 8
+        },
+        {
+          "address": "0x60043120",
+          "size": 1
+        },
+        {
+          "address": "0x60043122",
+          "size": 5
+        },
+        {
+          "address": "0x60043150",
+          "size": 4
+        },
+        {
+          "address": "0x600434ec",
+          "size": 7
+        },
+        {
+          "address": "0x600799e1",
+          "size": 3
+        },
+        {
+          "address": "0x600c5a48",
+          "size": 4
+        },
+        {
+          "address": "0x600ec8d0",
+          "size": 4
+        },
+        {
+          "address": "0x600ec908",
+          "size": 1
+        },
+        {
+          "address": "0x600ec90a",
+          "size": 2
+        },
+        {
+          "address": "0x600eca44",
+          "size": 1
+        },
+        {
+          "address": "0x600ecb08",
+          "size": 3
+        },
+        {
+          "address": "0x600f0c5c",
+          "size": 7
+        },
+        {
+          "address": "0x600f1fc0",
+          "size": 4
+        },
+        {
+          "address": "0x600f1fcc",
+          "size": 3
+        },
+        {
+          "address": "0x600f4f40",
+          "size": 1
+        },
+        {
+          "address": "0x600f4f42",
+          "size": 2
+        },
+        {
+          "address": "0x600f4f4c",
+          "size": 3
+        },
+        {
+          "address": "0x60103258",
+          "size": 7
+        },
+        {
+          "address": "0x601061e4",
+          "size": 1
+        },
+        {
+          "address": "0x601061e6",
+          "size": 5
+        },
+        {
+          "address": "0x60106828",
+          "size": 27
+        },
+        {
+          "address": "0x60106844",
+          "size": 3
+        },
+        {
+          "address": "0x60106848",
+          "size": 20
+        },
+        {
+          "address": "0x6010685d",
+          "size": 7
+        },
+        {
+          "address": "0x60107890",
+          "size": 4
+        },
+        {
+          "address": "0x6010789c",
+          "size": 3
+        },
+        {
+          "address": "0x6011524c",
+          "size": 7
+        },
+        {
+          "address": "0x601420dc",
+          "size": 4
+        },
+        {
+          "address": "0x60204300",
+          "size": 4
+        },
+        {
+          "address": "0x6041f3b8",
+          "size": 8
+        }
+      ],
+      "new_behavior_verified_by": [
+        "test_render",
+        "test_reading",
+        "test_r10",
+        "test_r10_1"
+      ]
+    }
+  }
+}

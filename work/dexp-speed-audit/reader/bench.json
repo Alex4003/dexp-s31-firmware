@@ -1,0 +1,142 @@
+{
+  "method": "Unicorn ARM926 executed basic block bytes / 4. Includes fetched conditional instructions, excludes timing, memory wait, actual book layout, rasterization, panel and GUI.",
+  "font": "pt-root-ui_regular.ttf",
+  "font_sha256": "8bb5aebbc860ae7a509d31e122b25f4f2cfb9c83580213fb725cbd4c53ac0742",
+  "text": "За рекой начиналась лесная тропа. Друзья свернули с дороги и пошли вдоль ручья. Вечерело, и только ветер шевелил листья на ветвях. «Уже 8 часов!» — напомнил Иван. ",
+  "files": {
+    "SYSTEM": {
+      "module_sha256": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+      "vtable": "0x60348fb8",
+      "function": "0x6020bf24",
+      "original_bytes_identical_to_r12_4": [
+        "0x6020adc8",
+        "0x6020c2d8"
+      ],
+      "trial_arm_bytes": 256,
+      "matched_output_pairs": 348,
+      "results": [
+        {
+          "size": 18,
+          "aa": true,
+          "glyphs": 136,
+          "mask_pixels": 12396,
+          "original_arm": 300994,
+          "trial_arm": 110242,
+          "ratio": 2.73
+        },
+        {
+          "size": 26,
+          "aa": true,
+          "glyphs": 136,
+          "mask_pixels": 25820,
+          "original_arm": 502486,
+          "trial_arm": 193265,
+          "ratio": 2.6
+        },
+        {
+          "size": 34,
+          "aa": true,
+          "glyphs": 136,
+          "mask_pixels": 44353,
+          "original_arm": 755913,
+          "trial_arm": 312375,
+          "ratio": 2.42
+        },
+        {
+          "size": 18,
+          "aa": false,
+          "glyphs": 136,
+          "mask_pixels": 12381,
+          "original_arm": 153546,
+          "trial_arm": 95734,
+          "ratio": 1.604
+        },
+        {
+          "size": 26,
+          "aa": false,
+          "glyphs": 136,
+          "mask_pixels": 25812,
+          "original_arm": 291232,
+          "trial_arm": 180260,
+          "ratio": 1.616
+        },
+        {
+          "size": 34,
+          "aa": false,
+          "glyphs": 136,
+          "mask_pixels": 44353,
+          "original_arm": 460288,
+          "trial_arm": 277485,
+          "ratio": 1.659
+        }
+      ]
+    },
+    "SYSTEM00": {
+      "module_sha256": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b",
+      "vtable": "0x60349200",
+      "function": "0x6020c168",
+      "original_bytes_identical_to_r12_4": [
+        "0x6020b00c",
+        "0x6020c51c"
+      ],
+      "trial_arm_bytes": 256,
+      "matched_output_pairs": 348,
+      "results": [
+        {
+          "size": 18,
+          "aa": true,
+          "glyphs": 136,
+          "mask_pixels": 12396,
+          "original_arm": 300994,
+          "trial_arm": 110242,
+          "ratio": 2.73
+        },
+        {
+          "size": 26,
+          "aa": true,
+          "glyphs": 136,
+          "mask_pixels": 25820,
+          "original_arm": 502486,
+          "trial_arm": 193265,
+          "ratio": 2.6
+        },
+        {
+          "size": 34,
+          "aa": true,
+          "glyphs": 136,
+          "mask_pixels": 44353,
+          "original_arm": 755913,
+          "trial_arm": 312375,
+          "ratio": 2.42
+        },
+        {
+          "size": 18,
+          "aa": false,
+          "glyphs": 136,
+          "mask_pixels": 12381,
+          "original_arm": 153546,
+          "trial_arm": 95734,
+          "ratio": 1.604
+        },
+        {
+          "size": 26,
+          "aa": false,
+          "glyphs": 136,
+          "mask_pixels": 25812,
+          "original_arm": 291232,
+          "trial_arm": 180260,
+          "ratio": 1.616
+        },
+        {
+          "size": 34,
+          "aa": false,
+          "glyphs": 136,
+          "mask_pixels": 44353,
+          "original_arm": 460288,
+          "trial_arm": 277485,
+          "ratio": 1.659
+        }
+      ]
+    }
+  }
+}

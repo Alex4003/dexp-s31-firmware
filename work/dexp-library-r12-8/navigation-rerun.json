@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "inputs": {
+    "SYSTEM.rkw": "bb97cd6dafca0e5a6deac9d10ec147b050436820212195f9e87c7e02285c85d0",
+    "SYSTEM-SLEEP.BIN": "dce8952da09c39d58dbadd6f763b738933fb94379ba7de8d14cddb205151cf05",
+    "SYSTEM.json": "b651777fa863baa2a205c030fa7c7f48f9ffb61ce532963c492611726665095e",
+    "SYSTEM00.rkw": "b408c443f57542b78adc87fc82459a0cccd76ecf1f1cf450e45c53d0151fd272",
+    "SYSTEM00-SLEEP.BIN": "1aed1fe44696f905a8c1aa685497e397bec0e095fe7f01e7db95df7a8144ca2d",
+    "SYSTEM00.json": "c6ae7ddad12dca394127665ecd60a6459b06d10bed119e9dedc85264c02e0ad1"
+  },
+  "methods": 14,
+  "source": "62ea6888803df26ef2a5444c5bcfb417f34fd44fd8abd1164b08d639a1999c8b",
+  "runner": "13eb87bdf4b4e3a92c5e3388ee113d459aa367b5e254f0e516841e83cc78ab11",
+  "log": "560ad58f9bf9286ec74fc2afe1d0b21b19496d314b5d9e328adc057e82053d9a"
+}

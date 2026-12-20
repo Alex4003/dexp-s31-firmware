@@ -1,0 +1,366 @@
+{
+  "physical_board_tested": false,
+  "modules": {
+    "R11/SYSTEM": {
+      "sha256": "09c3424ef955f4f029a1bc6401cedd65bc5159de85c17c03b1a872e99bb662f3",
+      "BackLightSet": "0x600492e4",
+      "PMUStopAPP": "0x6005f650",
+      "PMUStartAPP": "0x6005f784",
+      "PMUSetARMFreq": "0x6005eeb0",
+      "ARMFreq": "0x60359ca0",
+      "SCU_STOP": "0x60055e9c",
+      "all_cases_match": true
+    },
+    "R11/SYSTEM00": {
+      "sha256": "9f6b7b8ed87d3ab1b9bf6601507dad141ad2a7b961b82b0231c61274e110c498",
+      "BackLightSet": "0x600492d4",
+      "PMUStopAPP": "0x6005f634",
+      "PMUStartAPP": "0x6005f768",
+      "PMUSetARMFreq": "0x6005ee94",
+      "ARMFreq": "0x60359ef8",
+      "SCU_STOP": "0x60055e80",
+      "all_cases_match": true
+    },
+    "R11.1/SYSTEM": {
+      "sha256": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+      "BackLightSet": "0x600492e4",
+      "PMUStopAPP": "0x6005f650",
+      "PMUStartAPP": "0x6005f784",
+      "PMUSetARMFreq": "0x6005eeb0",
+      "ARMFreq": "0x60359ca0",
+      "SCU_STOP": "0x60055e9c",
+      "all_cases_match": true
+    },
+    "R11.1/SYSTEM00": {
+      "sha256": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3",
+      "BackLightSet": "0x600492d4",
+      "PMUStopAPP": "0x6005f634",
+      "PMUStartAPP": "0x6005f768",
+      "PMUSetARMFreq": "0x6005ee94",
+      "ARMFreq": "0x60359ef8",
+      "SCU_STOP": "0x60055e80",
+      "all_cases_match": true
+    },
+    "R12.4/SYSTEM": {
+      "sha256": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+      "BackLightSet": "0x600492e4",
+      "PMUStopAPP": "0x6005f650",
+      "PMUStartAPP": "0x6005f784",
+      "PMUSetARMFreq": "0x6005eeb0",
+      "ARMFreq": "0x60359ca0",
+      "SCU_STOP": "0x60055e9c",
+      "all_cases_match": true
+    },
+    "R12.4/SYSTEM00": {
+      "sha256": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46",
+      "BackLightSet": "0x600492d4",
+      "PMUStopAPP": "0x6005f634",
+      "PMUStartAPP": "0x6005f768",
+      "PMUSetARMFreq": "0x6005ee94",
+      "ARMFreq": "0x60359ef8",
+      "SCU_STOP": "0x60055e80",
+      "all_cases_match": true
+    }
+  },
+  "inputs": "Synthetic PMU requests at 450 MHz, sleep window open, light and audio off, USB absent, config BLmode=0",
+  "fixtures": "I2C transport, OS locks, allocator, USB presence, peripheral I/O and clock callbacks, PLL-ready MMIO, STOP boundary",
+  "scope": "Native timer registration, BackLightSet, PMU masks, ARM frequency decision and cached frequency. No real current or time measurements.",
+  "cases_identical_on_all_modules": [
+    {
+      "other_pmu_id": null,
+      "initial_ARM": 450,
+      "trace": [
+        [
+          "PMUStopAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          0
+        ],
+        [
+          "switch_ARM",
+          24
+        ],
+        [
+          "frequency_guard",
+          24
+        ],
+        [
+          "SCU_STOP_requested",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ]
+      ],
+      "stop_requested": true,
+      "timer_enabled_on_return": true
+    },
+    {
+      "other_pmu_id": 2,
+      "initial_ARM": 450,
+      "trace": [
+        [
+          "PMUStopAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          426
+        ],
+        [
+          "frequency_guard",
+          450
+        ]
+      ],
+      "stop_requested": false,
+      "timer_enabled_on_return": false,
+      "late_release": {
+        "trace": [
+          [
+            "PMUStopAPP",
+            2
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ]
+        ],
+        "ARM": 24,
+        "timer_enabled_after_reset_tick": false
+      },
+      "after_explicit_enable_all": [
+        [
+          "frequency_guard",
+          24
+        ],
+        [
+          "SCU_STOP_requested",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ]
+      ]
+    },
+    {
+      "other_pmu_id": 5,
+      "initial_ARM": 450,
+      "trace": [
+        [
+          "PMUStopAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          36
+        ],
+        [
+          "frequency_guard",
+          450
+        ]
+      ],
+      "stop_requested": false,
+      "timer_enabled_on_return": false,
+      "late_release": {
+        "trace": [
+          [
+            "PMUStopAPP",
+            5
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ]
+        ],
+        "ARM": 24,
+        "timer_enabled_after_reset_tick": false
+      },
+      "after_explicit_enable_all": [
+        [
+          "frequency_guard",
+          24
+        ],
+        [
+          "SCU_STOP_requested",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ]
+      ]
+    },
+    {
+      "other_pmu_id": 6,
+      "initial_ARM": 450,
+      "trace": [
+        [
+          "PMUStopAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          6
+        ],
+        [
+          "switch_ARM",
+          24
+        ],
+        [
+          "frequency_guard",
+          24
+        ],
+        [
+          "SCU_STOP_requested",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          30
+        ]
+      ],
+      "stop_requested": true,
+      "timer_enabled_on_return": true
+    },
+    {
+      "other_pmu_id": 36,
+      "initial_ARM": 450,
+      "trace": [
+        [
+          "PMUStopAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          426
+        ],
+        [
+          "frequency_guard",
+          450
+        ]
+      ],
+      "stop_requested": false,
+      "timer_enabled_on_return": false,
+      "late_release": {
+        "trace": [
+          [
+            "PMUStopAPP",
+            36
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ]
+        ],
+        "ARM": 24,
+        "timer_enabled_after_reset_tick": false
+      },
+      "after_explicit_enable_all": [
+        [
+          "frequency_guard",
+          24
+        ],
+        [
+          "SCU_STOP_requested",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ]
+      ]
+    },
+    {
+      "other_pmu_id": 39,
+      "initial_ARM": 450,
+      "trace": [
+        [
+          "PMUStopAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          273
+        ],
+        [
+          "frequency_guard",
+          450
+        ]
+      ],
+      "stop_requested": false,
+      "timer_enabled_on_return": false,
+      "late_release": {
+        "trace": [
+          [
+            "PMUStopAPP",
+            39
+          ],
+          [
+            "raw_frequency_request",
+            0
+          ],
+          [
+            "switch_ARM",
+            24
+          ]
+        ],
+        "ARM": 24,
+        "timer_enabled_after_reset_tick": false
+      },
+      "after_explicit_enable_all": [
+        [
+          "frequency_guard",
+          24
+        ],
+        [
+          "SCU_STOP_requested",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ]
+      ]
+    }
+  ]
+}

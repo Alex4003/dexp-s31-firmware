@@ -1,0 +1,14 @@
+{
+  "methods": 4,
+  "cpu": "ARM926EJ-S",
+  "native_dialog_create_and_fill": true,
+  "raster_and_font_fixtures": true,
+  "four_orientations": true,
+  "no_io_during_paint": true,
+  "power_logic_unchanged": true,
+  "physical_device_tested": false,
+  "files": {
+    "SYSTEM": "e652ebaf2215363ecc90d8ea47ed89bd3e0d49a5111504bb97021d0cc5882a34",
+    "SYSTEM00": "63ee28d4ae282a006a1caf7a31d29e71fa3f9998e36f486a0848daa6c3c18bea"
+  }
+}

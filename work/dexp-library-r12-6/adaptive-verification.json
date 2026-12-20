@@ -1,0 +1,2518 @@
+{
+  "passed": true,
+  "methods": 5,
+  "files": {
+    "SYSTEM": "5f7c35d50706906b6cd73095d35f47bf9a71912be9dfe91410bcc1004d182ae0",
+    "SYSTEM00": "b94a166b2764659dec6f1db8f357ccb9a7148cc44c52fa883f727f071608cecc"
+  },
+  "hardware_tested": false,
+  "scope": "ARM926 Unicorn. Display, PLL status, RTC and WFI boundaries simulated.",
+  "reference_sha256": {
+    "results.json": "b60330c1278fb6f9389a40a305d6a8db8999e1519966c697508fc0336e588d2e",
+    "transitions.json": "603c07f4c6d40dc75b16cea3750fd9a076ac73c592e9e6205b801da686b517c6"
+  },
+  "observations": {
+    "SYSTEM": {
+      "changed_bytes": 1052,
+      "relocated_helper_sha256": {
+        "0x600213a8": "b22499169a5307c6d0aab0d963f5ee020b9fcca9aab12507edc124c11fcd8f1b",
+        "0x600214c0": "2f71ea55c380ddddb0031aa32e42e8e00e530d96c8a23e23429c9a0607a08804",
+        "0x6001fe4c": "f19156a9b148009334687e257ef1171a644a34ab09006b394f2abfa7e0e9ca08",
+        "0x600214d8": "4259a7bca73b8640a3264f8b7ef20d157cbf6e85d1528b7b851c3ccc2c7f4282"
+      },
+      "sites": {
+        "loaded_sha256": "5f7c35d50706906b6cd73095d35f47bf9a71912be9dfe91410bcc1004d182ae0",
+        "key_site": "0x60080584",
+        "dsp_site": "0x6005f63c",
+        "idle_site": "0x60049370"
+      },
+      "matching_groups": [
+        "frames",
+        "summary",
+        "no_irq",
+        "mode_tests",
+        "late_busy_41",
+        "busy",
+        "veto",
+        "memory",
+        "other_pmu",
+        "controls",
+        "series",
+        "cycles",
+        "wallpaper"
+      ],
+      "frames": {
+        "menu_after_stop": {
+          "positions": {
+            "24": 3678,
+            "450": 72548
+          },
+          "index_24": 7547.227,
+          "dsp": 550,
+          "arm": 450,
+          "epd_spins": {
+            "scaled": 33601,
+            "raw": 1251
+          },
+          "dsp_after": 550,
+          "wfi": 24
+        },
+        "menu_repeat": {
+          "positions": {
+            "450": 3096
+          },
+          "index_24": 165.12,
+          "dsp": 550,
+          "arm": 450,
+          "epd_spins": {},
+          "dsp_after": 550,
+          "wfi": 24
+        },
+        "next_after_stop": {
+          "positions": {
+            "24": 3678,
+            "450": 75401
+          },
+          "index_24": 7699.387,
+          "dsp": 550,
+          "arm": 450,
+          "epd_spins": {
+            "scaled": 33601,
+            "raw": 1251
+          },
+          "dsp_after": 550,
+          "wfi": 24
+        },
+        "next_repeat": {
+          "positions": {
+            "450": 5967
+          },
+          "index_24": 318.24,
+          "dsp": 550,
+          "arm": 450,
+          "epd_spins": {},
+          "dsp_after": 550,
+          "wfi": 24
+        },
+        "previous_after_stop": {
+          "positions": {
+            "24": 3681,
+            "450": 75424
+          },
+          "index_24": 7703.613,
+          "dsp": 550,
+          "arm": 450,
+          "epd_spins": {
+            "scaled": 33601,
+            "raw": 1251
+          },
+          "dsp_after": 550,
+          "wfi": 24
+        },
+        "previous_repeat": {
+          "positions": {
+            "450": 5993
+          },
+          "index_24": 319.627,
+          "dsp": 550,
+          "arm": 450,
+          "epd_spins": {},
+          "dsp_after": 550,
+          "wfi": 24
+        }
+      },
+      "late_mode": [
+        {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "mode": "0x1001000",
+          "idle": 1,
+          "tag": 2,
+          "stops": 0,
+          "locks": 0
+        },
+        {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "mode": "0x1001000",
+          "idle": 1,
+          "tag": 0,
+          "stops": 1,
+          "locks": 0
+        },
+        {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "mode": "0x1001000",
+          "idle": 1,
+          "tag": 0,
+          "stops": 1,
+          "locks": 0
+        },
+        {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "mode": "0x100010",
+          "idle": 1,
+          "tag": 0,
+          "stops": 2,
+          "locks": 0
+        },
+        {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "mode": "0x10001010",
+          "idle": 1,
+          "tag": 0,
+          "stops": 3,
+          "locks": 0
+        }
+      ],
+      "tested_vetoes": [
+        "light",
+        "usb",
+        "audio",
+        "low_power",
+        "shutdown",
+        "special"
+      ],
+      "busy_owners": [
+        "2",
+        "6",
+        "32",
+        "33",
+        "39",
+        "41",
+        "43"
+      ],
+      "controls": [
+        "disabled_timer",
+        "other_period",
+        "low_power",
+        "shutdown",
+        "suspend",
+        "wallpaper",
+        "other_mask",
+        "special_mode",
+        "repeat",
+        "up",
+        "long_release",
+        "power",
+        "already_fast",
+        "absent_bit1"
+      ],
+      "cycles": {
+        "pairs": 12,
+        "boosts": 12,
+        "stops": 12,
+        "wfi_mask": "0x2"
+      },
+      "series": [
+        {
+          "pairs": 12,
+          "fixes": 12,
+          "stops": 12,
+          "with_screen": false,
+          "pwm0_before": [
+            66,
+            66,
+            9
+          ],
+          "pwm0_after": [
+            66,
+            66,
+            9
+          ],
+          "last": {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "mode": "0x10010",
+            "idle": 1,
+            "tag": 0,
+            "stops": 1,
+            "locks": 0
+          }
+        },
+        {
+          "pairs": 12,
+          "fixes": 12,
+          "stops": 12,
+          "with_screen": true,
+          "pwm0_before": [
+            66,
+            66,
+            9
+          ],
+          "pwm0_after": [
+            66,
+            66,
+            9
+          ],
+          "last": {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "mode": "0x0",
+            "idle": 1,
+            "tag": 0,
+            "stops": 1,
+            "locks": 0
+          }
+        }
+      ],
+      "wallpaper": {
+        "button": {
+          "normal": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "min",
+                300
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": false,
+            "retry": false
+          },
+          "shutdown_1h": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "min",
+                60
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": true,
+            "retry": false
+          },
+          "battery_560": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "sec",
+                28
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": false,
+            "retry": false
+          },
+          "display_veto": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStartAPP",
+                41
+              ],
+              [
+                "raw_frequency_request",
+                474
+              ],
+              [
+                "DSP_request",
+                550
+              ],
+              [
+                "PMUStopAPP",
+                41
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                550
+              ],
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "min",
+                300
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": false,
+            "retry": true
+          }
+        },
+        "auto": {
+          "normal": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "min",
+                300
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": false,
+            "retry": false
+          },
+          "shutdown_1h": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "min",
+                60
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": true,
+            "retry": false
+          },
+          "battery_560": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "sec",
+                28
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": false,
+            "retry": false
+          },
+          "display_veto": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStartAPP",
+                41
+              ],
+              [
+                "raw_frequency_request",
+                474
+              ],
+              [
+                "DSP_request",
+                550
+              ],
+              [
+                "PMUStopAPP",
+                41
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                550
+              ],
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "min",
+                300
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": false,
+            "retry": true
+          }
+        }
+      },
+      "transitions": {
+        "boot_irq": {
+          "command": {
+            "step": "signal",
+            "ARM": 450,
+            "DSP": 400,
+            "app41": true,
+            "command": "0x60",
+            "flags": [
+              1,
+              1622352704
+            ]
+          },
+          "timer_calls": 12,
+          "end": {
+            "step": "end",
+            "ARM": 450,
+            "DSP": 24,
+            "app41": false,
+            "busy": 0,
+            "gate4": 1
+          },
+          "mask": "0x6"
+        },
+        "boot_no_irq": {
+          "command": {
+            "step": "signal",
+            "ARM": 450,
+            "DSP": 400,
+            "app41": true,
+            "command": "0x60",
+            "flags": [
+              1,
+              1622352704
+            ]
+          },
+          "timer_calls": 82,
+          "end": {
+            "step": "end",
+            "ARM": 450,
+            "DSP": 400,
+            "app41": true,
+            "busy": 1,
+            "gate4": 0
+          },
+          "mask": "0x20000000006"
+        },
+        "late_irq": {
+          "routed": [
+            [
+              32,
+              450
+            ]
+          ],
+          "signal": {
+            "step": "signal",
+            "ARM": 450,
+            "DSP": 550,
+            "app41": true,
+            "command": "0xa0",
+            "flags": [
+              1,
+              1
+            ]
+          },
+          "timer_calls": 12,
+          "before_idle": {
+            "arm": 450,
+            "dsp": 550,
+            "mask": "0x2000000002",
+            "pll1": "0x18b1120",
+            "ctrl": "0x115",
+            "power": "0x0",
+            "reset": "0x10",
+            "gates": [
+              "0xfcf83424",
+              "0x8000001",
+              "0x20"
+            ]
+          },
+          "after_idle": {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "pll1": "0x1d70c80",
+            "ctrl": "0x111",
+            "power": "0x0",
+            "reset": "0x10",
+            "gates": [
+              "0xfcf83424",
+              "0x8000001",
+              "0x20"
+            ]
+          },
+          "idle_enabled": 1,
+          "ops": [
+            [
+              "raw_frequency_request",
+              24
+            ],
+            [
+              "switch_ARM",
+              24
+            ],
+            [
+              "DSP_request",
+              24
+            ],
+            [
+              "frequency_guard",
+              24
+            ],
+            [
+              "SCU_STOP_requested",
+              24
+            ]
+          ],
+          "wfi": [
+            {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            }
+          ]
+        },
+        "late_no_irq": {
+          "routed": [
+            [
+              32,
+              450
+            ]
+          ],
+          "signal": {
+            "step": "signal",
+            "ARM": 450,
+            "DSP": 550,
+            "app41": true,
+            "command": "0xa0",
+            "flags": [
+              1,
+              1
+            ]
+          },
+          "timer_calls": 82,
+          "before_idle": {
+            "arm": 450,
+            "dsp": 550,
+            "mask": "0x2000000002",
+            "pll1": "0x18b1120",
+            "ctrl": "0x115",
+            "power": "0x0",
+            "reset": "0x10",
+            "gates": [
+              "0xfcf83424",
+              "0x8000001",
+              "0x20"
+            ]
+          },
+          "after_idle": {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "pll1": "0x1d70c80",
+            "ctrl": "0x111",
+            "power": "0x0",
+            "reset": "0x10",
+            "gates": [
+              "0xfcf83424",
+              "0x8000001",
+              "0x20"
+            ]
+          },
+          "idle_enabled": 1,
+          "ops": [
+            [
+              "raw_frequency_request",
+              24
+            ],
+            [
+              "switch_ARM",
+              24
+            ],
+            [
+              "DSP_request",
+              24
+            ],
+            [
+              "frequency_guard",
+              24
+            ],
+            [
+              "SCU_STOP_requested",
+              24
+            ]
+          ],
+          "wfi": [
+            {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "SYSTEM00": {
+      "changed_bytes": 1052,
+      "relocated_helper_sha256": {
+        "0x600213a8": "7ec1b12837baac824c81c20538db6596d77cfd9b89401c950fa6e4961612bbe4",
+        "0x600214c0": "5b74436536082bc4c4b1af9bacface3c1a8b096adf5095d09a11b4dbe7b59295",
+        "0x6001fe4c": "9af522cd1b04d1cfd95c3f891fa894bbc38627a750917861dbd109f777e5f4c7",
+        "0x600214d8": "03d138529ebe7377ede42b16419936ef0caf2919731e213e636b66793116501a"
+      },
+      "sites": {
+        "loaded_sha256": "b94a166b2764659dec6f1db8f357ccb9a7148cc44c52fa883f727f071608cecc",
+        "key_site": "0x60080718",
+        "dsp_site": "0x6005f620",
+        "idle_site": "0x60049360"
+      },
+      "matching_groups": [
+        "frames",
+        "summary",
+        "no_irq",
+        "mode_tests",
+        "late_busy_41",
+        "busy",
+        "veto",
+        "memory",
+        "other_pmu",
+        "controls",
+        "series",
+        "cycles",
+        "wallpaper"
+      ],
+      "frames": {
+        "menu_after_stop": {
+          "positions": {
+            "24": 3687,
+            "450": 72557
+          },
+          "index_24": 7556.707,
+          "dsp": 550,
+          "arm": 450,
+          "epd_spins": {
+            "scaled": 33601,
+            "raw": 1251
+          },
+          "dsp_after": 550,
+          "wfi": 24
+        },
+        "menu_repeat": {
+          "positions": {
+            "450": 3114
+          },
+          "index_24": 166.08,
+          "dsp": 550,
+          "arm": 450,
+          "epd_spins": {},
+          "dsp_after": 550,
+          "wfi": 24
+        },
+        "next_after_stop": {
+          "positions": {
+            "24": 3687,
+            "450": 75410
+          },
+          "index_24": 7708.867,
+          "dsp": 550,
+          "arm": 450,
+          "epd_spins": {
+            "scaled": 33601,
+            "raw": 1251
+          },
+          "dsp_after": 550,
+          "wfi": 24
+        },
+        "next_repeat": {
+          "positions": {
+            "450": 5985
+          },
+          "index_24": 319.2,
+          "dsp": 550,
+          "arm": 450,
+          "epd_spins": {},
+          "dsp_after": 550,
+          "wfi": 24
+        },
+        "previous_after_stop": {
+          "positions": {
+            "24": 3690,
+            "450": 75433
+          },
+          "index_24": 7713.093,
+          "dsp": 550,
+          "arm": 450,
+          "epd_spins": {
+            "scaled": 33601,
+            "raw": 1251
+          },
+          "dsp_after": 550,
+          "wfi": 24
+        },
+        "previous_repeat": {
+          "positions": {
+            "450": 6011
+          },
+          "index_24": 320.587,
+          "dsp": 550,
+          "arm": 450,
+          "epd_spins": {},
+          "dsp_after": 550,
+          "wfi": 24
+        }
+      },
+      "late_mode": [
+        {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "mode": "0x1001000",
+          "idle": 1,
+          "tag": 2,
+          "stops": 0,
+          "locks": 0
+        },
+        {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "mode": "0x1001000",
+          "idle": 1,
+          "tag": 0,
+          "stops": 1,
+          "locks": 0
+        },
+        {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "mode": "0x1001000",
+          "idle": 1,
+          "tag": 0,
+          "stops": 1,
+          "locks": 0
+        },
+        {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "mode": "0x100010",
+          "idle": 1,
+          "tag": 0,
+          "stops": 2,
+          "locks": 0
+        },
+        {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "mode": "0x10001010",
+          "idle": 1,
+          "tag": 0,
+          "stops": 3,
+          "locks": 0
+        }
+      ],
+      "tested_vetoes": [
+        "light",
+        "usb",
+        "audio",
+        "low_power",
+        "shutdown",
+        "special"
+      ],
+      "busy_owners": [
+        "2",
+        "6",
+        "32",
+        "33",
+        "39",
+        "41",
+        "43"
+      ],
+      "controls": [
+        "disabled_timer",
+        "other_period",
+        "low_power",
+        "shutdown",
+        "suspend",
+        "wallpaper",
+        "other_mask",
+        "special_mode",
+        "repeat",
+        "up",
+        "long_release",
+        "power",
+        "already_fast",
+        "absent_bit1"
+      ],
+      "cycles": {
+        "pairs": 12,
+        "boosts": 12,
+        "stops": 12,
+        "wfi_mask": "0x2"
+      },
+      "series": [
+        {
+          "pairs": 12,
+          "fixes": 12,
+          "stops": 12,
+          "with_screen": false,
+          "pwm0_before": [
+            66,
+            66,
+            9
+          ],
+          "pwm0_after": [
+            66,
+            66,
+            9
+          ],
+          "last": {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "mode": "0x10010",
+            "idle": 1,
+            "tag": 0,
+            "stops": 1,
+            "locks": 0
+          }
+        },
+        {
+          "pairs": 12,
+          "fixes": 12,
+          "stops": 12,
+          "with_screen": true,
+          "pwm0_before": [
+            66,
+            66,
+            9
+          ],
+          "pwm0_after": [
+            66,
+            66,
+            9
+          ],
+          "last": {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "mode": "0x0",
+            "idle": 1,
+            "tag": 0,
+            "stops": 1,
+            "locks": 0
+          }
+        }
+      ],
+      "wallpaper": {
+        "button": {
+          "normal": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "min",
+                300
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": false,
+            "retry": false
+          },
+          "shutdown_1h": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "min",
+                60
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": true,
+            "retry": false
+          },
+          "battery_560": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "sec",
+                28
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": false,
+            "retry": false
+          },
+          "display_veto": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStartAPP",
+                41
+              ],
+              [
+                "raw_frequency_request",
+                474
+              ],
+              [
+                "DSP_request",
+                550
+              ],
+              [
+                "PMUStopAPP",
+                41
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                550
+              ],
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "min",
+                300
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": false,
+            "retry": true
+          }
+        },
+        "auto": {
+          "normal": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "min",
+                300
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": false,
+            "retry": false
+          },
+          "shutdown_1h": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "min",
+                60
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": true,
+            "retry": false
+          },
+          "battery_560": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "sec",
+                28
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": false,
+            "retry": false
+          },
+          "display_veto": {
+            "before": {
+              "arm": 450,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x115",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "wake": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x111",
+              "power": "0x0",
+              "reset": "0x10",
+              "gates": [
+                "0xfcf83424",
+                "0x1",
+                "0x20"
+              ]
+            },
+            "ops": [
+              [
+                "PMUStartAPP",
+                41
+              ],
+              [
+                "raw_frequency_request",
+                474
+              ],
+              [
+                "DSP_request",
+                550
+              ],
+              [
+                "PMUStopAPP",
+                41
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                550
+              ],
+              [
+                "PMUStopAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "switch_ARM",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ],
+              [
+                "frequency_guard",
+                24
+              ],
+              [
+                "SCU_STOP_requested",
+                24
+              ],
+              [
+                "PMUStartAPP",
+                37
+              ],
+              [
+                "raw_frequency_request",
+                24
+              ],
+              [
+                "DSP_request",
+                24
+              ]
+            ],
+            "rtc": [
+              [
+                "min",
+                300
+              ]
+            ],
+            "wfi": {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            },
+            "shutdown": false,
+            "retry": true
+          }
+        }
+      },
+      "transitions": {
+        "boot_irq": {
+          "command": {
+            "step": "signal",
+            "ARM": 450,
+            "DSP": 400,
+            "app41": true,
+            "command": "0x60",
+            "flags": [
+              1,
+              1622352704
+            ]
+          },
+          "timer_calls": 12,
+          "end": {
+            "step": "end",
+            "ARM": 450,
+            "DSP": 24,
+            "app41": false,
+            "busy": 0,
+            "gate4": 1
+          },
+          "mask": "0x6"
+        },
+        "boot_no_irq": {
+          "command": {
+            "step": "signal",
+            "ARM": 450,
+            "DSP": 400,
+            "app41": true,
+            "command": "0x60",
+            "flags": [
+              1,
+              1622352704
+            ]
+          },
+          "timer_calls": 82,
+          "end": {
+            "step": "end",
+            "ARM": 450,
+            "DSP": 400,
+            "app41": true,
+            "busy": 1,
+            "gate4": 0
+          },
+          "mask": "0x20000000006"
+        },
+        "late_irq": {
+          "routed": [
+            [
+              32,
+              450
+            ]
+          ],
+          "signal": {
+            "step": "signal",
+            "ARM": 450,
+            "DSP": 550,
+            "app41": true,
+            "command": "0xa0",
+            "flags": [
+              1,
+              1
+            ]
+          },
+          "timer_calls": 12,
+          "before_idle": {
+            "arm": 450,
+            "dsp": 550,
+            "mask": "0x2000000002",
+            "pll1": "0x18b1120",
+            "ctrl": "0x115",
+            "power": "0x0",
+            "reset": "0x10",
+            "gates": [
+              "0xfcf83424",
+              "0x8000001",
+              "0x20"
+            ]
+          },
+          "after_idle": {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "pll1": "0x1d70c80",
+            "ctrl": "0x111",
+            "power": "0x0",
+            "reset": "0x10",
+            "gates": [
+              "0xfcf83424",
+              "0x8000001",
+              "0x20"
+            ]
+          },
+          "idle_enabled": 1,
+          "ops": [
+            [
+              "raw_frequency_request",
+              24
+            ],
+            [
+              "switch_ARM",
+              24
+            ],
+            [
+              "DSP_request",
+              24
+            ],
+            [
+              "frequency_guard",
+              24
+            ],
+            [
+              "SCU_STOP_requested",
+              24
+            ]
+          ],
+          "wfi": [
+            {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            }
+          ]
+        },
+        "late_no_irq": {
+          "routed": [
+            [
+              32,
+              450
+            ]
+          ],
+          "signal": {
+            "step": "signal",
+            "ARM": 450,
+            "DSP": 550,
+            "app41": true,
+            "command": "0xa0",
+            "flags": [
+              1,
+              1
+            ]
+          },
+          "timer_calls": 82,
+          "before_idle": {
+            "arm": 450,
+            "dsp": 550,
+            "mask": "0x2000000002",
+            "pll1": "0x18b1120",
+            "ctrl": "0x115",
+            "power": "0x0",
+            "reset": "0x10",
+            "gates": [
+              "0xfcf83424",
+              "0x8000001",
+              "0x20"
+            ]
+          },
+          "after_idle": {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "pll1": "0x1d70c80",
+            "ctrl": "0x111",
+            "power": "0x0",
+            "reset": "0x10",
+            "gates": [
+              "0xfcf83424",
+              "0x8000001",
+              "0x20"
+            ]
+          },
+          "idle_enabled": 1,
+          "ops": [
+            [
+              "raw_frequency_request",
+              24
+            ],
+            [
+              "switch_ARM",
+              24
+            ],
+            [
+              "DSP_request",
+              24
+            ],
+            [
+              "frequency_guard",
+              24
+            ],
+            [
+              "SCU_STOP_requested",
+              24
+            ]
+          ],
+          "wfi": [
+            {
+              "arm": 24,
+              "dsp": 24,
+              "mask": "0x2000000002",
+              "pll1": "0x1d70c80",
+              "ctrl": "0x11",
+              "power": "0x84",
+              "reset": "0x10",
+              "gates": [
+                "0xfffcbefe",
+                "0xffff8001",
+                "0x24"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

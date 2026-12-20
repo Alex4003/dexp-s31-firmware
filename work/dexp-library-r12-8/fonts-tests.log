@@ -1,0 +1,14 @@
+test_bad_saved_font_falls_back_without_initializing_custom (test_fonts.FontTests.test_bad_saved_font_falls_back_without_initializing_custom) ... ok
+test_default_commit_failure_keeps_active_font (test_fonts.FontTests.test_default_commit_failure_keeps_active_font) ... ok
+test_first_main_action_loads_once_and_preserves_args (test_fonts.FontTests.test_first_main_action_loads_once_and_preserves_args) ... ok
+test_groups_and_ttf_filter_paint_no_font_init (test_fonts.FontTests.test_groups_and_ttf_filter_paint_no_font_init) ... ok
+test_missing_corrupt_module_preserves_main_boot (test_fonts.FontTests.test_missing_corrupt_module_preserves_main_boot) ... ok
+test_native_init_boot_stock_no_filesystem_config (test_fonts.FontTests.test_native_init_boot_stock_no_filesystem_config) ... ok
+test_native_parse_failure_and_commit_failure_restore_previous (test_fonts.FontTests.test_native_parse_failure_and_commit_failure_restore_previous) ... ok
+test_valid_selection_then_pressstart_reset_independent_records (test_fonts.FontTests.test_valid_selection_then_pressstart_reset_independent_records) ... ok
+test_validator_bounds_glyphs_ascii_path_context_and_globals (test_fonts.FontTests.test_validator_bounds_glyphs_ascii_path_context_and_globals) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 103.811s
+
+OK

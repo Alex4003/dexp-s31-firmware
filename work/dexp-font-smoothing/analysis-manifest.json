@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-08",
+  "source_images_verified_unchanged": {
+    "r10": "5ec0d16d229241eb94c4cd13ebbd5e6170cb28caa77c539d2e9f18f605bff2ad",
+    "r10-1-v2": "1e3d49eedf387285042b9f99a222712f3e5db05e2110233caaa54036385a39c0"
+  },
+  "files": {
+    "2026-12-08_reverse-dexp-font-smoothing-report.md": "05a839d24694d1917571792b17d58d5bcbb940807bde1dd42ad47bf26eac4689",
+    "E-imports.md": "e122b6555ff693aad507609e51a84a6939a041326c6fb8c2c85272bc19f6f9af",
+    "inspect_smoothing.py": "05dfc600319dbddc9626ab1fbfb7fefa519c73bf9f680943f1526d172b310de2",
+    "render-tests.log": "f3593aedbc5f62bcbce99a416eb39053d7a2fbc0bcd96b4b282d8281a7eda04b",
+    "render-verification.json": "57d4517c12bd0e6ee91e124b07c5b5e1e0f822cd509ba922affb95188cde4e1f",
+    "scope.md": "f0eb94693f9ab0e69b646770cbfc2f0248580943fcb10d25dfe033ea9667ca11",
+    "survey.json": "fe73b62cdc049c729879b2de18391dfc2a37e2ad18464b145552f873e256aa41",
+    "survey.log": "abfad68a6e06fbda78fa28ead5befcecfce83f16bcbe81d777bdcea8f894b255",
+    "verify_rendering.py": "dc1cb2e9d80e3d5a7a5894a179ea4123fc70a37bdac9c8044634201192f872c6",
+    "r10\\SYSTEM.rkw": "90bf56b2f2548ab37c123f2f346a4daa2cecf2a408f6f82ea8e578bdbf8bfc45",
+    "r10\\SYSTEM00.rkw": "0a5073eaa3ec40faf9ba3f5c9b0ffb7e68c01b0566cc540af1c29500a4b9f8e8",
+    "r10\\verified-functions.txt": "9a8a4b076b88c81ab3963445883b06b1121a8a4477e1df991483955a8b8520a5",
+    "r10-1-v2\\focused-functions.txt": "96911e111589a94c8d5074efa6865983e75e28b1b44020245862be5c0524e737",
+    "r10-1-v2\\font-api.json": "305a06aa8cd71f36f29d0afe3898451da2d5106d528112fefc318548a9e3c3e6",
+    "r10-1-v2\\font-functions.txt": "78497686dba9c4adc723e064fc4348d0f4aba60fe5cd6b15da194bfa347099a5",
+    "r10-1-v2\\property-xrefs.txt": "0e67beeace354e73b52e129817f9f48525b4873442b44909b0f367d097e679ff",
+    "r10-1-v2\\SYSTEM.rkw": "5915e39184675da848174f6db70b8cdea9ee2c64c18f260114fd70625635470f",
+    "r10-1-v2\\SYSTEM00.rkw": "b0ce31f8722deed84b080ae4aa2731a74efcb7001853860f55e02a25c5b2343e",
+    "r10-1-v2\\verified-functions.txt": "9a8a4b076b88c81ab3963445883b06b1121a8a4477e1df991483955a8b8520a5"
+  }
+}

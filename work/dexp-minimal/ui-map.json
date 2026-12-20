@@ -1,0 +1,2209 @@
+{
+  "messages": [
+    {
+      "address": "0x60018ac9",
+      "text": "J5`AudioConsoleStart:AudioFindValidateFile false",
+      "refs": []
+    },
+    {
+      "address": "0x60018f0c",
+      "text": "AudioGetNextMusic:1 AudioFindValidateFile false",
+      "refs": []
+    },
+    {
+      "address": "0x6001933c",
+      "text": "WindowDestroy(pAudioWin) 2",
+      "refs": []
+    },
+    {
+      "address": "0x600193ec",
+      "text": "WindowDestroy(pAudioWin) 3",
+      "refs": []
+    },
+    {
+      "address": "0x60020114",
+      "text": "(P5`TimerAdjustTouch X=%d Y=%d  wParam=%d tempkeyvalue=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60026499",
+      "text": "m5`Lm5`Paint Time %d",
+      "refs": []
+    },
+    {
+      "address": "0x60027418",
+      "text": "ISetSystemSysInfoTouch X=%d Y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6002766c",
+      "text": "ISetSystemSysFactoryTouch X=%d Y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60027c46",
+      "text": "5`ISetSystemSysLanguagesTouch X=%d Y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6002831d",
+      "text": "m5`ISetSystemSysSetSysBrightTouch X=%d Y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60028823",
+      "text": "`ISetSystemSysPowerSettingTouch X=%d Y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60028c43",
+      "text": "`ISetSystemSysSleepSettingTouch X=%d Y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60029368",
+      "text": "ISetSystemSysTimeTouch X=%d Y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60029ad8",
+      "text": "ISetSystemSysDateTouch X=%d Y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6002a634",
+      "text": "ListWinTouch stautB=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6002a650",
+      "text": "SelectLine=%d WListObj->CurrItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6002b334",
+      "text": "SysRefreshTouchKey X=%d Y=%d  wParam=%d ",
+      "refs": []
+    },
+    {
+      "address": "0x60033370",
+      "text": "ImageMenuTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600333a8",
+      "text": "SelectLine=%d WListObj->CurrItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600333d4",
+      "text": "ImageMenuTouchA X=%d Y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600333f4",
+      "text": "ImageMenuTouchA X=%d Y=%d,w=%d,h=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600347da",
+      "text": "H`ImageFileInfo ZoomCnt= %d",
+      "refs": []
+    },
+    {
+      "address": "0x60034de0",
+      "text": "ImageTouch X=%d Y=%d  wParam=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60039345",
+      "text": "}5`SetNextPlayFileDispAll:set NeedDispAll 1",
+      "refs": []
+    },
+    {
+      "address": "0x6003dff6",
+      "text": "H`WListObj->CurrItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6003e3f4",
+      "text": "UpdateRadioplayerStationList",
+      "refs": []
+    },
+    {
+      "address": "0x6003fdef",
+      "text": "`WindowCreated !!!",
+      "refs": []
+    },
+    {
+      "address": "0x60040868",
+      "text": "WListObj->MaxItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600408b4",
+      "text": "RadioMenuPaintOK!!",
+      "refs": []
+    },
+    {
+      "address": "0x60041bc8",
+      "text": "BrowserMenuLisTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": [
+        "0x60044f4c"
+      ]
+    },
+    {
+      "address": "0x60041c04",
+      "text": "SelectLine=%d WListObj->CurrItemIndex=%d",
+      "refs": [
+        "0x60044f50"
+      ]
+    },
+    {
+      "address": "0x600493ee",
+      "text": "5`SleepWin LcdWakeup_kk=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60049474",
+      "text": "BackLightSet:IdleDetect: SleepWin();running !",
+      "refs": []
+    },
+    {
+      "address": "0x6004d28c",
+      "text": "MediaSortListHandle AS_GUVI_MediaSort_End",
+      "refs": []
+    },
+    {
+      "address": "0x6004d2ba",
+      "text": "5`MediaSortListHandle AS_GUVI_MediaSort_GuagePosition",
+      "refs": []
+    },
+    {
+      "address": "0x6004d61e",
+      "text": "5`MediaSortPaint",
+      "refs": []
+    },
+    {
+      "address": "0x6004fc68",
+      "text": "Rockchip eReader",
+      "refs": []
+    },
+    {
+      "address": "0x6004fca4",
+      "text": "MainWin:CreateMainWin return TRUE",
+      "refs": []
+    },
+    {
+      "address": "0x60050ea8",
+      "text": "WindowSendMessage(win,WM_KEY,KE_DN_RELEASE,NULL)",
+      "refs": []
+    },
+    {
+      "address": "0x60050ee0",
+      "text": "DeskTopTouch X=%d Y=%d  wParam=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60051d4c",
+      "text": "ITaskBarTouch %d,%d,%d",
+      "refs": []
+    },
+    {
+      "address": "0x6005f710",
+      "text": "PMUSetFreq appList=0x%x,max=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6006d29c",
+      "text": "HANDLING:read status Rsp er or CRC er, Resend Read status",
+      "refs": []
+    },
+    {
+      "address": "0x6006d600",
+      "text": "HANDLING:card presence ReSend Read cmd",
+      "refs": []
+    },
+    {
+      "address": "0x6006d880",
+      "text": "HANDLING:DataEr handle success, ReSend Read cmd",
+      "refs": []
+    },
+    {
+      "address": "0x6006d8b4",
+      "text": "HANDLING:DATA CRC ER ReSend Read cmd",
+      "refs": []
+    },
+    {
+      "address": "0x6006d8dc",
+      "text": "HANDLING:Read cmd Rsp timeout",
+      "refs": []
+    },
+    {
+      "address": "0x6006d8fc",
+      "text": "HANDLING:Rsp timeout handle success, ReSend Read cmd",
+      "refs": []
+    },
+    {
+      "address": "0x6006f6b8",
+      "text": "======ISaveRegInfoFile filepath=%s",
+      "refs": []
+    },
+    {
+      "address": "0x6006f6e5",
+      "text": "?+`=====ISaveRegInfoFile filepath=%s, OK",
+      "refs": []
+    },
+    {
+      "address": "0x6006f724",
+      "text": "Load SysSetting Read File Failed,Len=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6006fcd8",
+      "text": "Open Default Save File Failed!",
+      "refs": []
+    },
+    {
+      "address": "0x6007d24e",
+      "text": "5`ReadXY down",
+      "refs": []
+    },
+    {
+      "address": "0x6007d25c",
+      "text": "ReadXY UP",
+      "refs": []
+    },
+    {
+      "address": "0x6007eb74",
+      "text": "IWindowInitialize FAILED!",
+      "refs": []
+    },
+    {
+      "address": "0x6007eb96",
+      "text": "K`WindowList Full[%x]",
+      "refs": []
+    },
+    {
+      "address": "0x6007f4fc",
+      "text": "Destroy Invalid Window[%x]",
+      "refs": []
+    },
+    {
+      "address": "0x6007fb2c",
+      "text": "Bad Win[id=%x] Timer[%x]",
+      "refs": []
+    },
+    {
+      "address": "0x600805d2",
+      "text": "5`Window: KEY_SCAN_NULOCK ",
+      "refs": []
+    },
+    {
+      "address": "0x600805f6",
+      "text": "5`Window: else if (SysIdleGetState(SYS_KEY_LOCK)) ",
+      "refs": []
+    },
+    {
+      "address": "0x6008062c",
+      "text": "Window: if((NULL==pUnlockWin))",
+      "refs": []
+    },
+    {
+      "address": "0x6008064e",
+      "text": "5`Window: idlewin is not null destroy ",
+      "refs": []
+    },
+    {
+      "address": "0x60080678",
+      "text": "Window: BackLightSet stanby win",
+      "refs": []
+    },
+    {
+      "address": "0x60080d30",
+      "text": "Window Stack Full!",
+      "refs": []
+    },
+    {
+      "address": "0x600879ea",
+      "text": "5`start_filemange_dir_node_tree_update:WinUSBCon is not null 1",
+      "refs": []
+    },
+    {
+      "address": "0x60087a2e",
+      "text": "5`start_filemange_dir_node_tree_update:WinUSBCon is not null 2",
+      "refs": []
+    },
+    {
+      "address": "0x60087f08",
+      "text": "GuiTaskMsgHandle:MS_GUI_UnmountAppExit deatroy AudioWin",
+      "refs": []
+    },
+    {
+      "address": "0x60087f40",
+      "text": "GuiTaskMsgHandle:MS_GUI_UnmountAppExit deatroy ImageWin",
+      "refs": []
+    },
+    {
+      "address": "0x6008a749",
+      "text": "?+`Ftree: F_FreeFile pFile=0x%08x memery error",
+      "refs": []
+    },
+    {
+      "address": "0x60095c0e",
+      "text": ".`DilogboxPaint..liyc",
+      "refs": []
+    },
+    {
+      "address": "0x60098130",
+      "text": "ListWinTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600c727c",
+      "text": "SearchBrowserTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600c72b8",
+      "text": "SelectLine=%d WListObj->CurrItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600c7f2a",
+      "text": "5`PicLibScrollistWinPaint %d",
+      "refs": []
+    },
+    {
+      "address": "0x600c8888",
+      "text": "PicLibScreenWinKey key=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600c8e6c",
+      "text": "D}M`PicLibScreenWinTouchKey X=%d Y=%d  (%d,%d) cur_foucs_idx=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600c8edc",
+      "text": "PicLibScreenWinTouchKey dx=%d dy=%d  i=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600ca87d",
+      "text": "M6`ThumbSaveIndexFile_return",
+      "refs": []
+    },
+    {
+      "address": "0x600cb494",
+      "text": "PicListWinPaint WListObj->MaxItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600cbacc",
+      "text": " PicListWinKey WListObj->MaxItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600cbeb8",
+      "text": "ListWinTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600cbee8",
+      "text": "SelectLine=%d WListObj->CurrItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600cbf19",
+      "text": "PicListOnCommand EV_Confirm =%d",
+      "refs": []
+    },
+    {
+      "address": "0x600cbf51",
+      "text": "EV_ListSelect =%d",
+      "refs": []
+    },
+    {
+      "address": "0x600cc584",
+      "text": "PicListMenuPaint %d,%d",
+      "refs": []
+    },
+    {
+      "address": "0x600d2744",
+      "text": "Read Error",
+      "refs": []
+    },
+    {
+      "address": "0x600e5026",
+      "text": "5`Book decoder BK_PDF",
+      "refs": []
+    },
+    {
+      "address": "0x600e62a2",
+      "text": "5`open_BookOK!!FontIndex_book=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600e62c4",
+      "text": "open_BookOK!!",
+      "refs": []
+    },
+    {
+      "address": "0x600e6f28",
+      "text": "BookReader:mem  no null!",
+      "refs": []
+    },
+    {
+      "address": "0x600e6f44",
+      "text": "BookReader:book_reader_create  ok!",
+      "refs": []
+    },
+    {
+      "address": "0x600e6f90",
+      "text": "BookReader:WindowCreate sdcard book!",
+      "refs": []
+    },
+    {
+      "address": "0x600e6fb8",
+      "text": "BookReader:book_reader_create decode sdcard book!",
+      "refs": []
+    },
+    {
+      "address": "0x600e6fec",
+      "text": "Bookreader_created !!!",
+      "refs": []
+    },
+    {
+      "address": "0x600e7234",
+      "text": "BookReader:book_reader_startup!",
+      "refs": []
+    },
+    {
+      "address": "0x600e7d68",
+      "text": "Destory_BookReader_save_history",
+      "refs": []
+    },
+    {
+      "address": "0x600e7d88",
+      "text": "Destory_BookReader_without_save_history",
+      "refs": []
+    },
+    {
+      "address": "0x600e8aca",
+      "text": "A`book_reader_page_view_win_Touch__key X=%d Y=%d  wParam=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600e8b11",
+      "text": "U6`ListWinTouch stautB",
+      "refs": []
+    },
+    {
+      "address": "0x600e8d56",
+      "text": "5`book_reader_page_view_win_tick will WindowDestroy(win)",
+      "refs": []
+    },
+    {
+      "address": "0x600e8d90",
+      "text": "book_reader_page_view_win_tick WindowDestroy(win) ok",
+      "refs": []
+    },
+    {
+      "address": "0x600ebd24",
+      "text": "book_reader_ui_brightTouchB X=%d Y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600ebd4c",
+      "text": "book_reader_ui_brightTouch X=%d Y=%d startx=%d starty=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600ec07c",
+      "text": "book_reader_ui_brightTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600ec0e9",
+      "text": "_.`SelectLine=%d WListObj->CurrItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600ec414",
+      "text": "book_reader_ui_roateTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600ec454",
+      "text": "+++EV_ListSelect(list->CurrItemIndex)==%d",
+      "refs": []
+    },
+    {
+      "address": "0x600ef7f0",
+      "text": "Z:\\SYSTEM\\BookInfo.bin",
+      "refs": []
+    },
+    {
+      "address": "0x600efac0",
+      "text": "Bookshelf: Get_recently_read entry",
+      "refs": []
+    },
+    {
+      "address": "0x600efae4",
+      "text": "Bookshelf: Get_recently_read 1",
+      "refs": []
+    },
+    {
+      "address": "0x600efb04",
+      "text": "Bookshelf: Get_recently_read book->m_id=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600efb30",
+      "text": "Bookshelf: Get_recently_read book_db_get_book_by_id false",
+      "refs": []
+    },
+    {
+      "address": "0x600efb6c",
+      "text": "Bookshelf: Get_recently_read ok",
+      "refs": []
+    },
+    {
+      "address": "0x600efe6c",
+      "text": "Bookshelf: Get_newAdded_book entry",
+      "refs": []
+    },
+    {
+      "address": "0x600efe90",
+      "text": "Bookshelf: Get_newAdded_book 1",
+      "refs": []
+    },
+    {
+      "address": "0x600efeb0",
+      "text": "Bookshelf: Get_newAdded_book book_id=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600efed8",
+      "text": "Bookshelf: Get_newAdded_book book_db_get_book_by_id false",
+      "refs": []
+    },
+    {
+      "address": "0x600eff14",
+      "text": "Bookshelf: Get_newAdded_book ok",
+      "refs": []
+    },
+    {
+      "address": "0x600f178c",
+      "text": "bookshelf_list_onTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600f17c8",
+      "text": "SelectLine=%d WListObj->CurrItemIndex=%d",
+      "refs": [
+        "0x600f37b0"
+      ]
+    },
+    {
+      "address": "0x600f2436",
+      "text": "5`bookshelf_grid_Touch_onkey X=%d Y=%d  wParam=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600f3774",
+      "text": "BookShelfMenuListTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600f54a4",
+      "text": "SearchEbooks_get_cache_book_id (book_id == -1)",
+      "refs": []
+    },
+    {
+      "address": "0x600f6bb0",
+      "text": "Z:\\SYSTEM\\BookInfo.bin",
+      "refs": [
+        "0x600f7868"
+      ]
+    },
+    {
+      "address": "0x600f86c0",
+      "text": "Bookshelf: Get_recently_read book m_id=%d",
+      "refs": []
+    },
+    {
+      "address": "0x600ff4a0",
+      "text": "Book1 is null",
+      "refs": []
+    },
+    {
+      "address": "0x600ff4b0",
+      "text": "Book2 is null",
+      "refs": []
+    },
+    {
+      "address": "0x60103490",
+      "text": "book_catalog_list_Touch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x601034cc",
+      "text": "SelectLine=%d WListObj->CurrItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60103a68",
+      "text": "lastReadPos",
+      "refs": []
+    },
+    {
+      "address": "0x60103a74",
+      "text": "lastReadTime",
+      "refs": []
+    },
+    {
+      "address": "0x60103a84",
+      "text": "lastReadContent",
+      "refs": []
+    },
+    {
+      "address": "0x60103a94",
+      "text": "lastReadFontSize",
+      "refs": []
+    },
+    {
+      "address": "0x60103aa8",
+      "text": "lastReadPagingMode",
+      "refs": []
+    },
+    {
+      "address": "0x60103cec",
+      "text": "bookHistory",
+      "refs": []
+    },
+    {
+      "address": "0x6010696a",
+      "text": "5`SelectLine=%d WListObj->CurrItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60107cd8",
+      "text": "book_mark_list_onTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60108224",
+      "text": "one_book_mark_list_onTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60109288",
+      "text": "DelMarkBoxListTOUCH touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6010b938",
+      "text": "book_reader_menuTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6010b978",
+      "text": "SelectLine=%d WListObj->CurrItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6010be08",
+      "text": "book_reader_menuTouchA %d, (%d,%d)",
+      "refs": []
+    },
+    {
+      "address": "0x6010d329",
+      "text": "p6`mlMainWin: ml_module_update_fun update page number totalpage=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6010d372",
+      "text": "A`mlMainWin: ml_module_update_fun Displaypage %d/%d",
+      "refs": []
+    },
+    {
+      "address": "0x6010d3ba",
+      "text": "A`mlMainWin:rk27_speedup_freq Entry 0x%x ",
+      "refs": []
+    },
+    {
+      "address": "0x6010d3e8",
+      "text": "mlMainWin: rk27_speedup_freq PMU_EnterModule PMU_EBOOK",
+      "refs": []
+    },
+    {
+      "address": "0x6010d6ea",
+      "text": ";`mlMainWin: ml_get_display_buffer size= 0x%08x ",
+      "refs": []
+    },
+    {
+      "address": "0x6010d71c",
+      "text": "mlMainWin: CloseFrameWin entry",
+      "refs": []
+    },
+    {
+      "address": "0x6010da6c",
+      "text": "mlMainWin: ImgMapTranRGB565toGRAY8Size",
+      "refs": []
+    },
+    {
+      "address": "0x6010da94",
+      "text": "mlMainWin: ImgMapZoomRGB565toGRAY8Size",
+      "refs": []
+    },
+    {
+      "address": "0x6010e689",
+      "text": "p6`mlMainWin:FrameWinKeyTick PMU_ExitModule PMU_EBOOK",
+      "refs": []
+    },
+    {
+      "address": "0x6010e6e2",
+      "text": "5`FrameWinPaintProc angle=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6010f5f8",
+      "text": "mlMainWin: FrameClose entry wParam=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6010f621",
+      "text": "k.`mlMainWin: Ml_decode_goto_position get curpage error",
+      "refs": []
+    },
+    {
+      "address": "0x6010f65c",
+      "text": "mlMainWin: Ml_decode_goto_position goto %d page",
+      "refs": []
+    },
+    {
+      "address": "0x6010f690",
+      "text": "mlMainWin: Ml_decode_goto_position get totalpage error",
+      "refs": []
+    },
+    {
+      "address": "0x6010f8b8",
+      "text": "mlMainWin: Ml_decode_load_history Entry",
+      "refs": []
+    },
+    {
+      "address": "0x6010f8e1",
+      "text": "p6`mlMainWin: Ml_decode_load_history history is null",
+      "refs": []
+    },
+    {
+      "address": "0x6010f918",
+      "text": "mlMainWin: FrameWinDestroyProc entry initfalg=%d, error_code=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6010fbbc",
+      "text": "mlMainWin: deocde MapSize w=%d h=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6010fc00",
+      "text": "BookReader:book_reader_create decode sdcard book!",
+      "refs": []
+    },
+    {
+      "address": "0x6010fc7c",
+      "text": "mlMainWin: Ml_Init_Fun pFreeMemAddr=0x%08x FreeMemSize=0x%08x",
+      "refs": []
+    },
+    {
+      "address": "0x6010ffe0",
+      "text": "mlMainWin: Ml_decodeErrorCloseWin entry",
+      "refs": []
+    },
+    {
+      "address": "0x60110016",
+      "text": "A`mlMainWin: low thread :AS_VIVI_Ebook_Deinit",
+      "refs": []
+    },
+    {
+      "address": "0x601103a4",
+      "text": "mlMainWin: Gui_thread jump page (%d)",
+      "refs": []
+    },
+    {
+      "address": "0x601103dc",
+      "text": "mlMainWin:ML_FRAME_Main entry",
+      "refs": []
+    },
+    {
+      "address": "0x60110ad4",
+      "text": "book_reader_ui_brightTouch touchPoint->x=%d  touchPoint->y=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60110b18",
+      "text": "SelectLine=%d WListObj->CurrItemIndex=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60113e94",
+      "text": "PutTouchBoxKey X=%d Y=%d  wParam=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60114b48",
+      "text": "JggOnTouchKey X=%d Y=%d  wParam=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60114e6c",
+      "text": "JggDilogOnPaint len=%d, w=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60114e8c",
+      "text": "JggDilogOnPaint 11 len=%d, w=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60114eb0",
+      "text": "JggDilogOnPaint 24 len=%d, w=%d",
+      "refs": []
+    },
+    {
+      "address": "0x60114ee0",
+      "text": "JggDilogOnPaint yes len=%d, x=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6011525c",
+      "text": "GameSelectWinTouchKey X=%d Y=%d  wParam=%d",
+      "refs": []
+    },
+    {
+      "address": "0x601377dc",
+      "text": "qjt KeyBoardTouchEng X=%d Y=%d  wParam=%d,angle=%d",
+      "refs": []
+    },
+    {
+      "address": "0x6017674c",
+      "text": "File not found in the zipfile",
+      "refs": []
+    },
+    {
+      "address": "0x60178447",
+      "text": "aBookRunner",
+      "refs": []
+    },
+    {
+      "address": "0x6017ed4c",
+      "text": "FlashReadRetry error!!,row = %lx",
+      "refs": []
+    },
+    {
+      "address": "0x6017ed70",
+      "text": "FlashReadPage error!!,row = %lx",
+      "refs": []
+    },
+    {
+      "address": "0x601d5518",
+      "text": "1:into the function:JumpToBookmark the pos=%d.",
+      "refs": []
+    },
+    {
+      "address": "0x602472c0",
+      "text": "savePosToNavigationHistory(%s)",
+      "refs": []
+    },
+    {
+      "address": "0x6024765c",
+      "text": "D63`LVDocView::getCurrentFileHistRecord()",
+      "refs": []
+    },
+    {
+      "address": "0x60248064",
+      "text": "063`exportBookmarks(%s)",
+      "refs": []
+    },
+    {
+      "address": "0x602485f4",
+      "text": "# Cool Reader 3 - exported bookmarks",
+      "refs": []
+    },
+    {
+      "address": "0x602575f6",
+      "text": "+`CacheFile::writeIndex: error while writing index!!!",
+      "refs": []
+    },
+    {
+      "address": "0x6025762c",
+      "text": "CacheFile::create: cannot seek file",
+      "refs": []
+    },
+    {
+      "address": "0x60257cd0",
+      "text": "CacheFile::read: Block %d:%d not found in file",
+      "refs": []
+    },
+    {
+      "address": "0x60257d00",
+      "text": "CacheFile::read: Cannot read block %d:%d of size %d",
+      "refs": []
+    },
+    {
+      "address": "0x60257fa8",
+      "text": "Read %d bytes of chunk %c%d from cache",
+      "refs": []
+    },
+    {
+      "address": "0x6025e491",
+      "text": "73`CacheFileHeader::validate: magic doesn't match",
+      "refs": []
+    },
+    {
+      "address": "0x6025e4c4",
+      "text": "CacheFile::readIndex: file size doesn't match with header",
+      "refs": []
+    },
+    {
+      "address": "0x6025e500",
+      "text": "P<3`CacheFile::readIndex: cannot move file position to index block",
+      "refs": []
+    },
+    {
+      "address": "0x6025e544",
+      "text": "CacheFile::readIndex: invalid number of blocks in index",
+      "refs": []
+    },
+    {
+      "address": "0x6025e586",
+      "text": "+`CacheFile::readIndex: CRC doesn't match",
+      "refs": []
+    },
+    {
+      "address": "0x6025e7b0",
+      "text": "CacheFileItem::validate: block magic doesn't match",
+      "refs": []
+    },
+    {
+      "address": "0x6025e7e4",
+      "text": "CacheFileItem::validate: invalid block size or position",
+      "refs": []
+    },
+    {
+      "address": "0x6025e81c",
+      "text": "CacheFile::readIndex: index block info doesn't match header",
+      "refs": []
+    },
+    {
+      "address": "0x6025e858",
+      "text": "CacheFile::open: cannot open file %s",
+      "refs": []
+    },
+    {
+      "address": "0x6025ec60",
+      "text": "CacheFile::create: cannot create file %s",
+      "refs": []
+    },
+    {
+      "address": "0x6025ec8c",
+      "text": "Starting CacheFile unit test",
+      "refs": []
+    },
+    {
+      "address": "0x6025f150",
+      "text": "Finished CacheFile unit test",
+      "refs": []
+    },
+    {
+      "address": "0x60262d3c",
+      "text": "UnitTest assertion failed: Read()",
+      "refs": []
+    },
+    {
+      "address": "0x60262d60",
+      "text": "UnitTest assertion failed: Read() -- bytesRead",
+      "refs": []
+    },
+    {
+      "address": "0x60262ddc",
+      "text": "UnitTest assertion failed: Read() 2",
+      "refs": []
+    },
+    {
+      "address": "0x60262e00",
+      "text": "UnitTest assertion failed: Read() -- bytesRead 2",
+      "refs": []
+    },
+    {
+      "address": "0x60264ee8",
+      "text": "ldomDocument::openCacheFile() - looking for cache file",
+      "refs": []
+    },
+    {
+      "address": "0x60264f20",
+      "text": "P>3`ldomDocument::openCacheFile() - index read successfully",
+      "refs": []
+    },
+    {
+      "address": "0x6026b2b4",
+      "text": "ldomDocument::loadCacheFileContent()",
+      "refs": []
+    },
+    {
+      "address": "0x6026b368",
+      "text": "ldomDocument::loadCacheFileContent() - page data",
+      "refs": []
+    },
+    {
+      "address": "0x6026b629",
+      "text": ">3`ldomDocument::loadCacheFileContent() - node data",
+      "refs": []
+    },
+    {
+      "address": "0x6026b688",
+      "text": "ldomDocument::loadCacheFileContent() - element storage",
+      "refs": []
+    },
+    {
+      "address": "0x6026b768",
+      "text": "ldomDocument::loadCacheFileContent() - text storage",
+      "refs": []
+    },
+    {
+      "address": "0x6026b7bc",
+      "text": "ldomDocument::loadCacheFileContent() - rect storage",
+      "refs": []
+    },
+    {
+      "address": "0x6026b810",
+      "text": "ldomDocument::loadCacheFileContent() - node style storage",
+      "refs": []
+    },
+    {
+      "address": "0x6026bb1c",
+      "text": "ldomDocument::loadCacheFileContent() - TOC",
+      "refs": []
+    },
+    {
+      "address": "0x6026bb8c",
+      "text": "ldomDocument::loadCacheFileContent() - using loaded styles",
+      "refs": []
+    },
+    {
+      "address": "0x6026bbc8",
+      "text": "@?3`ldomDocument::loadCacheFileContent() - completed successfully",
+      "refs": []
+    },
+    {
+      "address": "0x602724ee",
+      "text": "'`# Cool Reader 3 - exported bookmarks",
+      "refs": []
+    },
+    {
+      "address": "0x6027291c",
+      "text": "CoolReader Bookmarks file",
+      "refs": []
+    },
+    {
+      "address": "0x6028fe66",
+      "text": "3`</FictionBookMarks>",
+      "refs": []
+    },
+    {
+      "address": "0x602901bc",
+      "text": "CRFileHist::savePosition",
+      "refs": []
+    },
+    {
+      "address": "0x602901d8",
+      "text": "Bookmark created",
+      "refs": []
+    },
+    {
+      "address": "0x60290200",
+      "text": "CRFileHist::savePosition - exit",
+      "refs": []
+    },
+    {
+      "address": "0x60290fd0",
+      "text": "HyphDictionaryList::open(%s)",
+      "refs": []
+    },
+    {
+      "address": "0x6029d606",
+      "text": "4`CRMoFileTranslator::openMoFile() - Cannot open .mo file",
+      "refs": []
+    }
+  ],
+  "paint_events": [
+    {
+      "table": "0x60354754",
+      "paint": "0x6001058c",
+      "nearby": []
+    },
+    {
+      "table": "0x60354794",
+      "paint": "0x60010c18",
+      "nearby": []
+    },
+    {
+      "table": "0x603547e4",
+      "paint": "0x60011748",
+      "nearby": []
+    },
+    {
+      "table": "0x60354834",
+      "paint": "0x60011748",
+      "nearby": []
+    },
+    {
+      "table": "0x60354884",
+      "paint": "0x60011748",
+      "nearby": []
+    },
+    {
+      "table": "0x603548e4",
+      "paint": "0x60011748",
+      "nearby": []
+    },
+    {
+      "table": "0x6035493c",
+      "paint": "0x60011ed8",
+      "nearby": []
+    },
+    {
+      "table": "0x60354a64",
+      "paint": "0x6001832c",
+      "nearby": [
+        {
+          "address": "0x60018ac9",
+          "text": "J5`AudioConsoleStart:AudioFindValidateFile false",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60356b40",
+      "paint": "0x6001f7d8",
+      "nearby": [
+        {
+          "address": "0x60020114",
+          "text": "(P5`TimerAdjustTouch X=%d Y=%d  wParam=%d tempkeyvalue=%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60356b90",
+      "paint": "0x60020434",
+      "nearby": []
+    },
+    {
+      "table": "0x60356bc0",
+      "paint": "0x60020acc",
+      "nearby": []
+    },
+    {
+      "table": "0x60356c40",
+      "paint": "0x6001ea44",
+      "nearby": []
+    },
+    {
+      "table": "0x60357108",
+      "paint": "0x6002a38c",
+      "nearby": [
+        {
+          "address": "0x6002a634",
+          "text": "ListWinTouch stautB=%d",
+          "refs": []
+        },
+        {
+          "address": "0x6002a650",
+          "text": "SelectLine=%d WListObj->CurrItemIndex=%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60357128",
+      "paint": "0x60029b00",
+      "nearby": []
+    },
+    {
+      "table": "0x603571a8",
+      "paint": "0x60022308",
+      "nearby": []
+    },
+    {
+      "table": "0x603571f8",
+      "paint": "0x600229c0",
+      "nearby": []
+    },
+    {
+      "table": "0x60357238",
+      "paint": "0x60022ca8",
+      "nearby": []
+    },
+    {
+      "table": "0x60357268",
+      "paint": "0x600231e8",
+      "nearby": []
+    },
+    {
+      "table": "0x60357298",
+      "paint": "0x600234c0",
+      "nearby": []
+    },
+    {
+      "table": "0x603572d8",
+      "paint": "0x6002376c",
+      "nearby": []
+    },
+    {
+      "table": "0x60357328",
+      "paint": "0x60023e68",
+      "nearby": []
+    },
+    {
+      "table": "0x60357368",
+      "paint": "0x60024078",
+      "nearby": []
+    },
+    {
+      "table": "0x603573a8",
+      "paint": "0x60024288",
+      "nearby": []
+    },
+    {
+      "table": "0x603573e8",
+      "paint": "0x600247c4",
+      "nearby": []
+    },
+    {
+      "table": "0x60357428",
+      "paint": "0x6002a680",
+      "nearby": []
+    },
+    {
+      "table": "0x60357468",
+      "paint": "0x6002abb0",
+      "nearby": [
+        {
+          "address": "0x6002b334",
+          "text": "SysRefreshTouchKey X=%d Y=%d  wParam=%d ",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x603574c8",
+      "paint": "0x6002b43c",
+      "nearby": []
+    },
+    {
+      "table": "0x60357b3c",
+      "paint": "0x60034ed4",
+      "nearby": []
+    },
+    {
+      "table": "0x60357b6c",
+      "paint": "0x60033b6c",
+      "nearby": []
+    },
+    {
+      "table": "0x60357bac",
+      "paint": "0x600358f8",
+      "nearby": []
+    },
+    {
+      "table": "0x60357bec",
+      "paint": "0x600358f8",
+      "nearby": []
+    },
+    {
+      "table": "0x60357c4c",
+      "paint": "0x60035648",
+      "nearby": []
+    },
+    {
+      "table": "0x60357c7c",
+      "paint": "0x60033dc0",
+      "nearby": []
+    },
+    {
+      "table": "0x60357cdc",
+      "paint": "0x60036cb8",
+      "nearby": []
+    },
+    {
+      "table": "0x60357d2c",
+      "paint": "0x60036cb8",
+      "nearby": []
+    },
+    {
+      "table": "0x60357d7c",
+      "paint": "0x600379b8",
+      "nearby": []
+    },
+    {
+      "table": "0x6035800c",
+      "paint": "0x60039d78",
+      "nearby": []
+    },
+    {
+      "table": "0x603580bc",
+      "paint": "0x6003c67c",
+      "nearby": []
+    },
+    {
+      "table": "0x6035810c",
+      "paint": "0x6003c67c",
+      "nearby": []
+    },
+    {
+      "table": "0x6035814c",
+      "paint": "0x6003bd34",
+      "nearby": []
+    },
+    {
+      "table": "0x6035816c",
+      "paint": "0x6003a218",
+      "nearby": []
+    },
+    {
+      "table": "0x6035818c",
+      "paint": "0x6003c30c",
+      "nearby": []
+    },
+    {
+      "table": "0x603581ac",
+      "paint": "0x6003a644",
+      "nearby": []
+    },
+    {
+      "table": "0x603581cc",
+      "paint": "0x6003a8d4",
+      "nearby": []
+    },
+    {
+      "table": "0x603581ec",
+      "paint": "0x6003a948",
+      "nearby": []
+    },
+    {
+      "table": "0x6035820c",
+      "paint": "0x6003ac48",
+      "nearby": []
+    },
+    {
+      "table": "0x6035822c",
+      "paint": "0x60039fec",
+      "nearby": []
+    },
+    {
+      "table": "0x6035824c",
+      "paint": "0x6003a088",
+      "nearby": []
+    },
+    {
+      "table": "0x6035827c",
+      "paint": "0x60039420",
+      "nearby": []
+    },
+    {
+      "table": "0x603584cc",
+      "paint": "0x6003f028",
+      "nearby": []
+    },
+    {
+      "table": "0x6035850c",
+      "paint": "0x6003f600",
+      "nearby": [
+        {
+          "address": "0x6003fdef",
+          "text": "`WindowCreated !!!",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x6035854c",
+      "paint": "0x6004037c",
+      "nearby": [
+        {
+          "address": "0x60040868",
+          "text": "WListObj->MaxItemIndex=%d",
+          "refs": []
+        },
+        {
+          "address": "0x600408b4",
+          "text": "RadioMenuPaintOK!!",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x6035859c",
+      "paint": "0x6004037c",
+      "nearby": [
+        {
+          "address": "0x60040868",
+          "text": "WListObj->MaxItemIndex=%d",
+          "refs": []
+        },
+        {
+          "address": "0x600408b4",
+          "text": "RadioMenuPaintOK!!",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x603585ec",
+      "paint": "0x6004037c",
+      "nearby": [
+        {
+          "address": "0x60040868",
+          "text": "WListObj->MaxItemIndex=%d",
+          "refs": []
+        },
+        {
+          "address": "0x600408b4",
+          "text": "RadioMenuPaintOK!!",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x6035863c",
+      "paint": "0x6004037c",
+      "nearby": [
+        {
+          "address": "0x60040868",
+          "text": "WListObj->MaxItemIndex=%d",
+          "refs": []
+        },
+        {
+          "address": "0x600408b4",
+          "text": "RadioMenuPaintOK!!",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x6035867c",
+      "paint": "0x6004037c",
+      "nearby": [
+        {
+          "address": "0x60040868",
+          "text": "WListObj->MaxItemIndex=%d",
+          "refs": []
+        },
+        {
+          "address": "0x600408b4",
+          "text": "RadioMenuPaintOK!!",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x603586cc",
+      "paint": "0x60044960",
+      "nearby": []
+    },
+    {
+      "table": "0x60358854",
+      "paint": "0x60043990",
+      "nearby": []
+    },
+    {
+      "table": "0x603588b4",
+      "paint": "0x60044960",
+      "nearby": []
+    },
+    {
+      "table": "0x60358924",
+      "paint": "0x600431b0",
+      "nearby": []
+    },
+    {
+      "table": "0x60358a14",
+      "paint": "0x600429b0",
+      "nearby": []
+    },
+    {
+      "table": "0x60358a98",
+      "paint": "0x60045660",
+      "nearby": []
+    },
+    {
+      "table": "0x60358c74",
+      "paint": "0x60049f0c",
+      "nearby": []
+    },
+    {
+      "table": "0x60358cb0",
+      "paint": "0x6004a000",
+      "nearby": []
+    },
+    {
+      "table": "0x60358cdc",
+      "paint": "0x6004a164",
+      "nearby": []
+    },
+    {
+      "table": "0x60358d18",
+      "paint": "0x6004a2a8",
+      "nearby": []
+    },
+    {
+      "table": "0x60358d48",
+      "paint": "0x60049b58",
+      "nearby": []
+    },
+    {
+      "table": "0x60358e9c",
+      "paint": "0x6004cab0",
+      "nearby": [
+        {
+          "address": "0x6004d28c",
+          "text": "MediaSortListHandle AS_GUVI_MediaSort_End",
+          "refs": []
+        },
+        {
+          "address": "0x6004d2ba",
+          "text": "5`MediaSortListHandle AS_GUVI_MediaSort_GuagePosition",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60358eec",
+      "paint": "0x6004d3b8",
+      "nearby": [
+        {
+          "address": "0x6004d61e",
+          "text": "5`MediaSortPaint",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60359004",
+      "paint": "0x6004e4e8",
+      "nearby": []
+    },
+    {
+      "table": "0x603590d4",
+      "paint": "0x6004e4e8",
+      "nearby": []
+    },
+    {
+      "table": "0x603591a4",
+      "paint": "0x6004e4e8",
+      "nearby": []
+    },
+    {
+      "table": "0x60359274",
+      "paint": "0x6004e4e8",
+      "nearby": []
+    },
+    {
+      "table": "0x60359344",
+      "paint": "0x6004e4e8",
+      "nearby": []
+    },
+    {
+      "table": "0x60359424",
+      "paint": "0x6004e4e8",
+      "nearby": []
+    },
+    {
+      "table": "0x603594f4",
+      "paint": "0x6004e4e8",
+      "nearby": []
+    },
+    {
+      "table": "0x60359588",
+      "paint": "0x6004efa8",
+      "nearby": []
+    },
+    {
+      "table": "0x603595b8",
+      "paint": "0x6003c67c",
+      "nearby": []
+    },
+    {
+      "table": "0x603596fc",
+      "paint": "0x600507e0",
+      "nearby": [
+        {
+          "address": "0x60050ea8",
+          "text": "WindowSendMessage(win,WM_KEY,KE_DN_RELEASE,NULL)",
+          "refs": []
+        },
+        {
+          "address": "0x60050ee0",
+          "text": "DeskTopTouch X=%d Y=%d  wParam=%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x6035975c",
+      "paint": "0x6004fab4",
+      "nearby": [
+        {
+          "address": "0x6004fc68",
+          "text": "Rockchip eReader",
+          "refs": []
+        },
+        {
+          "address": "0x6004fca4",
+          "text": "MainWin:CreateMainWin return TRUE",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x603598f8",
+      "paint": "0x60051858",
+      "nearby": [
+        {
+          "address": "0x60051d4c",
+          "text": "ITaskBarTouch %d,%d,%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x6035c2ac",
+      "paint": "0x6007e664",
+      "nearby": [
+        {
+          "address": "0x6007eb74",
+          "text": "IWindowInitialize FAILED!",
+          "refs": []
+        },
+        {
+          "address": "0x6007eb96",
+          "text": "K`WindowList Full[%x]",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x6035c63c",
+      "paint": "0x60085ee4",
+      "nearby": []
+    },
+    {
+      "table": "0x6035c66c",
+      "paint": "0x60085cf0",
+      "nearby": []
+    },
+    {
+      "table": "0x6035c6d8",
+      "paint": "0x60085bac",
+      "nearby": []
+    },
+    {
+      "table": "0x6035cae0",
+      "paint": "0x60093acc",
+      "nearby": []
+    },
+    {
+      "table": "0x6035cbd8",
+      "paint": "0x60093f14",
+      "nearby": []
+    },
+    {
+      "table": "0x6035cc74",
+      "paint": "0x600940f8",
+      "nearby": []
+    },
+    {
+      "table": "0x6035cd30",
+      "paint": "0x60095988",
+      "nearby": [
+        {
+          "address": "0x60095c0e",
+          "text": ".`DilogboxPaint..liyc",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x6035ce90",
+      "paint": "0x60095ffc",
+      "nearby": []
+    },
+    {
+      "table": "0x6035cf2c",
+      "paint": "0x600965bc",
+      "nearby": []
+    },
+    {
+      "table": "0x6035cfc8",
+      "paint": "0x60096a4c",
+      "nearby": []
+    },
+    {
+      "table": "0x6035d044",
+      "paint": "0x600974a4",
+      "nearby": []
+    },
+    {
+      "table": "0x6035d110",
+      "paint": "0x6009816c",
+      "nearby": []
+    },
+    {
+      "table": "0x6035d21c",
+      "paint": "0x60099098",
+      "nearby": []
+    },
+    {
+      "table": "0x6035d318",
+      "paint": "0x600994a0",
+      "nearby": []
+    },
+    {
+      "table": "0x6035d3c4",
+      "paint": "0x60099b40",
+      "nearby": []
+    },
+    {
+      "table": "0x6035d484",
+      "paint": "0x6009a4c4",
+      "nearby": []
+    },
+    {
+      "table": "0x6035dee8",
+      "paint": "0x600c3c0c",
+      "nearby": []
+    },
+    {
+      "table": "0x6035df08",
+      "paint": "0x600c4164",
+      "nearby": []
+    },
+    {
+      "table": "0x6035df48",
+      "paint": "0x600c4100",
+      "nearby": []
+    },
+    {
+      "table": "0x6035dfa8",
+      "paint": "0x600c4018",
+      "nearby": []
+    },
+    {
+      "table": "0x60364d58",
+      "paint": "0x600c59a0",
+      "nearby": []
+    },
+    {
+      "table": "0x60364e10",
+      "paint": "0x600c7fb8",
+      "nearby": [
+        {
+          "address": "0x600c8888",
+          "text": "PicLibScreenWinKey key=%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60364e70",
+      "paint": "0x600c7d04",
+      "nearby": [
+        {
+          "address": "0x600c7f2a",
+          "text": "5`PicLibScrollistWinPaint %d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60364fe8",
+      "paint": "0x600cb0b4",
+      "nearby": [
+        {
+          "address": "0x600cb494",
+          "text": "PicListWinPaint WListObj->MaxItemIndex=%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60365038",
+      "paint": "0x600cc0f0",
+      "nearby": [
+        {
+          "address": "0x600cc584",
+          "text": "PicListMenuPaint %d,%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60365560",
+      "paint": "0x600e7b58",
+      "nearby": [
+        {
+          "address": "0x600e7d68",
+          "text": "Destory_BookReader_save_history",
+          "refs": []
+        },
+        {
+          "address": "0x600e7d88",
+          "text": "Destory_BookReader_without_save_history",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60365afc",
+      "paint": "0x600ea0ac",
+      "nearby": []
+    },
+    {
+      "table": "0x60365b2c",
+      "paint": "0x600e99ec",
+      "nearby": []
+    },
+    {
+      "table": "0x60365b98",
+      "paint": "0x600eab90",
+      "nearby": []
+    },
+    {
+      "table": "0x60365bf8",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x60365c58",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x60365cb8",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x60365d18",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x60365d78",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x60365dd8",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x60365e38",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x60365e98",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x60365ef8",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x60365f58",
+      "paint": "0x600ed888",
+      "nearby": []
+    },
+    {
+      "table": "0x60365fb4",
+      "paint": "0x600ed6d0",
+      "nearby": []
+    },
+    {
+      "table": "0x60366108",
+      "paint": "0x600f41c8",
+      "nearby": []
+    },
+    {
+      "table": "0x603661b8",
+      "paint": "0x600f480c",
+      "nearby": []
+    },
+    {
+      "table": "0x603661e8",
+      "paint": "0x600f25a0",
+      "nearby": []
+    },
+    {
+      "table": "0x60366288",
+      "paint": "0x600f01cc",
+      "nearby": []
+    },
+    {
+      "table": "0x603662c8",
+      "paint": "0x600f1940",
+      "nearby": []
+    },
+    {
+      "table": "0x60366328",
+      "paint": "0x600f3b0c",
+      "nearby": []
+    },
+    {
+      "table": "0x60366388",
+      "paint": "0x600f3b0c",
+      "nearby": []
+    },
+    {
+      "table": "0x603669f8",
+      "paint": "0x6010350c",
+      "nearby": [
+        {
+          "address": "0x60103a68",
+          "text": "lastReadPos",
+          "refs": []
+        },
+        {
+          "address": "0x60103a74",
+          "text": "lastReadTime",
+          "refs": []
+        },
+        {
+          "address": "0x60103a84",
+          "text": "lastReadContent",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60366a78",
+      "paint": "0x6010254c",
+      "nearby": []
+    },
+    {
+      "table": "0x60366b3c",
+      "paint": "0x60106718",
+      "nearby": [
+        {
+          "address": "0x6010696a",
+          "text": "5`SelectLine=%d WListObj->CurrItemIndex=%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60366bcc",
+      "paint": "0x60105640",
+      "nearby": []
+    },
+    {
+      "table": "0x60366c5c",
+      "paint": "0x60106f54",
+      "nearby": []
+    },
+    {
+      "table": "0x60366cac",
+      "paint": "0x60106718",
+      "nearby": [
+        {
+          "address": "0x6010696a",
+          "text": "5`SelectLine=%d WListObj->CurrItemIndex=%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60366d2c",
+      "paint": "0x60105640",
+      "nearby": []
+    },
+    {
+      "table": "0x60366dac",
+      "paint": "0x60108488",
+      "nearby": []
+    },
+    {
+      "table": "0x60366dec",
+      "paint": "0x60109378",
+      "nearby": []
+    },
+    {
+      "table": "0x60366e74",
+      "paint": "0x6010ade8",
+      "nearby": []
+    },
+    {
+      "table": "0x60366ea4",
+      "paint": "0x6010ade8",
+      "nearby": []
+    },
+    {
+      "table": "0x60366ee4",
+      "paint": "0x6010c270",
+      "nearby": []
+    },
+    {
+      "table": "0x6036701c",
+      "paint": "0x6010cf98",
+      "nearby": [
+        {
+          "address": "0x6010d329",
+          "text": "p6`mlMainWin: ml_module_update_fun update page number totalpage=%d",
+          "refs": []
+        },
+        {
+          "address": "0x6010d372",
+          "text": "A`mlMainWin: ml_module_update_fun Displaypage %d/%d",
+          "refs": []
+        },
+        {
+          "address": "0x6010d3ba",
+          "text": "A`mlMainWin:rk27_speedup_freq Entry 0x%x ",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x603670b4",
+      "paint": "0x6010e4a4",
+      "nearby": [
+        {
+          "address": "0x6010e689",
+          "text": "p6`mlMainWin:FrameWinKeyTick PMU_ExitModule PMU_EBOOK",
+          "refs": []
+        },
+        {
+          "address": "0x6010e6e2",
+          "text": "5`FrameWinPaintProc angle=%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60367230",
+      "paint": "0x600e99ec",
+      "nearby": []
+    },
+    {
+      "table": "0x60367270",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x603672d0",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x60367330",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x60367390",
+      "paint": "0x6010bea4",
+      "nearby": []
+    },
+    {
+      "table": "0x603673fc",
+      "paint": "0x600ea5b4",
+      "nearby": []
+    },
+    {
+      "table": "0x603674b4",
+      "paint": "0x60112c7c",
+      "nearby": []
+    },
+    {
+      "table": "0x603674f4",
+      "paint": "0x60113b44",
+      "nearby": [
+        {
+          "address": "0x60113e94",
+          "text": "PutTouchBoxKey X=%d Y=%d  wParam=%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60367524",
+      "paint": "0x60113154",
+      "nearby": []
+    },
+    {
+      "table": "0x603675ac",
+      "paint": "0x60114474",
+      "nearby": [
+        {
+          "address": "0x60114b48",
+          "text": "JggOnTouchKey X=%d Y=%d  wParam=%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x603675fc",
+      "paint": "0x60114bb4",
+      "nearby": [
+        {
+          "address": "0x60114e6c",
+          "text": "JggDilogOnPaint len=%d, w=%d",
+          "refs": []
+        },
+        {
+          "address": "0x60114e8c",
+          "text": "JggDilogOnPaint 11 len=%d, w=%d",
+          "refs": []
+        },
+        {
+          "address": "0x60114eb0",
+          "text": "JggDilogOnPaint 24 len=%d, w=%d",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "table": "0x60367668",
+      "paint": "0x601152a4",
+      "nearby": []
+    },
+    {
+      "table": "0x60367e30",
+      "paint": "0x6013980c",
+      "nearby": []
+    },
+    {
+      "table": "0x60368230",
+      "paint": "0x6013b680",
+      "nearby": []
+    },
+    {
+      "table": "0x603682d0",
+      "paint": "0x6013dc08",
+      "nearby": []
+    },
+    {
+      "table": "0x60368330",
+      "paint": "0x6013e100",
+      "nearby": []
+    }
+  ]
+}

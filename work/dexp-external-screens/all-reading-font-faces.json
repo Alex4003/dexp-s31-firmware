@@ -1,0 +1,257 @@
+{
+  "source": "unpacked FONT matched to original BASE slot table; no firmware writes",
+  "groups": [
+    {
+      "slot": 0,
+      "label": "Arial",
+      "faces": {
+        "regular": {
+          "requested_filename": "arial.ttf",
+          "file_found": true,
+          "actual_filename": "arial.TTF",
+          "size": 367112,
+          "sha256": "413c78f91bd39e134f3c0bb204b1d5a90f29df9efddc8fd26950a178058d5d74",
+          "family": "Arial",
+          "subfamily": "Regular"
+        },
+        "bold": {
+          "requested_filename": "arialbd.ttf",
+          "file_found": true,
+          "actual_filename": "arialbd.TTF",
+          "size": 352224,
+          "sha256": "df70597f0bdf49da3af270138f8a34396e4f5618c671a1db3480e626f38aaece",
+          "family": "Arial",
+          "subfamily": "Bold"
+        },
+        "italic": {
+          "requested_filename": "ariali.ttf",
+          "file_found": true,
+          "actual_filename": "ariali.TTF",
+          "size": 207808,
+          "sha256": "c8dec6540df60f41c5d571b66146d331b2583c952a89a0f224c396f0aeabb117",
+          "family": "Arial",
+          "subfamily": "Italic"
+        },
+        "bold_italic": {
+          "requested_filename": "arialbi.ttf",
+          "file_found": true,
+          "actual_filename": "arialbi.TTF",
+          "size": 226748,
+          "sha256": "722c61a99c1af1413d762d0a3b185dd497fe55b873c8672a0c3c4bfe05d29d92",
+          "family": "Arial",
+          "subfamily": "Bold Italic"
+        }
+      }
+    },
+    {
+      "slot": 1,
+      "label": "Consola",
+      "faces": {
+        "regular": {
+          "requested_filename": "consola.ttf",
+          "file_found": true,
+          "actual_filename": "consola.TTF",
+          "size": 358256,
+          "sha256": "45c14a49e0ba2edc00b72afad9a930cad5c1b9a93323b239a8c308efc5a65e8e",
+          "family": "Consolas",
+          "subfamily": "Regular"
+        },
+        "bold": {
+          "requested_filename": "corbel.ttf",
+          "file_found": true,
+          "actual_filename": "corbel.TTF",
+          "size": 260648,
+          "sha256": "83f5b36107f7ea50fd5c52b1c3e8d64de3edc5d0f2c2e2e9f634fbbcfd7abd74",
+          "family": "Corbel",
+          "subfamily": "Regular"
+        },
+        "italic": {
+          "requested_filename": "tahoma.ttf",
+          "file_found": true,
+          "actual_filename": "tahoma.TTF",
+          "size": 700180,
+          "sha256": "bc872275da387214f892f4a7d80492910f545cf5d3d443dc73f674dda98d7540",
+          "family": "Tahoma",
+          "subfamily": "Regular"
+        },
+        "bold_italic": {
+          "requested_filename": "Maiandra_GD.ttf",
+          "file_found": true,
+          "actual_filename": "Maiandra_GD.ttf",
+          "size": 51804,
+          "sha256": "036265e4ded56066daefee0f18a88a7a20b4d1225c2c41e4e2edffc9d693625d",
+          "family": "Maiandra GD",
+          "subfamily": "Regular"
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "label": "Corbel",
+      "faces": {
+        "regular": {
+          "requested_filename": "corbel.ttf",
+          "file_found": true,
+          "actual_filename": "corbel.TTF",
+          "size": 260648,
+          "sha256": "83f5b36107f7ea50fd5c52b1c3e8d64de3edc5d0f2c2e2e9f634fbbcfd7abd74",
+          "family": "Corbel",
+          "subfamily": "Regular"
+        },
+        "bold": {
+          "requested_filename": "courbd.ttf",
+          "file_found": true,
+          "actual_filename": "courbd.TTF",
+          "size": 312920,
+          "sha256": "47ad9b2bdea49cab9736748e882c1e4d5bdf8a379f94ef11d8a37f0b6b06f6d5",
+          "family": "Courier New",
+          "subfamily": "Bold"
+        },
+        "italic": {
+          "requested_filename": "couri.ttf",
+          "file_found": true,
+          "actual_filename": "couri.TTF",
+          "size": 245032,
+          "sha256": "5187b6af27cb529733ba0f4b2b2ad3c4f6064984e29a73c7ce948c6c2e941743",
+          "family": "Courier New",
+          "subfamily": "Italic"
+        },
+        "bold_italic": {
+          "requested_filename": "courbi.ttf",
+          "file_found": true,
+          "actual_filename": "courbi.TTF",
+          "size": 236148,
+          "sha256": "76cb7f8d0d0d45d0e66095184df7d2c844e93ad86575d6e34e8cb20aa1efb5a6",
+          "family": "Courier New",
+          "subfamily": "Bold Italic"
+        }
+      }
+    },
+    {
+      "slot": 3,
+      "label": "Times New Roman",
+      "faces": {
+        "regular": {
+          "requested_filename": "times.ttf",
+          "file_found": true,
+          "actual_filename": "times.TTF",
+          "size": 409280,
+          "sha256": "fcb479a00bdf7c05a68b91ba89a8ea3dd2be027dcca112f1f26270c081dc3502",
+          "family": "Times New Roman",
+          "subfamily": "Regular"
+        },
+        "bold": {
+          "requested_filename": "timesbd.ttf",
+          "file_found": true,
+          "actual_filename": "timesbd.TTF",
+          "size": 398372,
+          "sha256": "eb038e5a1b9d21144af59a4f7501664fca99ac49c46a492c1397a9ef1827d570",
+          "family": "Times New Roman",
+          "subfamily": "Bold"
+        },
+        "italic": {
+          "requested_filename": "timesi.ttf",
+          "file_found": true,
+          "actual_filename": "timesi.TTF",
+          "size": 248368,
+          "sha256": "6ba038af5a48d4619fe59dd601e91f401cf7434f5361391ab596bd3312cf7427",
+          "family": "Times New Roman",
+          "subfamily": "Italic"
+        },
+        "bold_italic": {
+          "requested_filename": "timesbi.ttf",
+          "file_found": true,
+          "actual_filename": "timesbi.TTF",
+          "size": 239692,
+          "sha256": "f6fac79c83cfa94301aab31f630b8427ce5d66e1e84ca57e3d1c14159d2bf210",
+          "family": "Times New Roman",
+          "subfamily": "Bold Italic"
+        }
+      }
+    },
+    {
+      "slot": 4,
+      "label": "Trebuc",
+      "faces": {
+        "regular": {
+          "requested_filename": "trebuc.ttf",
+          "file_found": true,
+          "actual_filename": "trebuc.TTF",
+          "size": 136172,
+          "sha256": "b69a5b33e997c3bc55f35dde8267cb93fe5fbdc3ecbc23b1d987602a9fd2b1f2",
+          "family": "Trebuchet MS",
+          "subfamily": "Regular"
+        },
+        "bold": {
+          "requested_filename": "courbi.ttf",
+          "file_found": true,
+          "actual_filename": "courbi.TTF",
+          "size": 236148,
+          "sha256": "76cb7f8d0d0d45d0e66095184df7d2c844e93ad86575d6e34e8cb20aa1efb5a6",
+          "family": "Courier New",
+          "subfamily": "Bold Italic"
+        },
+        "italic": {
+          "requested_filename": "serif_bold.ttf",
+          "file_found": true,
+          "actual_filename": "serif_bold.ttf",
+          "size": 840736,
+          "sha256": "268218b3a0009bb3c3e3677c4d107de38a21f2a86cda6b4f6f3ec8e00171f43f",
+          "family": "Times New Roman",
+          "subfamily": "Bold"
+        },
+        "bold_italic": {
+          "requested_filename": "serif_italic.ttf",
+          "file_found": true,
+          "actual_filename": "serif_italic.ttf",
+          "size": 661244,
+          "sha256": "d1baa654326673a6e49c22f3dc2638253a30565a2ae78a1f2c60a1e482230fc8",
+          "family": "Times New Roman",
+          "subfamily": "Italic"
+        }
+      }
+    },
+    {
+      "slot": 5,
+      "label": "Verdana",
+      "faces": {
+        "regular": {
+          "requested_filename": "verdana.ttf",
+          "file_found": true,
+          "actual_filename": "verdana.TTF",
+          "size": 191344,
+          "sha256": "7568b5a1a38aa5c2e5c486c3ac2e9a7ecd229e81dda726a2266bc935fb5af2fa",
+          "family": "Verdana",
+          "subfamily": "Regular"
+        },
+        "bold": {
+          "requested_filename": "Font.ttf",
+          "file_found": true,
+          "actual_filename": "Font.ttf",
+          "size": 11768316,
+          "sha256": "3e64d36e90d5433f5f4d5271dbcc7b9dde8104caa6e8b49c96253e39516f1557",
+          "family": "yfFont",
+          "subfamily": "Regular"
+        },
+        "italic": {
+          "requested_filename": "Font.ttf",
+          "file_found": true,
+          "actual_filename": "Font.ttf",
+          "size": 11768316,
+          "sha256": "3e64d36e90d5433f5f4d5271dbcc7b9dde8104caa6e8b49c96253e39516f1557",
+          "family": "yfFont",
+          "subfamily": "Regular"
+        },
+        "bold_italic": {
+          "requested_filename": "Font.ttf",
+          "file_found": true,
+          "actual_filename": "Font.ttf",
+          "size": 11768316,
+          "sha256": "3e64d36e90d5433f5f4d5271dbcc7b9dde8104caa6e8b49c96253e39516f1557",
+          "family": "yfFont",
+          "subfamily": "Regular"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "arm_tests": 40,
+  "physical_device_tested": false,
+  "native_font_api": "modeled success/failure; actual native event dispatcher and CreateWindow wrapper executed",
+  "files": {
+    "SYSTEM": {
+      "base_sha256": "0b9d275786da2b77140175906e10c9f9218d40ef93c77ca2c8dbeef3d961642d",
+      "module_sha256": "8a2099ee717a03675a81df9132963daae69f72db3d043517f112bd728b04dea2"
+    },
+    "SYSTEM00": {
+      "base_sha256": "1867fe9638d82c3050b1cf3bd36d8776722d752624d1d7da4c990d3d1b6ea3e1",
+      "module_sha256": "a4a9387d263d588719156d802ec049a9a39d979267fb34447574cd1eee28ea5d"
+    }
+  }
+}

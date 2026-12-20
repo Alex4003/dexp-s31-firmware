@@ -1,0 +1,6 @@
+test_samples_are_actual_shapes_cached_and_release_without_ui_reload (test_paratype.ParatypeTests.test_samples_are_actual_shapes_cached_and_release_without_ui_reload) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 52.719s
+
+OK

@@ -1,0 +1,61 @@
+{
+  "image_sha256": "c421fac2bbdf6d7e549c7d801ec6ed50eafbcd3d54123beb6db67471a6e7605a",
+  "fonts": {
+    "system": {
+      "name": "pressstart.ttf",
+      "slot": "FONT/UIFONT.TTF",
+      "custom": true
+    },
+    "reading": [
+      {
+        "slot": "FONT/VERDANA.TTF",
+        "name": "pressstart.ttf"
+      }
+    ]
+  },
+  "payload_sha256": {
+    "FONT/VERDANA.TTF": "7b939b816f8ce185dd8c2c59e85fb05d3dcd5cde0c0b0de4a1651cb5af9c2c2b",
+    "FONT/UIFONT.TTF": "7b939b816f8ce185dd8c2c59e85fb05d3dcd5cde0c0b0de4a1651cb5af9c2c2b"
+  },
+  "unchanged_reading_slots": [
+    "ARIAL.TTF",
+    "TIMES.TTF",
+    "CONSOLA.TTF",
+    "CORBEL.TTF",
+    "TAHOMA.TTF",
+    "TREBUC.TTF",
+    "ARIALBD.TTF",
+    "ARIALBI.TTF",
+    "ARIALI.TTF",
+    "TIMESBD.TTF",
+    "TIMESBI.TTF",
+    "TIMESI.TTF",
+    "COUR.TTF",
+    "COURBD.TTF",
+    "COURBI.TTF",
+    "COURI.TTF",
+    "SERIF_~1.TTF",
+    "SERIF_~2.TTF",
+    "SERIF_~3.TTF",
+    "SERIF_~4.TTF",
+    "FONT.TTF",
+    "FANGTI_A.TTF",
+    "FANTI.TTF",
+    "GKAI00MP.TTF",
+    "MAIAND~1.TTF",
+    "SCHOOL~1.TTF"
+  ],
+  "variants": {
+    "SYSTEM": {
+      "table_file_offset": "0x350618",
+      "ui_path": "C:\\FONT\\UIFONT.TTF",
+      "crc": true
+    },
+    "SYSTEM00": {
+      "table_file_offset": "0x350a18",
+      "ui_path": "C:\\FONT\\UIFONT.TTF",
+      "crc": true
+    }
+  },
+  "runtime_tested": false
+}

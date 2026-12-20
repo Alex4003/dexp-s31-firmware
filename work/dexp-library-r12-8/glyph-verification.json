@@ -1,0 +1,145 @@
+{
+  "passed": true,
+  "methods": 5,
+  "files": {
+    "SYSTEM": "bb97cd6dafca0e5a6deac9d10ec147b050436820212195f9e87c7e02285c85d0",
+    "SYSTEM00": "b408c443f57542b78adc87fc82459a0cccd76ecf1f1cf450e45c53d0151fd272"
+  },
+  "results": {
+    "SYSTEM": {
+      "function": "0x6020bf24",
+      "vtable": "0x60348fb8",
+      "before_sha256": "949f2f063ebc5cfebc74c78ecb73a0274ea86adfe634d7c663e07037a95b4ede",
+      "after_sha256": "bb97cd6dafca0e5a6deac9d10ec147b050436820212195f9e87c7e02285c85d0",
+      "matched_output_pairs": 754,
+      "background_coverage_combinations": 65536,
+      "results": [
+        {
+          "size": 18,
+          "aa": true,
+          "glyphs": 136,
+          "mask_pixels": 12396,
+          "original_arm": 300994,
+          "patched_arm": 139348,
+          "ratio": 2.16
+        },
+        {
+          "size": 26,
+          "aa": true,
+          "glyphs": 136,
+          "mask_pixels": 25820,
+          "original_arm": 502486,
+          "patched_arm": 243678,
+          "ratio": 2.062
+        },
+        {
+          "size": 34,
+          "aa": true,
+          "glyphs": 136,
+          "mask_pixels": 44353,
+          "original_arm": 755913,
+          "patched_arm": 393338,
+          "ratio": 1.922
+        },
+        {
+          "size": 18,
+          "aa": false,
+          "glyphs": 136,
+          "mask_pixels": 12381,
+          "original_arm": 153546,
+          "patched_arm": 124798,
+          "ratio": 1.23
+        },
+        {
+          "size": 26,
+          "aa": false,
+          "glyphs": 136,
+          "mask_pixels": 25812,
+          "original_arm": 291232,
+          "patched_arm": 230648,
+          "ratio": 1.263
+        },
+        {
+          "size": 34,
+          "aa": false,
+          "glyphs": 136,
+          "mask_pixels": 44353,
+          "original_arm": 460288,
+          "patched_arm": 358448,
+          "ratio": 1.284
+        }
+      ],
+      "edited_bytes": 264
+    },
+    "SYSTEM00": {
+      "function": "0x6020c168",
+      "vtable": "0x60349200",
+      "before_sha256": "8191ca2359d8a36637fcf8806913239e9b1fe181d49bd0f58cee76d55e2790d8",
+      "after_sha256": "b408c443f57542b78adc87fc82459a0cccd76ecf1f1cf450e45c53d0151fd272",
+      "matched_output_pairs": 754,
+      "background_coverage_combinations": 65536,
+      "results": [
+        {
+          "size": 18,
+          "aa": true,
+          "glyphs": 136,
+          "mask_pixels": 12396,
+          "original_arm": 300994,
+          "patched_arm": 139348,
+          "ratio": 2.16
+        },
+        {
+          "size": 26,
+          "aa": true,
+          "glyphs": 136,
+          "mask_pixels": 25820,
+          "original_arm": 502486,
+          "patched_arm": 243678,
+          "ratio": 2.062
+        },
+        {
+          "size": 34,
+          "aa": true,
+          "glyphs": 136,
+          "mask_pixels": 44353,
+          "original_arm": 755913,
+          "patched_arm": 393338,
+          "ratio": 1.922
+        },
+        {
+          "size": 18,
+          "aa": false,
+          "glyphs": 136,
+          "mask_pixels": 12381,
+          "original_arm": 153546,
+          "patched_arm": 124798,
+          "ratio": 1.23
+        },
+        {
+          "size": 26,
+          "aa": false,
+          "glyphs": 136,
+          "mask_pixels": 25812,
+          "original_arm": 291232,
+          "patched_arm": 230648,
+          "ratio": 1.263
+        },
+        {
+          "size": 34,
+          "aa": false,
+          "glyphs": 136,
+          "mask_pixels": 44353,
+          "original_arm": 460288,
+          "patched_arm": 358448,
+          "ratio": 1.284
+        }
+      ],
+      "edited_bytes": 264
+    }
+  },
+  "hardware_tested": false,
+  "font": "pt-root-ui_regular.ttf",
+  "font_sha256": "8bb5aebbc860ae7a509d31e122b25f4f2cfb9c83580213fb725cbd4c53ac0742",
+  "text": "За рекой начиналась лесная тропа. Друзья свернули с дороги и пошли вдоль ручья. Вечерело, и только ветер шевелил листья на ветвях. «Уже 8 часов!» — напомнил Иван. ",
+  "scope": "ARM926 Unicorn basic block bytes / 4, including conditional slots. Compositor only. Excludes real timing, layout, font rasterization, GUI and E Ink."
+}

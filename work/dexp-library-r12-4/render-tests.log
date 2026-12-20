@@ -1,0 +1,20 @@
+test_01_groups_and_actual_native_event_dispatch (__main__.RenderTests.test_01_groups_and_actual_native_event_dispatch) ... ok
+test_02_four_controls_independent_and_persistent (__main__.RenderTests.test_02_four_controls_independent_and_persistent) ... ok
+test_03_default_reset_only_selected_domain (__main__.RenderTests.test_03_default_reset_only_selected_domain) ... ok
+test_04_bad_records_and_backup_recovery (__main__.RenderTests.test_04_bad_records_and_backup_recovery) ... ok
+test_05_save_failures_keep_live_profile (__main__.RenderTests.test_05_save_failures_keep_live_profile) ... ok
+test_06_ui_contexts_and_temporary_context_isolation (__main__.RenderTests.test_06_ui_contexts_and_temporary_context_isolation) ... ok
+test_07_pixel_saturation_monotonic_black_white_and_no_io (__main__.RenderTests.test_07_pixel_saturation_monotonic_black_white_and_no_io) ... ok
+test_08_clipping_and_legacy_default_pixels (__main__.RenderTests.test_08_clipping_and_legacy_default_pixels) ... ok
+test_09_reader_hooks_override_without_touching_ui (__main__.RenderTests.test_09_reader_hooks_override_without_touching_ui) ... ok
+test_10_native_book_menu_row_and_command (__main__.RenderTests.test_10_native_book_menu_row_and_command) ... ok
+test_11_disabled_module_pixel_fallback_no_config_io (__main__.RenderTests.test_11_disabled_module_pixel_fallback_no_config_io) ... ok
+test_12_card_profile_loads_without_changing_other_records (__main__.RenderTests.test_12_card_profile_loads_without_changing_other_records) ... ok
+test_13_native_font_menu_constructor_and_label (__main__.RenderTests.test_13_native_font_menu_constructor_and_label) ... ok
+test_14_native_reader_refresh_preserves_current_font (__main__.RenderTests.test_14_native_reader_refresh_preserves_current_font) ... ok
+test_15_module_missing_book_settings_row_exits_safely (__main__.RenderTests.test_15_module_missing_book_settings_row_exits_safely) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 237.269s
+
+OK

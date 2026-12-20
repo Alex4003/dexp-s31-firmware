@@ -1,0 +1,71 @@
+{
+  "version": "R12.8",
+  "base_version": "R12.7",
+  "base_sha256": "c0e74c03abd151cd2b6aff7dfee93d3d55ba9e20d106a5831d520c70ddf0ca97",
+  "hardware_tested": false,
+  "base_image": "DEXP-S31-info-r12-7-20261216.img",
+  "primary_version_unchanged": "R11.1",
+  "image_filename": "DEXP-S31-performance-r12-8-20261217.img",
+  "output_sha256": "8c298b167a491e80946dc96a4117d0a1faf097804039a2dfcfd5e822f04ab3e9",
+  "size": 238175132,
+  "software_version": "21'06'02 - R12.8",
+  "version_stamp": {
+    "path": "RESOURCE/BID/BMP0.BIN",
+    "record": "0x458",
+    "offset": 87405787,
+    "size": 255374,
+    "version": "21'06'02 - R12.8",
+    "suffix": " - R12.8",
+    "rect": [
+      264,
+      108,
+      280,
+      124
+    ],
+    "changed_pixels": 92,
+    "original_record_sha256": "41167345c8fc0e9adf1efe57cdcb5fc17afec961ee9d43685e388ea5de8d6c2b",
+    "updated_record_sha256": "3ffd24f14a0c42b2fc7413b583d60695debdcd0abe594af91bfec067163d7e77"
+  },
+  "library_entry": "Библиотека",
+  "changed_files": [
+    "SYSTEM/BASE.RKW",
+    "SYSTEM/SLEEP.BIN",
+    "SYSTEM00/BASE.RKW",
+    "SYSTEM00/SLEEP.BIN",
+    "RESOURCE/BID/BMP0.BIN"
+  ],
+  "unchanged_files": 356,
+  "added_files": [],
+  "boot_prefix_unchanged": true,
+  "filesystem_layout_unchanged": true,
+  "sleep_modules_unchanged": false,
+  "sleep_policy_unchanged": true,
+  "frequency_policy_unchanged": true,
+  "files": {
+    "SYSTEM/BASE.RKW": {
+      "sha256": "bb97cd6dafca0e5a6deac9d10ec147b050436820212195f9e87c7e02285c85d0",
+      "size": 4272428
+    },
+    "SYSTEM/SLEEP.BIN": {
+      "sha256": "dce8952da09c39d58dbadd6f763b738933fb94379ba7de8d14cddb205151cf05",
+      "size": 88256
+    },
+    "SYSTEM00/BASE.RKW": {
+      "sha256": "b408c443f57542b78adc87fc82459a0cccd76ecf1f1cf450e45c53d0151fd272",
+      "size": 4273516
+    },
+    "SYSTEM00/SLEEP.BIN": {
+      "sha256": "1aed1fe44696f905a8c1aa685497e397bec0e095fe7f01e7db95df7a8144ca2d",
+      "size": 88256
+    },
+    "RESOURCE/BID/BMP0.BIN": {
+      "sha256": "3477470176ab824f27026ac9086a723cd60675718801c368e6dfdc54721c2753",
+      "size": 95829694
+    }
+  },
+  "changes": [
+    "Cache repeated author/genre rows before sorting",
+    "Read FB2 metadata in two stages (4 KiB, then up to 128 KiB)",
+    "Use an in-place 8-bit black text compositor in CRengine"
+  ]
+}

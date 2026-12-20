@@ -1,0 +1,90 @@
+{
+  "image_filename": "DEXP-S31-sleep-picker-r9-3-20261204.img",
+  "output_sha256": "e18032848d8c8b4d89a07cdd968bd73f7e8ff51b152a0b9355061dccd8a467fb",
+  "size": 238175132,
+  "base_image": ".\\work\\menu-editor\\builds\\sleep-only-r9-1-20261204\\DEXP-S31-sleep-only-r9-1-20261204.img",
+  "base_sha256": "dc9ebb4eb4b84f2b6c6f4998744ee996265ae66384c4c009a9857a7842779de6",
+  "base_boot_and_sleep_hardware_confirmed": true,
+  "hardware_tested": false,
+  "files": {
+    "SYSTEM/BASE.RKW": {
+      "sha256": "b51773ee82154d391f8fd2b77f80697c8ca9b832b33eba38ce411e467c502b5a",
+      "size": 4272428
+    },
+    "SYSTEM/SLEEP.BIN": {
+      "sha256": "125955abd5fdf3133f0bc8efbaa205185e7ad2ccdc7bd9ace5b5c6fa2c25997d",
+      "size": 6176
+    },
+    "SYSTEM00/BASE.RKW": {
+      "sha256": "2aac930dafa04a84e017da4e910f346714614669f77bf6fbcbc2768247c28595",
+      "size": 4273516
+    },
+    "SYSTEM00/SLEEP.BIN": {
+      "sha256": "cdc9bd39bd9bd55d428aa6b4373a91c7548bce18f4add433ca80c81887bec139",
+      "size": 6176
+    }
+  },
+  "added_files": [
+    "SYSTEM/SLEEP.BIN",
+    "SYSTEM00/SLEEP.BIN"
+  ],
+  "unchanged_files": 357,
+  "boot_prefix_unchanged": true,
+  "bitmaps_and_fonts_identical_to_r9_1": true,
+  "no_new_boot_hooks": true,
+  "no_configuration_io_during_boot": true,
+  "picker_load_trigger": "explicit opening of Картинка сна submenu only",
+  "frame": "native rectangle fill 680x68 at x=32, rowY-14, border=3",
+  "normal_font": 26,
+  "selected_font": 29,
+  "setting": "Опции → Картинка сна → Выбрать файл",
+  "formats": [
+    "BMP 758x1024 8-bit BI_RGB"
+  ],
+  "settings": [
+    "SLEEP.SET",
+    "SLEEP.PTH"
+  ],
+  "menu_choices": [
+    "По умолчанию",
+    "Выбрать файл"
+  ],
+  "current_path_footer": true,
+  "native_rename_api_removed": true,
+  "final_destination_readback": true,
+  "persistence_verification": {
+    "methods": 3,
+    "actual_native_file_wrappers": true,
+    "final_destination_readback": true,
+    "files": {
+      "SYSTEM": "b51773ee82154d391f8fd2b77f80697c8ca9b832b33eba38ce411e467c502b5a",
+      "SYSTEM00": "2aac930dafa04a84e017da4e910f346714614669f77bf6fbcbc2768247c28595"
+    }
+  },
+  "backward_compatible_default": "Screens/sleep.bmp on D/E if SLEEP.PTH is absent",
+  "picker_verification": {
+    "cpu": "ARM926EJ-S",
+    "methods": 14,
+    "physical_device_tested": false,
+    "arm_invocations": 167,
+    "files": {
+      "SYSTEM": "b51773ee82154d391f8fd2b77f80697c8ca9b832b33eba38ce411e467c502b5a",
+      "SYSTEM00": "2aac930dafa04a84e017da4e910f346714614669f77bf6fbcbc2768247c28595"
+    }
+  },
+  "redraw_verification": {
+    "cpu": "ARM926EJ-S",
+    "methods": 4,
+    "r9_failure_reproduced": true,
+    "native_fill_and_dirty_bounds_executed": true,
+    "full_frame_comparisons": true,
+    "bitmap_source": "R9",
+    "font_source": "R9 PressStart",
+    "physical_eink_tested": false,
+    "files": {
+      "SYSTEM": "b51773ee82154d391f8fd2b77f80697c8ca9b832b33eba38ce411e467c502b5a",
+      "SYSTEM00": "2aac930dafa04a84e017da4e910f346714614669f77bf6fbcbc2768247c28595"
+    }
+  },
+  "regression_cases": 2148
+}

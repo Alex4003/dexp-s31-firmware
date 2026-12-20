@@ -1,0 +1,97 @@
+[
+  {
+    "name": "navigation",
+    "exit_code": 0,
+    "seconds": 27.95
+  },
+  {
+    "name": "catalog",
+    "exit_code": 0,
+    "seconds": 61.04
+  },
+  {
+    "name": "catalog-stress",
+    "exit_code": 0,
+    "seconds": 26.29
+  },
+  {
+    "name": "mono",
+    "exit_code": 0,
+    "seconds": 46.85
+  },
+  {
+    "name": "render",
+    "exit_code": 0,
+    "seconds": 170.67
+  },
+  {
+    "name": "picker",
+    "exit_code": 0,
+    "seconds": 122.95
+  },
+  {
+    "name": "font",
+    "exit_code": 0,
+    "seconds": 84.07
+  },
+  {
+    "name": "reading",
+    "exit_code": 0,
+    "seconds": 96.09
+  },
+  {
+    "name": "backend",
+    "exit_code": 0,
+    "seconds": 7.2
+  },
+  {
+    "name": "paratype",
+    "exit_code": 0,
+    "seconds": 85.97
+  },
+  {
+    "name": "battery",
+    "exit_code": 0,
+    "seconds": 175.8
+  },
+  {
+    "name": "poweroff",
+    "exit_code": 0,
+    "seconds": 162.87
+  },
+  {
+    "name": "poweroff-menu",
+    "exit_code": 0,
+    "seconds": 2.41
+  },
+  {
+    "name": "persistence",
+    "exit_code": 0,
+    "seconds": 3.98
+  },
+  {
+    "name": "redraw",
+    "exit_code": 0,
+    "seconds": 62.69
+  },
+  {
+    "name": "r10",
+    "exit_code": 0,
+    "seconds": 90.16
+  },
+  {
+    "name": "r10-1",
+    "exit_code": 0,
+    "seconds": 53.96
+  },
+  {
+    "name": "regression",
+    "exit_code": 0,
+    "seconds": 27.67
+  },
+  {
+    "name": "sleep",
+    "exit_code": 0,
+    "seconds": 86.11
+  }
+]

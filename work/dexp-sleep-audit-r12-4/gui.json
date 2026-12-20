@@ -1,0 +1,177 @@
+{
+  "physical_board_tested": false,
+  "modules": {
+    "R11/SYSTEM": {
+      "sha256": "09c3424ef955f4f029a1bc6401cedd65bc5159de85c17c03b1a872e99bb662f3",
+      "GUI_event": "0x600800f8",
+      "main_timer": "0x6005005c",
+      "all_cases_match": true
+    },
+    "R11/SYSTEM00": {
+      "sha256": "9f6b7b8ed87d3ab1b9bf6601507dad141ad2a7b961b82b0231c61274e110c498",
+      "GUI_event": "0x600800dc",
+      "main_timer": "0x60050040",
+      "all_cases_match": true
+    },
+    "R11.1/SYSTEM": {
+      "sha256": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+      "GUI_event": "0x600800f8",
+      "main_timer": "0x6005005c",
+      "all_cases_match": true
+    },
+    "R11.1/SYSTEM00": {
+      "sha256": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3",
+      "GUI_event": "0x600800dc",
+      "main_timer": "0x60050040",
+      "all_cases_match": true
+    },
+    "R12.4/SYSTEM": {
+      "sha256": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+      "GUI_event": "0x600800f8",
+      "main_timer": "0x6005005c",
+      "all_cases_match": true
+    },
+    "R12.4/SYSTEM00": {
+      "sha256": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46",
+      "GUI_event": "0x600800dc",
+      "main_timer": "0x60050040",
+      "all_cases_match": true
+    }
+  },
+  "assumptions": [
+    "Same PMU and peripheral fixtures as pmu.py. CPU awake after STOP was skipped.",
+    "The main menu and sleep window flags and event tables come from ARM. The window list is synthetic.",
+    "The GUI receives 0xCB,0 at two controlled RTC timestamps. No actual OS queue or IRQ delivery.",
+    "Display calls are logged at the API boundary, not a physical refresh.",
+    "Post-event dispatch tests the native idle timer list alone without other busy conditions."
+  ],
+  "cases_identical_on_all_modules": [
+    {
+      "main_below_saver": true,
+      "PMU_2_released_before_GUI": true,
+      "same_minute": {
+        "minute": 34,
+        "seconds": 59,
+        "trace": [
+          "GUI_tick",
+          "broadcast_105",
+          "main_timer_1005"
+        ],
+        "enabled": 0,
+        "last_tick": 1000
+      },
+      "changed_minute": {
+        "minute": 35,
+        "seconds": 0,
+        "trace": [
+          "GUI_tick",
+          "broadcast_105",
+          "main_timer_1005",
+          "resume_display_path",
+          "reset_tick",
+          "enable_all",
+          "clear_request",
+          "invalidate_request"
+        ],
+        "enabled": 1,
+        "last_tick": 5600
+      },
+      "after_1000_more_ticks": [
+        [
+          "PMUStopAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          0
+        ],
+        [
+          "frequency_guard",
+          24
+        ],
+        [
+          "SCU_STOP_requested",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ]
+      ]
+    },
+    {
+      "main_below_saver": true,
+      "PMU_2_released_before_GUI": false,
+      "same_minute": {
+        "minute": 34,
+        "seconds": 59,
+        "trace": [
+          "GUI_tick",
+          "broadcast_105",
+          "main_timer_1005"
+        ],
+        "enabled": 0,
+        "last_tick": 1000
+      },
+      "changed_minute": {
+        "minute": 35,
+        "seconds": 0,
+        "trace": [
+          "GUI_tick",
+          "broadcast_105",
+          "main_timer_1005",
+          "resume_display_path",
+          "reset_tick",
+          "enable_all",
+          "clear_request",
+          "invalidate_request"
+        ],
+        "enabled": 1,
+        "last_tick": 5600
+      },
+      "after_1000_more_ticks": [
+        [
+          "PMUStopAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          426
+        ],
+        [
+          "frequency_guard",
+          450
+        ]
+      ]
+    },
+    {
+      "main_below_saver": false,
+      "PMU_2_released_before_GUI": true,
+      "same_minute": {
+        "minute": 34,
+        "seconds": 59,
+        "trace": [
+          "GUI_tick",
+          "broadcast_105"
+        ],
+        "enabled": 0,
+        "last_tick": 1000
+      },
+      "changed_minute": {
+        "minute": 35,
+        "seconds": 0,
+        "trace": [
+          "GUI_tick",
+          "broadcast_105"
+        ],
+        "enabled": 0,
+        "last_tick": 1000
+      },
+      "after_1000_more_ticks": []
+    }
+  ]
+}

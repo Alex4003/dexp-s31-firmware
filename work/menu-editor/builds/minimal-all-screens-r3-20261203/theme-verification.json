@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "SYSTEM": {
+      "sha256": "554025452c89db3c2e4c06941f2c640787532638512239be2797b3178a34510a",
+      "arm_execution_cases": 400,
+      "crc": true,
+      "key_actions_and_paint_tables_unchanged": true
+    },
+    "SYSTEM00": {
+      "sha256": "f2743b9d7f13d63f07e2482f8e84e5d46c0e42cb1562a8a59ad9e3496754bda3",
+      "arm_execution_cases": 400,
+      "crc": true,
+      "key_actions_and_paint_tables_unchanged": true
+    }
+  },
+  "runtime_tested": false,
+  "date": "DD.MM.YYYY",
+  "bitmap_sha256": "70d1aafd20e53ee72a5bc36ee7a34a154c26809829de71133b48dca006c63e0f",
+  "reskinned_resources": 216,
+  "arm_clock_mhz": 550,
+  "native_bitmaps_compared": 104,
+  "rkr_header_and_all_records_valid": true,
+  "output_sha256": "b02bf749f7a17397e11e72b13f8fc53d76a7bf8e739aed9296665dfb5f202e2c"
+}

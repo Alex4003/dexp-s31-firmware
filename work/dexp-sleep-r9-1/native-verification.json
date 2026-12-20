@@ -1,0 +1,11 @@
+{
+  "cpu": "ARM926EJ-S",
+  "test_methods": 15,
+  "arm_invocations": 156,
+  "hardware_tested": false,
+  "native_dispatcher_and_create_wrapper_executed": true,
+  "files": {
+    "SYSTEM": "03d9eca5a44df48ebf6f7b286ebd81081ca72102f7a8051e666808dc4131f2ea",
+    "SYSTEM00": "708d06f5da0647c0ddf29daa7e1374af7597afe0a22404f416ecc42a7f3c9d80"
+  }
+}

@@ -1,0 +1,5 @@
+# Some recorded checks depend on the precise source and log bytes.
+* -text
+*.png binary
+*.bmp binary
+*.ttf binary

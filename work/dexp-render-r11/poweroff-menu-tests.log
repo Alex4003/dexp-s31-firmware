@@ -1,0 +1,8 @@
+test_both_extra_options_fit_and_wrap (__main__.MenuTests.test_both_extra_options_fit_and_wrap) ... ok
+test_cancel_leaves_settings_and_frees_choice (__main__.MenuTests.test_cancel_leaves_settings_and_frees_choice) ... ok
+test_select_from_card_records_poweroff_only (__main__.MenuTests.test_select_from_card_records_poweroff_only) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 5.513s
+
+OK

@@ -1,0 +1,10 @@
+{
+  "file": "poweroff-forest.bmp",
+  "width": 758,
+  "height": 1024,
+  "bits_per_pixel": 8,
+  "compression": "BI_RGB (uncompressed)",
+  "grayscale_palette": true,
+  "bytes": 779318,
+  "sha256": "76127af66ef5dee2e26fb2f96c5b3dd6b390a42b763fbd3385b8d9a76ac8d5c7"
+}

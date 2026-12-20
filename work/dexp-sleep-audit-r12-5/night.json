@@ -1,0 +1,408 @@
+{
+  "observation": {
+    "start": "2026-12-15T13:53",
+    "end": "2026-12-16T09:45",
+    "minutes": 1192,
+    "before": "S0 F0 P0 A0 T0",
+    "after": "S1 F0 P0 A643 T55",
+    "battery_icon": "unchanged"
+  },
+  "limits": "Simulated RTC and STOP returns. No physical poweroff, reboot or current measurement.",
+  "images_sha256": {
+    "DEXP-S31-render-controls-r11-1-20261208.img": "025b59051a45273f7f1fa57291a30963745a3916d12c1e25c247983279bfce80",
+    "DEXP-S31-library-catalog-r12-4-20261214.img": "ac059ae43d34781f425e846d6646bfc4938f27b92ae9b3dd4da13ccec1844525",
+    "DEXP-S31-sleep-keys-r12-5-20261215.img": "7018d3147573bb0a4c76d4c8f558a9f208dd46028fe5466c86e310b1043feb2c"
+  },
+  "kernels": {
+    "SYSTEM": {
+      "sha256": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+      "cases": {
+        "auto_5_rtc": {
+          "entry": "auto",
+          "sleep_min": 5,
+          "off_min": 60,
+          "return_model": "rtc",
+          "trace": [
+            {
+              "wallpaper": false,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T13:58",
+              "simulated_return": "2026-12-15T13:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T13:58",
+              "alarm": "2026-12-15T14:53",
+              "simulated_return": "2026-12-15T14:53"
+            }
+          ],
+          "text_at_last_return": "S1 F0 P0 A643 T55",
+          "matches_photo": true,
+          "requested_poweroff_0xce": true
+        },
+        "auto_5_no_alarm_return_until_morning": {
+          "entry": "auto",
+          "sleep_min": 5,
+          "off_min": 60,
+          "return_model": "morning",
+          "trace": [
+            {
+              "wallpaper": false,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T13:58",
+              "simulated_return": "2026-12-15T13:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T13:58",
+              "alarm": "2026-12-15T14:53",
+              "simulated_return": "2026-12-16T09:45"
+            }
+          ],
+          "text_at_last_return": "S1 F0 P0 A643 T55",
+          "matches_photo": true,
+          "requested_poweroff_0xce": false
+        },
+        "auto_5_immediate_stop_return": {
+          "entry": "auto",
+          "sleep_min": 5,
+          "off_min": 60,
+          "return_model": "immediate",
+          "trace": [
+            {
+              "wallpaper": false,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T13:58",
+              "simulated_return": "2026-12-15T13:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T13:58",
+              "alarm": "2026-12-15T14:53",
+              "simulated_return": "2026-12-15T13:58"
+            }
+          ],
+          "text_at_last_return": "S1 F0 P0 A643 T55",
+          "matches_photo": true,
+          "requested_poweroff_0xce": false
+        },
+        "auto_template_timers": {
+          "entry": "auto",
+          "sleep_min": 10,
+          "off_min": 60,
+          "return_model": "rtc",
+          "trace": [
+            {
+              "wallpaper": false,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T14:03",
+              "simulated_return": "2026-12-15T14:03"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T14:03",
+              "alarm": "2026-12-15T14:53",
+              "simulated_return": "2026-12-15T14:53"
+            }
+          ],
+          "text_at_last_return": "S1 F0 P0 A643 T50",
+          "matches_photo": false,
+          "requested_poweroff_0xce": true
+        },
+        "button_1h": {
+          "entry": "button",
+          "sleep_min": 5,
+          "off_min": 60,
+          "return_model": "rtc",
+          "trace": [
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T14:53",
+              "simulated_return": "2026-12-15T14:53"
+            }
+          ],
+          "text_at_last_return": "S1 F0 P0 A643 T60",
+          "matches_photo": false,
+          "requested_poweroff_0xce": true
+        },
+        "button_no_off": {
+          "entry": "button",
+          "sleep_min": 5,
+          "off_min": 0,
+          "return_model": "rtc",
+          "trace": [
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T18:53",
+              "simulated_return": "2026-12-15T18:53"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T18:53",
+              "alarm": "2026-12-15T23:53",
+              "simulated_return": "2026-12-15T23:53"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T23:53",
+              "alarm": "2026-12-16T04:53",
+              "simulated_return": "2026-12-16T04:53"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-16T04:53",
+              "alarm": "2026-12-16T09:53",
+              "simulated_return": "2026-12-16T09:45"
+            }
+          ],
+          "text_at_last_return": "S4 F0 P0 A643 T300",
+          "matches_photo": false,
+          "requested_poweroff_0xce": false
+        },
+        "auto_5_no_off": {
+          "entry": "auto",
+          "sleep_min": 5,
+          "off_min": 0,
+          "return_model": "rtc",
+          "trace": [
+            {
+              "wallpaper": false,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T13:58",
+              "simulated_return": "2026-12-15T13:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T13:58",
+              "alarm": "2026-12-15T18:58",
+              "simulated_return": "2026-12-15T18:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T18:58",
+              "alarm": "2026-12-15T23:58",
+              "simulated_return": "2026-12-15T23:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T23:58",
+              "alarm": "2026-12-16T04:58",
+              "simulated_return": "2026-12-16T04:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-16T04:58",
+              "alarm": "2026-12-16T09:58",
+              "simulated_return": "2026-12-16T09:45"
+            }
+          ],
+          "text_at_last_return": "S4 F0 P0 A643 T300",
+          "matches_photo": false,
+          "requested_poweroff_0xce": false
+        }
+      },
+      "embedded_SystemConfig": {
+        "address": "0x603535a0",
+        "sleep_sec": 600,
+        "off_sec": 3600
+      }
+    },
+    "SYSTEM00": {
+      "sha256": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b",
+      "cases": {
+        "auto_5_rtc": {
+          "entry": "auto",
+          "sleep_min": 5,
+          "off_min": 60,
+          "return_model": "rtc",
+          "trace": [
+            {
+              "wallpaper": false,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T13:58",
+              "simulated_return": "2026-12-15T13:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T13:58",
+              "alarm": "2026-12-15T14:53",
+              "simulated_return": "2026-12-15T14:53"
+            }
+          ],
+          "text_at_last_return": "S1 F0 P0 A643 T55",
+          "matches_photo": true,
+          "requested_poweroff_0xce": true
+        },
+        "auto_5_no_alarm_return_until_morning": {
+          "entry": "auto",
+          "sleep_min": 5,
+          "off_min": 60,
+          "return_model": "morning",
+          "trace": [
+            {
+              "wallpaper": false,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T13:58",
+              "simulated_return": "2026-12-15T13:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T13:58",
+              "alarm": "2026-12-15T14:53",
+              "simulated_return": "2026-12-16T09:45"
+            }
+          ],
+          "text_at_last_return": "S1 F0 P0 A643 T55",
+          "matches_photo": true,
+          "requested_poweroff_0xce": false
+        },
+        "auto_5_immediate_stop_return": {
+          "entry": "auto",
+          "sleep_min": 5,
+          "off_min": 60,
+          "return_model": "immediate",
+          "trace": [
+            {
+              "wallpaper": false,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T13:58",
+              "simulated_return": "2026-12-15T13:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T13:58",
+              "alarm": "2026-12-15T14:53",
+              "simulated_return": "2026-12-15T13:58"
+            }
+          ],
+          "text_at_last_return": "S1 F0 P0 A643 T55",
+          "matches_photo": true,
+          "requested_poweroff_0xce": false
+        },
+        "auto_template_timers": {
+          "entry": "auto",
+          "sleep_min": 10,
+          "off_min": 60,
+          "return_model": "rtc",
+          "trace": [
+            {
+              "wallpaper": false,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T14:03",
+              "simulated_return": "2026-12-15T14:03"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T14:03",
+              "alarm": "2026-12-15T14:53",
+              "simulated_return": "2026-12-15T14:53"
+            }
+          ],
+          "text_at_last_return": "S1 F0 P0 A643 T50",
+          "matches_photo": false,
+          "requested_poweroff_0xce": true
+        },
+        "button_1h": {
+          "entry": "button",
+          "sleep_min": 5,
+          "off_min": 60,
+          "return_model": "rtc",
+          "trace": [
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T14:53",
+              "simulated_return": "2026-12-15T14:53"
+            }
+          ],
+          "text_at_last_return": "S1 F0 P0 A643 T60",
+          "matches_photo": false,
+          "requested_poweroff_0xce": true
+        },
+        "button_no_off": {
+          "entry": "button",
+          "sleep_min": 5,
+          "off_min": 0,
+          "return_model": "rtc",
+          "trace": [
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T18:53",
+              "simulated_return": "2026-12-15T18:53"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T18:53",
+              "alarm": "2026-12-15T23:53",
+              "simulated_return": "2026-12-15T23:53"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T23:53",
+              "alarm": "2026-12-16T04:53",
+              "simulated_return": "2026-12-16T04:53"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-16T04:53",
+              "alarm": "2026-12-16T09:53",
+              "simulated_return": "2026-12-16T09:45"
+            }
+          ],
+          "text_at_last_return": "S4 F0 P0 A643 T300",
+          "matches_photo": false,
+          "requested_poweroff_0xce": false
+        },
+        "auto_5_no_off": {
+          "entry": "auto",
+          "sleep_min": 5,
+          "off_min": 0,
+          "return_model": "rtc",
+          "trace": [
+            {
+              "wallpaper": false,
+              "start": "2026-12-15T13:53",
+              "alarm": "2026-12-15T13:58",
+              "simulated_return": "2026-12-15T13:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T13:58",
+              "alarm": "2026-12-15T18:58",
+              "simulated_return": "2026-12-15T18:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T18:58",
+              "alarm": "2026-12-15T23:58",
+              "simulated_return": "2026-12-15T23:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-15T23:58",
+              "alarm": "2026-12-16T04:58",
+              "simulated_return": "2026-12-16T04:58"
+            },
+            {
+              "wallpaper": true,
+              "start": "2026-12-16T04:58",
+              "alarm": "2026-12-16T09:58",
+              "simulated_return": "2026-12-16T09:45"
+            }
+          ],
+          "text_at_last_return": "S4 F0 P0 A643 T300",
+          "matches_photo": false,
+          "requested_poweroff_0xce": false
+        }
+      },
+      "embedded_SystemConfig": {
+        "address": "0x603537e8",
+        "sleep_sec": 600,
+        "off_sec": 3600
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+test_conflicts_keep_current_config_and_preserve_root_as_legacy (__main__.FixTests.test_conflicts_keep_current_config_and_preserve_root_as_legacy) ... ok
+test_counter_right_edge_vertical_center_all_angles (__main__.FixTests.test_counter_right_edge_vertical_center_all_angles) ... ok
+test_existing_hidden_records_are_read_without_migration_and_native_sleep_uses_them (__main__.FixTests.test_existing_hidden_records_are_read_without_migration_and_native_sleep_uses_them) ... ok
+test_header_native_sid_call_and_nonheader_are_separate (__main__.FixTests.test_header_native_sid_call_and_nonheader_are_separate) ... ok
+test_move_all_named_records_and_hide_preserving_metadata (__main__.FixTests.test_move_all_named_records_and_hide_preserving_metadata) ... ok
+test_native_fopen_wrapper_and_cold_read_use_hidden_path (__main__.FixTests.test_native_fopen_wrapper_and_cold_read_use_hidden_path) ... ok
+test_readback_or_write_failure_never_deletes_root (__main__.FixTests.test_readback_or_write_failure_never_deletes_root) ... ok
+test_real_list_strips_are_full_width_and_36_pixels (__main__.FixTests.test_real_list_strips_are_full_width_and_36_pixels) ... ok
+test_unavailable_directory_and_nonconfiguration_paths (__main__.FixTests.test_unavailable_directory_and_nonconfiguration_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 76.225s
+
+OK

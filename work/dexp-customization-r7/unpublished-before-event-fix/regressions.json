@@ -1,0 +1,14 @@
+{
+  "SYSTEM": {
+    "arm_cases": 1074,
+    "crc": true,
+    "allocations_nonoverlapping": true,
+    "new_window_ids_unused": true
+  },
+  "SYSTEM00": {
+    "arm_cases": 1074,
+    "crc": true,
+    "allocations_nonoverlapping": true,
+    "new_window_ids_unused": true
+  }
+}

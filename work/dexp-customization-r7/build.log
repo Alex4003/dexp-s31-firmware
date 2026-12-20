@@ -1,0 +1,11 @@
+Проверяю исходный образ
+Готовлю меню SYSTEM
+Готовлю меню SYSTEM00
+Готовлю фон и выделение
+Добавляю FONT/UIFONT.TTF
+Добавляю SYSTEM/CUSTM.BIN
+Добавляю SYSTEM00/CUSTM.BIN
+Проверяю файлы и границы изменений
+Сохраняю и перечитываю образ
+{"build": "customization-r7-20261204", "sha256": "69c2ca7f4e80a16a972c87b2e7bdcaf63c76b22f55fd6379cf2575edd2c1d48b", "unchanged_reading_fonts": 26}
+{"image": ".\\work\\menu-editor\\builds\\customization-r7-20261204\\DEXP-S31-customization-r7-20261204.img", "sha256": "69c2ca7f4e80a16a972c87b2e7bdcaf63c76b22f55fd6379cf2575edd2c1d48b", "size": 238175132, "r6_bitmaps_equal": 1535}

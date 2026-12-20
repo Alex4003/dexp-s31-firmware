@@ -1,0 +1,11 @@
+SYSTEM lists 251
+SYSTEM refinements 123
+SYSTEM reader 491
+SYSTEM context 152
+SYSTEM rotation 57
+SYSTEM00 lists 251
+SYSTEM00 refinements 123
+SYSTEM00 reader 491
+SYSTEM00 context 152
+SYSTEM00 rotation 57
+{"SYSTEM": {"arm_cases": 1074, "crc": true, "allocations_nonoverlapping": true, "new_window_ids_unused": true}, "SYSTEM00": {"arm_cases": 1074, "crc": true, "allocations_nonoverlapping": true, "new_window_ids_unused": true}}

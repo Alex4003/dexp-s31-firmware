@@ -1,0 +1,77 @@
+[
+  {
+    "pair": [
+      "0xb209",
+      "0xb20a"
+    ],
+    "exact_inverse": true,
+    "computed_fill": [
+      0.06923076923076923,
+      0.9307692307692308
+    ],
+    "new_fill_width": [
+      1,
+      20
+    ]
+  },
+  {
+    "pair": [
+      "0xb20b",
+      "0xb20c"
+    ],
+    "exact_inverse": true,
+    "computed_fill": [
+      0.26153846153846155,
+      0.7384615384615385
+    ],
+    "new_fill_width": [
+      5,
+      16
+    ]
+  },
+  {
+    "pair": [
+      "0xb20d",
+      "0xb20e"
+    ],
+    "exact_inverse": true,
+    "computed_fill": [
+      0.49230769230769234,
+      0.5076923076923077
+    ],
+    "new_fill_width": [
+      10,
+      11
+    ]
+  },
+  {
+    "pair": [
+      "0xb20f",
+      "0xb210"
+    ],
+    "exact_inverse": true,
+    "computed_fill": [
+      0.6846153846153846,
+      0.3153846153846154
+    ],
+    "new_fill_width": [
+      14,
+      7
+    ]
+  },
+  {
+    "pair": [
+      "0xb211",
+      "0xb212"
+    ],
+    "exact_inverse": true,
+    "computed_fill": [
+      0.8769230769230769,
+      0.12307692307692308
+    ],
+    "new_fill_width": [
+      18,
+      3
+    ]
+  }
+]

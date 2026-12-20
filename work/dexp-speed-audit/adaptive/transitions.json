@@ -1,0 +1,1518 @@
+{
+  "SYSTEM": {
+    "A_release": {
+      "boot_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 12,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": false,
+          "busy": 0,
+          "gate4": 1
+        },
+        "mask": "0x6"
+      },
+      "boot_no_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 82,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "busy": 1,
+          "gate4": 0
+        },
+        "mask": "0x20000000006"
+      },
+      "late_irq": {
+        "routed": [
+          [
+            32,
+            24
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 12,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "pll1": "0x18b1120",
+          "ctrl": "0x115",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "pll1": "0x18b1120",
+          "ctrl": "0x115",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 0,
+        "ops": [
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "wfi": []
+      },
+      "late_no_irq": {
+        "routed": [
+          [
+            32,
+            24
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 82,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "pll1": "0x18b1120",
+          "ctrl": "0x115",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "pll1": "0x18b1120",
+          "ctrl": "0x115",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 0,
+        "ops": [
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "wfi": []
+      }
+    },
+    "C_key450": {
+      "boot_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 12,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 24,
+          "app41": false,
+          "busy": 0,
+          "gate4": 1
+        },
+        "mask": "0x6"
+      },
+      "boot_no_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 82,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "busy": 1,
+          "gate4": 0
+        },
+        "mask": "0x20000000006"
+      },
+      "late_irq": {
+        "routed": [
+          [
+            32,
+            450
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 12,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x114",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 450,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x114",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 0,
+        "ops": [
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "wfi": []
+      },
+      "late_no_irq": {
+        "routed": [
+          [
+            32,
+            450
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 82,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x114",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 450,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x114",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 0,
+        "ops": [
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "wfi": []
+      }
+    },
+    "E_frame550": {
+      "boot_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 12,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 24,
+          "app41": false,
+          "busy": 0,
+          "gate4": 1
+        },
+        "mask": "0x6"
+      },
+      "boot_no_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 82,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "busy": 1,
+          "gate4": 0
+        },
+        "mask": "0x20000000006"
+      },
+      "late_irq": {
+        "routed": [
+          [
+            32,
+            450
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 12,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x114",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x111",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 1,
+        "ops": [
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ]
+        ],
+        "wfi": [
+          {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "pll1": "0x1d70c80",
+            "ctrl": "0x11",
+            "power": "0x84",
+            "reset": "0x10",
+            "gates": [
+              "0xfffcbefe",
+              "0xffff8001",
+              "0x24"
+            ]
+          }
+        ]
+      },
+      "late_no_irq": {
+        "routed": [
+          [
+            32,
+            450
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 82,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x114",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x111",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 1,
+        "ops": [
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ]
+        ],
+        "wfi": [
+          {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "pll1": "0x1d70c80",
+            "ctrl": "0x11",
+            "power": "0x84",
+            "reset": "0x10",
+            "gates": [
+              "0xfffcbefe",
+              "0xffff8001",
+              "0x24"
+            ]
+          }
+        ]
+      }
+    },
+    "F_burst550": {
+      "boot_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 12,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 24,
+          "app41": false,
+          "busy": 0,
+          "gate4": 1
+        },
+        "mask": "0x6"
+      },
+      "boot_no_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 82,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "busy": 1,
+          "gate4": 0
+        },
+        "mask": "0x20000000006"
+      },
+      "late_irq": {
+        "routed": [
+          [
+            32,
+            450
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 12,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "pll1": "0x18b1120",
+          "ctrl": "0x115",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x111",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 1,
+        "ops": [
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "DSP_request",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ]
+        ],
+        "wfi": [
+          {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "pll1": "0x1d70c80",
+            "ctrl": "0x11",
+            "power": "0x84",
+            "reset": "0x10",
+            "gates": [
+              "0xfffcbefe",
+              "0xffff8001",
+              "0x24"
+            ]
+          }
+        ]
+      },
+      "late_no_irq": {
+        "routed": [
+          [
+            32,
+            450
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 82,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "pll1": "0x18b1120",
+          "ctrl": "0x115",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x111",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 1,
+        "ops": [
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "DSP_request",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ]
+        ],
+        "wfi": [
+          {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "pll1": "0x1d70c80",
+            "ctrl": "0x11",
+            "power": "0x84",
+            "reset": "0x10",
+            "gates": [
+              "0xfffcbefe",
+              "0xffff8001",
+              "0x24"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "SYSTEM00": {
+    "A_release": {
+      "boot_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 12,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": false,
+          "busy": 0,
+          "gate4": 1
+        },
+        "mask": "0x6"
+      },
+      "boot_no_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 82,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "busy": 1,
+          "gate4": 0
+        },
+        "mask": "0x20000000006"
+      },
+      "late_irq": {
+        "routed": [
+          [
+            32,
+            24
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 12,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "pll1": "0x18b1120",
+          "ctrl": "0x115",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "pll1": "0x18b1120",
+          "ctrl": "0x115",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 0,
+        "ops": [
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "wfi": []
+      },
+      "late_no_irq": {
+        "routed": [
+          [
+            32,
+            24
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 82,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "pll1": "0x18b1120",
+          "ctrl": "0x115",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "pll1": "0x18b1120",
+          "ctrl": "0x115",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 0,
+        "ops": [
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "wfi": []
+      }
+    },
+    "C_key450": {
+      "boot_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 12,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 24,
+          "app41": false,
+          "busy": 0,
+          "gate4": 1
+        },
+        "mask": "0x6"
+      },
+      "boot_no_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 82,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "busy": 1,
+          "gate4": 0
+        },
+        "mask": "0x20000000006"
+      },
+      "late_irq": {
+        "routed": [
+          [
+            32,
+            450
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 12,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x114",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 450,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x114",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 0,
+        "ops": [
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "wfi": []
+      },
+      "late_no_irq": {
+        "routed": [
+          [
+            32,
+            450
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 82,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x114",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 450,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x114",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 0,
+        "ops": [
+          [
+            "frequency_guard",
+            450
+          ]
+        ],
+        "wfi": []
+      }
+    },
+    "E_frame550": {
+      "boot_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 12,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 24,
+          "app41": false,
+          "busy": 0,
+          "gate4": 1
+        },
+        "mask": "0x6"
+      },
+      "boot_no_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 82,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "busy": 1,
+          "gate4": 0
+        },
+        "mask": "0x20000000006"
+      },
+      "late_irq": {
+        "routed": [
+          [
+            32,
+            450
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 12,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x114",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x111",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 1,
+        "ops": [
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ]
+        ],
+        "wfi": [
+          {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "pll1": "0x1d70c80",
+            "ctrl": "0x11",
+            "power": "0x84",
+            "reset": "0x10",
+            "gates": [
+              "0xfffcbefe",
+              "0xffff8001",
+              "0x24"
+            ]
+          }
+        ]
+      },
+      "late_no_irq": {
+        "routed": [
+          [
+            32,
+            450
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 82,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x114",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x111",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 1,
+        "ops": [
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ]
+        ],
+        "wfi": [
+          {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "pll1": "0x1d70c80",
+            "ctrl": "0x11",
+            "power": "0x84",
+            "reset": "0x10",
+            "gates": [
+              "0xfffcbefe",
+              "0xffff8001",
+              "0x24"
+            ]
+          }
+        ]
+      }
+    },
+    "F_burst550": {
+      "boot_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 12,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 24,
+          "app41": false,
+          "busy": 0,
+          "gate4": 1
+        },
+        "mask": "0x6"
+      },
+      "boot_no_irq": {
+        "command": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "command": "0x60",
+          "flags": [
+            1,
+            1622352704
+          ]
+        },
+        "timer_calls": 82,
+        "end": {
+          "step": "end",
+          "ARM": 450,
+          "DSP": 400,
+          "app41": true,
+          "busy": 1,
+          "gate4": 0
+        },
+        "mask": "0x20000000006"
+      },
+      "late_irq": {
+        "routed": [
+          [
+            32,
+            450
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 12,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "pll1": "0x18b1120",
+          "ctrl": "0x115",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x111",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 1,
+        "ops": [
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "DSP_request",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ]
+        ],
+        "wfi": [
+          {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "pll1": "0x1d70c80",
+            "ctrl": "0x11",
+            "power": "0x84",
+            "reset": "0x10",
+            "gates": [
+              "0xfffcbefe",
+              "0xffff8001",
+              "0x24"
+            ]
+          }
+        ]
+      },
+      "late_no_irq": {
+        "routed": [
+          [
+            32,
+            450
+          ]
+        ],
+        "signal": {
+          "step": "signal",
+          "ARM": 450,
+          "DSP": 550,
+          "app41": true,
+          "command": "0xa0",
+          "flags": [
+            1,
+            1
+          ]
+        },
+        "timer_calls": 82,
+        "before_idle": {
+          "arm": 450,
+          "dsp": 550,
+          "mask": "0x2000000002",
+          "pll1": "0x18b1120",
+          "ctrl": "0x115",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "after_idle": {
+          "arm": 24,
+          "dsp": 24,
+          "mask": "0x2000000002",
+          "pll1": "0x1d70c80",
+          "ctrl": "0x111",
+          "power": "0x0",
+          "reset": "0x10",
+          "gates": [
+            "0xfcf83424",
+            "0x8000001",
+            "0x20"
+          ]
+        },
+        "idle_enabled": 1,
+        "ops": [
+          [
+            "raw_frequency_request",
+            24
+          ],
+          [
+            "switch_ARM",
+            24
+          ],
+          [
+            "DSP_request",
+            24
+          ],
+          [
+            "frequency_guard",
+            24
+          ],
+          [
+            "SCU_STOP_requested",
+            24
+          ]
+        ],
+        "wfi": [
+          {
+            "arm": 24,
+            "dsp": 24,
+            "mask": "0x2000000002",
+            "pll1": "0x1d70c80",
+            "ctrl": "0x11",
+            "power": "0x84",
+            "reset": "0x10",
+            "gates": [
+              "0xfffcbefe",
+              "0xffff8001",
+              "0x24"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

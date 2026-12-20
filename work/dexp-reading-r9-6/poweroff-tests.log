@@ -1,0 +1,9 @@
+test_default_missing_file_and_module_keep_native_shutdown (__main__.PoweroffTests.test_default_missing_file_and_module_keep_native_shutdown) ... ok
+test_native_bitmap_reaches_damage_and_refresh_gate (__main__.PoweroffTests.test_native_bitmap_reaches_damage_and_refresh_gate) ... ok
+test_poweroff_menu_setting_does_not_change_sleep (__main__.PoweroffTests.test_poweroff_menu_setting_does_not_change_sleep) ... ok
+test_previous_gray_method_has_no_surface_damage (__main__.PoweroffTests.test_previous_gray_method_has_no_surface_damage) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 120.272s
+
+OK

@@ -1,0 +1,130 @@
+{
+  "analysis_type": "static, no patch or firmware build",
+  "modules": {
+    "SYSTEM": {
+      "sha256": "951ab3cd255ca6054f6ca1c87ce61cbe9c8372837848030c6f86ff351d7c2a0d",
+      "font_table_va": "0x6035c46c",
+      "paths": [
+        "C:\\FONT\\Font.ttf",
+        "C:\\FONT\\arial.ttf",
+        "C:\\FONT\\times.ttf",
+        "C:\\FONT\\verdana.ttf",
+        "C:\\FONT\\Font.ttf"
+      ]
+    },
+    "SYSTEM00": {
+      "sha256": "8f9b6092372fd234766241c5cbcdc4ee95b6bc4286ff8fde5f53ca965df05a8a",
+      "font_table_va": "0x6035c86c",
+      "paths": [
+        "C:\\FONT\\Font.ttf",
+        "C:\\FONT\\arial.ttf",
+        "C:\\FONT\\times.ttf",
+        "C:\\FONT\\verdana.ttf",
+        "C:\\FONT\\Font.ttf"
+      ]
+    }
+  },
+  "fresh_disassembly_words_checked": 289,
+  "regions": {
+    "options_activation": [
+      "0x60026888",
+      "0x600269d0"
+    ],
+    "font_selection_handler": [
+      "0x6002b6cc",
+      "0x6002b830"
+    ],
+    "ui_font_init": [
+      "0x600836c8",
+      "0x60083864"
+    ],
+    "startup_font_force": [
+      "0x6008eb30",
+      "0x6008eb44"
+    ],
+    "settings_font_force": [
+      "0x600272cc",
+      "0x600272e0"
+    ],
+    "options_count": [
+      "0x60027020",
+      "0x60027034"
+    ]
+  },
+  "options_entries": [
+    [
+      45651,
+      41558,
+      0
+    ],
+    [
+      45650,
+      41682,
+      0
+    ],
+    [
+      45630,
+      41686,
+      0
+    ],
+    [
+      45647,
+      41684,
+      0
+    ],
+    [
+      45644,
+      41761,
+      0
+    ],
+    [
+      45635,
+      41798,
+      0
+    ],
+    [
+      45672,
+      41683,
+      0
+    ]
+  ],
+  "font_dialog_entries": [
+    [
+      0,
+      41623,
+      0
+    ],
+    [
+      0,
+      41622,
+      0
+    ],
+    [
+      0,
+      41627,
+      0
+    ],
+    [
+      0,
+      41807,
+      0
+    ],
+    [
+      0,
+      41649,
+      0
+    ]
+  ],
+  "asserted_words": {
+    "0x6008eb34": "0xe3a00003",
+    "0x6008eb3c": "0xe5810064",
+    "0x600272d0": "0xe3a08003",
+    "0x600272d8": "0xe5808064"
+  },
+  "limits": [
+    "No arbitrary-directory font scanner implemented or located in this check.",
+    "No generic image-assignment dialog implemented or validated.",
+    "User-volume availability during initial UI-font loading needs hardware verification.",
+    "Reading-engine font registration was not retraced in this check."
+  ]
+}

@@ -1,0 +1,45 @@
+test_bmp_full_decode_strict_drive_and_cleanup (__main__.RuntimeChecks.test_bmp_full_decode_strict_drive_and_cleanup) ... ok
+test_bootstrap_trusted_payload_and_fallback (__main__.RuntimeChecks.test_bootstrap_trusted_payload_and_fallback) ... ok
+test_drive_detection (__main__.RuntimeChecks.test_drive_detection) ... ok
+test_factory_reset_and_ready_once (__main__.RuntimeChecks.test_factory_reset_and_ready_once) ... ok
+test_failed_write_preserves_previous (__main__.RuntimeChecks.test_failed_write_preserves_previous) ... ok
+test_fuzz_parser_bounds (__main__.RuntimeChecks.test_fuzz_parser_bounds) ... ok
+test_invalid_config (__main__.RuntimeChecks.test_invalid_config) ... ok
+test_native_create_window_argument_forwarding (__main__.RuntimeChecks.test_native_create_window_argument_forwarding) ... ok
+test_native_event_dispatch (__main__.RuntimeChecks.test_native_event_dispatch) ... ok
+test_native_font_validation_and_ui_fallback (__main__.RuntimeChecks.test_native_font_validation_and_ui_fallback) ... ok
+test_options_nine_ten_rows (__main__.RuntimeChecks.test_options_nine_ten_rows) ... ok
+test_picker_nested_filter_pages_and_cancel (__main__.RuntimeChecks.test_picker_nested_filter_pages_and_cancel) ... ok
+test_preview_uses_cache_and_releases_it (__main__.RuntimeChecks.test_preview_uses_cache_and_releases_it) ... ok
+test_reading_slots_and_revision (__main__.RuntimeChecks.test_reading_slots_and_revision) ... ok
+test_recovery_backup_survives_failed_repair (__main__.RuntimeChecks.test_recovery_backup_survives_failed_repair) ... ok
+test_roundtrip (__main__.RuntimeChecks.test_roundtrip) ... ok
+test_same_index_revision_branch (__main__.RuntimeChecks.test_same_index_revision_branch) ... ok
+test_save_reload_and_partial_io (__main__.RuntimeChecks.test_save_reload_and_partial_io) ... ok
+test_two_branches_and_cursor (__main__.RuntimeChecks.test_two_branches_and_cursor) ... ok
+test_utf16_paths_join (__main__.RuntimeChecks.test_utf16_paths_join) ... ok
+test_bmp_full_decode_strict_drive_and_cleanup (__main__.RuntimeChecks00.test_bmp_full_decode_strict_drive_and_cleanup) ... ok
+test_bootstrap_trusted_payload_and_fallback (__main__.RuntimeChecks00.test_bootstrap_trusted_payload_and_fallback) ... ok
+test_drive_detection (__main__.RuntimeChecks00.test_drive_detection) ... ok
+test_factory_reset_and_ready_once (__main__.RuntimeChecks00.test_factory_reset_and_ready_once) ... ok
+test_failed_write_preserves_previous (__main__.RuntimeChecks00.test_failed_write_preserves_previous) ... ok
+test_fuzz_parser_bounds (__main__.RuntimeChecks00.test_fuzz_parser_bounds) ... ok
+test_invalid_config (__main__.RuntimeChecks00.test_invalid_config) ... ok
+test_native_create_window_argument_forwarding (__main__.RuntimeChecks00.test_native_create_window_argument_forwarding) ... ok
+test_native_event_dispatch (__main__.RuntimeChecks00.test_native_event_dispatch) ... ok
+test_native_font_validation_and_ui_fallback (__main__.RuntimeChecks00.test_native_font_validation_and_ui_fallback) ... ok
+test_options_nine_ten_rows (__main__.RuntimeChecks00.test_options_nine_ten_rows) ... ok
+test_picker_nested_filter_pages_and_cancel (__main__.RuntimeChecks00.test_picker_nested_filter_pages_and_cancel) ... ok
+test_preview_uses_cache_and_releases_it (__main__.RuntimeChecks00.test_preview_uses_cache_and_releases_it) ... ok
+test_reading_slots_and_revision (__main__.RuntimeChecks00.test_reading_slots_and_revision) ... ok
+test_recovery_backup_survives_failed_repair (__main__.RuntimeChecks00.test_recovery_backup_survives_failed_repair) ... ok
+test_roundtrip (__main__.RuntimeChecks00.test_roundtrip) ... ok
+test_same_index_revision_branch (__main__.RuntimeChecks00.test_same_index_revision_branch) ... ok
+test_save_reload_and_partial_io (__main__.RuntimeChecks00.test_save_reload_and_partial_io) ... ok
+test_two_branches_and_cursor (__main__.RuntimeChecks00.test_two_branches_and_cursor) ... ok
+test_utf16_paths_join (__main__.RuntimeChecks00.test_utf16_paths_join) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 9.713s
+
+OK

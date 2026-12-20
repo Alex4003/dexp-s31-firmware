@@ -1,0 +1,13 @@
+R12.5 built modules
+test_all_temporary_vetoes_manual_and_auto (__main__.Retry.test_all_temporary_vetoes_manual_and_auto) ... ok
+test_existing_rtc_deadline_does_not_restart (__main__.Retry.test_existing_rtc_deadline_does_not_restart) ... ok
+test_native_pmu_release_does_not_need_gui_enable_all (__main__.Retry.test_native_pmu_release_does_not_need_gui_enable_all) ... ok
+test_no_reset_of_active_auto_poweroff_node (__main__.Retry.test_no_reset_of_active_auto_poweroff_node) ... ok
+test_no_window_or_low_power_does_not_rearm (__main__.Retry.test_no_window_or_low_power_does_not_rearm) ... ok
+test_patch_guards (__main__.Retry.test_patch_guards) ... ok
+test_persistent_frequency_veto_with_auto_poweroff_disabled (__main__.Retry.test_persistent_frequency_veto_with_auto_poweroff_disabled) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 35.678s
+
+OK

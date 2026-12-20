@@ -1,0 +1,137 @@
+[
+  {
+    "name": "continuous",
+    "exit_code": 0,
+    "seconds": 9.05
+  },
+  {
+    "name": "navigation",
+    "exit_code": 0,
+    "seconds": 76.91
+  },
+  {
+    "name": "catalog",
+    "exit_code": 0,
+    "seconds": 80.03
+  },
+  {
+    "name": "catalog-stress",
+    "exit_code": 0,
+    "seconds": 33.83
+  },
+  {
+    "name": "mono",
+    "exit_code": 0,
+    "seconds": 77.85
+  },
+  {
+    "name": "render",
+    "exit_code": 0,
+    "seconds": 225.2
+  },
+  {
+    "name": "picker",
+    "exit_code": 0,
+    "seconds": 164.45
+  },
+  {
+    "name": "font",
+    "exit_code": 0,
+    "seconds": 107.17
+  },
+  {
+    "name": "reading",
+    "exit_code": 0,
+    "seconds": 111.19
+  },
+  {
+    "name": "backend",
+    "exit_code": 0,
+    "seconds": 9.61
+  },
+  {
+    "name": "paratype",
+    "exit_code": 0,
+    "seconds": 87.03
+  },
+  {
+    "name": "battery",
+    "exit_code": 0,
+    "seconds": 198.76
+  },
+  {
+    "name": "poweroff",
+    "exit_code": 0,
+    "seconds": 186.81
+  },
+  {
+    "name": "poweroff-menu",
+    "exit_code": 0,
+    "seconds": 2.86
+  },
+  {
+    "name": "persistence",
+    "exit_code": 0,
+    "seconds": 7.67
+  },
+  {
+    "name": "redraw",
+    "exit_code": 0,
+    "seconds": 68.22
+  },
+  {
+    "name": "r10",
+    "exit_code": 0,
+    "seconds": 112.97
+  },
+  {
+    "name": "r10-1",
+    "exit_code": 0,
+    "seconds": 78.3
+  },
+  {
+    "name": "regression",
+    "exit_code": 0,
+    "seconds": 31.83
+  },
+  {
+    "name": "sleep",
+    "exit_code": 0,
+    "seconds": 138.22
+  },
+  {
+    "name": "retry",
+    "exit_code": 0,
+    "seconds": 44.85
+  },
+  {
+    "name": "search-power",
+    "exit_code": 0,
+    "seconds": 14.79
+  },
+  {
+    "name": "wake-keys",
+    "exit_code": 0,
+    "seconds": 27.6
+  },
+  {
+    "name": "telemetry",
+    "exit_code": 0,
+    "seconds": 7.61
+  },
+  {
+    "name": "adaptive",
+    "exit_code": 0,
+    "seconds": 45.69
+  },
+  {
+    "name": "isolation",
+    "exit_code": 0,
+    "seconds": 2.12
+  },
+  {
+    "name": "version",
+    "exit_code": 0,
+    "seconds": 2.02
+  }
+]

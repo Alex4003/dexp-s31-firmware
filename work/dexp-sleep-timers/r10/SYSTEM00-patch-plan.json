@@ -1,0 +1,36 @@
+{
+  "database": "offline-SYSTEM00",
+  "variant": "SYSTEM00",
+  "input_sha256": "63ee28d4ae282a006a1caf7a31d29e71fa3f9998e36f486a0848daa6c3c18bea",
+  "mapping": "VA = file_offset + 0x6000BE54",
+  "items": [
+    {
+      "addr": "0x60048de4",
+      "file_offset": "0x3cf90",
+      "before": "8300000a",
+      "bytes": "0000a0e1",
+      "reason": "Use normal deadline selection for manual sleep as well; remove forced 65-second update"
+    },
+    {
+      "addr": "0x60048df0",
+      "file_offset": "0x3cf9c",
+      "before": "381090e5",
+      "bytes": "840000ea",
+      "reason": "Select display deadline only when the sleep window is absent"
+    },
+    {
+      "addr": "0x60049004",
+      "file_offset": "0x3d1b0",
+      "before": "010056e3",
+      "bytes": "290000ea",
+      "reason": "Skip the no-op diagnostic dispatch; release its dead block for the helper"
+    },
+    {
+      "addr": "0x60049008",
+      "file_offset": "0x3d1b4",
+      "before": "0800001a24009de528109de533008de820309de5b010d7e19c039fe50820a0e1",
+      "bytes": "0080a0e1241090e5000051e38bffff1a381090e5040051e188ffff0a75ffffea",
+      "reason": "Window-aware display-deadline helper in dead diagnostic block"
+    }
+  ]
+}

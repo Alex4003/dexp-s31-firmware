@@ -1,0 +1,20 @@
+{
+  "SYSTEM": {
+    "original_base_sha256": "951ab3cd255ca6054f6ca1c87ce61cbe9c8372837848030c6f86ff351d7c2a0d",
+    "r9_2_misidentified_stat_address": "0x601422b0",
+    "dispatch_slot": "0x30",
+    "second_argument": "writable file information buffer, not destination filename",
+    "raw_function_hex": "7c402de90050a0e10160a0e10500a0e116fdffeb0040a0e1000054e30300000a0d10a0e10500a0e141fcffeb020000ea04108de20500a0e102fcffeb000050e30500000a7c0990e5000050e30200000a303090e5000053e30100001aff00a0e37c80bde80420a0e10610a0e10500a0e133ff2fe1f9ffffea",
+    "r9_3_has_no_rename_api": true,
+    "test": "test_native_r9_2_stat_was_not_rename executes this wrapper with backend stat"
+  },
+  "SYSTEM00": {
+    "original_base_sha256": "8f9b6092372fd234766241c5cbcdc4ee95b6bc4286ff8fde5f53ca965df05a8a",
+    "r9_2_misidentified_stat_address": "0x601424f4",
+    "dispatch_slot": "0x30",
+    "second_argument": "writable file information buffer, not destination filename",
+    "raw_function_hex": "7c402de90050a0e10160a0e10500a0e116fdffeb0040a0e1000054e30300000a0d10a0e10500a0e141fcffeb020000ea04108de20500a0e102fcffeb000050e30500000a7c0990e5000050e30200000a303090e5000053e30100001aff00a0e37c80bde80420a0e10610a0e10500a0e133ff2fe1f9ffffea",
+    "r9_3_has_no_rename_api": true,
+    "test": "test_native_r9_2_stat_was_not_rename executes this wrapper with backend stat"
+  }
+}

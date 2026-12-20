@@ -1,0 +1,60 @@
+{
+  "SYSTEM": {
+    "base_sha256": "6d90894a9aa9c4aeec4320e434aeffd3c45f92cf6b6ec6101ae6e03c7ac7948d",
+    "native_entries": {
+      "create": "0x60011d34",
+      "paint": "0x60011ed8",
+      "destroy": "0x60011cd8",
+      "resource": "0x6007579c"
+    },
+    "module_sha256": "3c077703bbe5704c94676710379ff0fcaafe76927004f0fd690a73813a8df361",
+    "module_size": 8252,
+    "virtual_resource_id": "0x7ffe",
+    "header": [
+      758,
+      1024,
+      8,
+      4,
+      52685,
+      52685,
+      52685
+    ],
+    "gray_127_maps_to": 126,
+    "root_rows": 9,
+    "root_pitch": 96,
+    "verified_by": [
+      "poweroff-verification.json",
+      "poweroff-menu-verification.json"
+    ],
+    "hardware_tested": false
+  },
+  "SYSTEM00": {
+    "base_sha256": "949ddc520c5a7e8f804e96f4c0189d4b5b7ffc6bbd956b75b1da29fdd4c9bb9a",
+    "native_entries": {
+      "create": "0x60011d34",
+      "paint": "0x60011ed8",
+      "destroy": "0x60011cd8",
+      "resource": "0x60075780"
+    },
+    "module_sha256": "97c7d4f6130a402a925c886ccd1234e8d2e16f8d5d2b0ac68e521f0963c7e943",
+    "module_size": 8252,
+    "virtual_resource_id": "0x7ffe",
+    "header": [
+      758,
+      1024,
+      8,
+      4,
+      52685,
+      52685,
+      52685
+    ],
+    "gray_127_maps_to": 126,
+    "root_rows": 10,
+    "root_pitch": 84,
+    "verified_by": [
+      "poweroff-verification.json",
+      "poweroff-menu-verification.json"
+    ],
+    "hardware_tested": false
+  }
+}

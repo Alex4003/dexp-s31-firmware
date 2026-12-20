@@ -1,0 +1,12 @@
+test_01_reproduce_previous_missing_release (test_search_power.SearchPowerTests.test_01_reproduce_previous_missing_release) ... ok
+test_02_single_branch_and_native_return_path (test_search_power.SearchPowerTests.test_02_single_branch_and_native_return_path) ... ok
+test_03_booksearch_releases_before_first_sleep_attempt (test_search_power.SearchPowerTests.test_03_booksearch_releases_before_first_sleep_attempt) ... ok
+test_04_bookshelf_still_balanced (test_search_power.SearchPowerTests.test_04_bookshelf_still_balanced) ... ok
+test_05_acquired_without_results (test_search_power.SearchPowerTests.test_05_acquired_without_results) ... ok
+test_06_early_exits_must_not_release_another_owners_request (test_search_power.SearchPowerTests.test_06_early_exits_must_not_release_another_owners_request) ... ok
+test_07_other_pmu_owners_unmodified (test_search_power.SearchPowerTests.test_07_other_pmu_owners_unmodified) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 18.358s
+
+OK

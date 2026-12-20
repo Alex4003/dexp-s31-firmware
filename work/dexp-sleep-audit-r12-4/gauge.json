@@ -1,0 +1,1346 @@
+{
+  "cpu": "ARM926EJ-S",
+  "physical_device_tested": false,
+  "fixtures": [
+    "ADC registers, delays and peripheral clock gate",
+    "other periodic drivers masked in ADC test",
+    "VBUS absent, fixed samples and initial filter in indicator test",
+    "manual sleep with window present, auto-off disabled, RTC 12:34:37",
+    "I2C transport, OS locks and poweroff event per test_sleep.VM"
+  ],
+  "note": "The two experiments are independent. Synthetic samples do not establish device conditions or current draw.",
+  "results": {
+    "R11": {
+      "SYSTEM": {
+        "sha256": "09c3424ef955f4f029a1bc6401cedd65bc5159de85c17c03b1a872e99bb662f3",
+        "addresses": {
+          "callback": "0x60049c48",
+          "icon": "0x60359c74",
+          "level": "0x6035a9e0",
+          "samples": "0x60495bd4",
+          "raw_adc": "0x6035cac6",
+          "thresholds": "0x602e0fc4",
+          "tick_service": "0x602b44f8",
+          "table": "0x6041e6c0",
+          "adc_poll": "0x60092f04",
+          "mask": "0x6035d68a"
+        },
+        "threshold_table": [
+          557,
+          574,
+          585,
+          595,
+          627
+        ],
+        "adc_experiment": {
+          "initial_channel_buffer_hex": "00000000000000000000",
+          "channel_0_per_tick": [
+            0,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            610
+          ],
+          "busy_8_ticks_kept_all_channels_and_index": true,
+          "after_ready_8_ticks": 550
+        },
+        "indicator_and_rtc": [
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 0,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 535,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 560,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 561,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 603,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 579,
+                "icon": 2
+              },
+              {
+                "call": 8,
+                "mean": 561,
+                "icon": 1
+              },
+              {
+                "call": 12,
+                "mean": 561,
+                "icon": 1
+              }
+            ],
+            "rtc": {
+              "alarm_minutes": 10
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 612,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "alarm_minutes": 300
+            }
+          },
+          {
+            "initial_mean": 580,
+            "initial_icon": 2,
+            "held_raw_adc": 560,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 577,
+                "icon": 2
+              },
+              {
+                "call": 5,
+                "mean": 567,
+                "icon": 1
+              },
+              {
+                "call": 8,
+                "mean": 560,
+                "icon": 1
+              },
+              {
+                "call": 12,
+                "mean": 560,
+                "icon": 1
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          }
+        ]
+      },
+      "SYSTEM00": {
+        "sha256": "9f6b7b8ed87d3ab1b9bf6601507dad141ad2a7b961b82b0231c61274e110c498",
+        "addresses": {
+          "callback": "0x60049c38",
+          "icon": "0x60359ec8",
+          "level": "0x6035ade0",
+          "samples": "0x60496014",
+          "raw_adc": "0x6035cec6",
+          "thresholds": "0x602e1208",
+          "tick_service": "0x602b473c",
+          "table": "0x6041eb00",
+          "adc_poll": "0x60092fac",
+          "mask": "0x6035da8a"
+        },
+        "threshold_table": [
+          557,
+          574,
+          585,
+          595,
+          627
+        ],
+        "adc_experiment": {
+          "initial_channel_buffer_hex": "00000000000000000000",
+          "channel_0_per_tick": [
+            0,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            610
+          ],
+          "busy_8_ticks_kept_all_channels_and_index": true,
+          "after_ready_8_ticks": 550
+        },
+        "indicator_and_rtc": [
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 0,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 535,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 560,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 561,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 603,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 579,
+                "icon": 2
+              },
+              {
+                "call": 8,
+                "mean": 561,
+                "icon": 1
+              },
+              {
+                "call": 12,
+                "mean": 561,
+                "icon": 1
+              }
+            ],
+            "rtc": {
+              "alarm_minutes": 10
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 612,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "alarm_minutes": 300
+            }
+          },
+          {
+            "initial_mean": 580,
+            "initial_icon": 2,
+            "held_raw_adc": 560,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 577,
+                "icon": 2
+              },
+              {
+                "call": 5,
+                "mean": 567,
+                "icon": 1
+              },
+              {
+                "call": 8,
+                "mean": 560,
+                "icon": 1
+              },
+              {
+                "call": 12,
+                "mean": 560,
+                "icon": 1
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          }
+        ]
+      }
+    },
+    "R11.1": {
+      "SYSTEM": {
+        "sha256": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "addresses": {
+          "callback": "0x60049c48",
+          "icon": "0x60359c74",
+          "level": "0x6035a9e0",
+          "samples": "0x60495bd4",
+          "raw_adc": "0x6035cac6",
+          "thresholds": "0x602e0fc4",
+          "tick_service": "0x602b44f8",
+          "table": "0x6041e6c0",
+          "adc_poll": "0x60092f04",
+          "mask": "0x6035d68a"
+        },
+        "threshold_table": [
+          557,
+          574,
+          585,
+          595,
+          627
+        ],
+        "adc_experiment": {
+          "initial_channel_buffer_hex": "00000000000000000000",
+          "channel_0_per_tick": [
+            0,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            610
+          ],
+          "busy_8_ticks_kept_all_channels_and_index": true,
+          "after_ready_8_ticks": 550
+        },
+        "indicator_and_rtc": [
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 0,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 535,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 560,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 561,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 603,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 579,
+                "icon": 2
+              },
+              {
+                "call": 8,
+                "mean": 561,
+                "icon": 1
+              },
+              {
+                "call": 12,
+                "mean": 561,
+                "icon": 1
+              }
+            ],
+            "rtc": {
+              "alarm_minutes": 10
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 612,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "alarm_minutes": 300
+            }
+          },
+          {
+            "initial_mean": 580,
+            "initial_icon": 2,
+            "held_raw_adc": 560,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 577,
+                "icon": 2
+              },
+              {
+                "call": 5,
+                "mean": 567,
+                "icon": 1
+              },
+              {
+                "call": 8,
+                "mean": 560,
+                "icon": 1
+              },
+              {
+                "call": 12,
+                "mean": 560,
+                "icon": 1
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          }
+        ]
+      },
+      "SYSTEM00": {
+        "sha256": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3",
+        "addresses": {
+          "callback": "0x60049c38",
+          "icon": "0x60359ec8",
+          "level": "0x6035ade0",
+          "samples": "0x60496014",
+          "raw_adc": "0x6035cec6",
+          "thresholds": "0x602e1208",
+          "tick_service": "0x602b473c",
+          "table": "0x6041eb00",
+          "adc_poll": "0x60092fac",
+          "mask": "0x6035da8a"
+        },
+        "threshold_table": [
+          557,
+          574,
+          585,
+          595,
+          627
+        ],
+        "adc_experiment": {
+          "initial_channel_buffer_hex": "00000000000000000000",
+          "channel_0_per_tick": [
+            0,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            610
+          ],
+          "busy_8_ticks_kept_all_channels_and_index": true,
+          "after_ready_8_ticks": 550
+        },
+        "indicator_and_rtc": [
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 0,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 535,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 560,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 561,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 603,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 579,
+                "icon": 2
+              },
+              {
+                "call": 8,
+                "mean": 561,
+                "icon": 1
+              },
+              {
+                "call": 12,
+                "mean": 561,
+                "icon": 1
+              }
+            ],
+            "rtc": {
+              "alarm_minutes": 10
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 612,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "alarm_minutes": 300
+            }
+          },
+          {
+            "initial_mean": 580,
+            "initial_icon": 2,
+            "held_raw_adc": 560,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 577,
+                "icon": 2
+              },
+              {
+                "call": 5,
+                "mean": 567,
+                "icon": 1
+              },
+              {
+                "call": 8,
+                "mean": 560,
+                "icon": 1
+              },
+              {
+                "call": 12,
+                "mean": 560,
+                "icon": 1
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          }
+        ]
+      }
+    },
+    "R12.4": {
+      "SYSTEM": {
+        "sha256": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "addresses": {
+          "callback": "0x60049c48",
+          "icon": "0x60359c74",
+          "level": "0x6035a9e0",
+          "samples": "0x60495bd4",
+          "raw_adc": "0x6035cac6",
+          "thresholds": "0x602e0fc4",
+          "tick_service": "0x602b44f8",
+          "table": "0x6041e6c0",
+          "adc_poll": "0x60092f04",
+          "mask": "0x6035d68a"
+        },
+        "threshold_table": [
+          557,
+          574,
+          585,
+          595,
+          627
+        ],
+        "adc_experiment": {
+          "initial_channel_buffer_hex": "00000000000000000000",
+          "channel_0_per_tick": [
+            0,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            610
+          ],
+          "busy_8_ticks_kept_all_channels_and_index": true,
+          "after_ready_8_ticks": 550
+        },
+        "indicator_and_rtc": [
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 0,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 535,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 560,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 561,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 603,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 579,
+                "icon": 2
+              },
+              {
+                "call": 8,
+                "mean": 561,
+                "icon": 1
+              },
+              {
+                "call": 12,
+                "mean": 561,
+                "icon": 1
+              }
+            ],
+            "rtc": {
+              "alarm_minutes": 10
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 612,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "alarm_minutes": 300
+            }
+          },
+          {
+            "initial_mean": 580,
+            "initial_icon": 2,
+            "held_raw_adc": 560,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 577,
+                "icon": 2
+              },
+              {
+                "call": 5,
+                "mean": 567,
+                "icon": 1
+              },
+              {
+                "call": 8,
+                "mean": 560,
+                "icon": 1
+              },
+              {
+                "call": 12,
+                "mean": 560,
+                "icon": 1
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          }
+        ]
+      },
+      "SYSTEM00": {
+        "sha256": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46",
+        "addresses": {
+          "callback": "0x60049c38",
+          "icon": "0x60359ec8",
+          "level": "0x6035ade0",
+          "samples": "0x60496014",
+          "raw_adc": "0x6035cec6",
+          "thresholds": "0x602e1208",
+          "tick_service": "0x602b473c",
+          "table": "0x6041eb00",
+          "adc_poll": "0x60092fac",
+          "mask": "0x6035da8a"
+        },
+        "threshold_table": [
+          557,
+          574,
+          585,
+          595,
+          627
+        ],
+        "adc_experiment": {
+          "initial_channel_buffer_hex": "00000000000000000000",
+          "channel_0_per_tick": [
+            0,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            602,
+            610
+          ],
+          "busy_8_ticks_kept_all_channels_and_index": true,
+          "after_ready_8_ticks": 550
+        },
+        "indicator_and_rtc": [
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 0,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 535,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 560,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 561,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 603,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 579,
+                "icon": 2
+              },
+              {
+                "call": 8,
+                "mean": 561,
+                "icon": 1
+              },
+              {
+                "call": 12,
+                "mean": 561,
+                "icon": 1
+              }
+            ],
+            "rtc": {
+              "alarm_minutes": 10
+            }
+          },
+          {
+            "initial_mean": 610,
+            "initial_icon": 4,
+            "held_raw_adc": 612,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 5,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 8,
+                "mean": 610,
+                "icon": 4
+              },
+              {
+                "call": 12,
+                "mean": 610,
+                "icon": 4
+              }
+            ],
+            "rtc": {
+              "alarm_minutes": 300
+            }
+          },
+          {
+            "initial_mean": 580,
+            "initial_icon": 2,
+            "held_raw_adc": 560,
+            "observed": [
+              {
+                "call": 1,
+                "mean": 577,
+                "icon": 2
+              },
+              {
+                "call": 5,
+                "mean": 567,
+                "icon": 1
+              },
+              {
+                "call": 8,
+                "mean": 560,
+                "icon": 1
+              },
+              {
+                "call": 12,
+                "mean": 560,
+                "icon": 1
+              }
+            ],
+            "rtc": {
+              "countdown_seconds": 28
+            }
+          }
+        ]
+      }
+    }
+  }
+}

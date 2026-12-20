@@ -1,0 +1,5058 @@
+{
+  "screens": [
+    {
+      "canonical": 1610684232,
+      "entry": 1610684232,
+      "end": 1610685288,
+      "win_register": 5,
+      "list_register": 4,
+      "text_calls": 3,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1610789948,
+      "entry": 1610789936,
+      "end": 1610790592,
+      "win_register": 4,
+      "list_register": 6,
+      "text_calls": 2,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1610885552,
+      "entry": 1610885540,
+      "end": 1610887588,
+      "win_register": 5,
+      "list_register": 4,
+      "text_calls": 8,
+      "class": "list"
+    },
+    {
+      "canonical": 1610889616,
+      "entry": 1610889604,
+      "end": 1610891896,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1610893664,
+      "entry": 1610893652,
+      "end": 1610895020,
+      "win_register": 5,
+      "list_register": 4,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611225480,
+      "entry": 1611225648,
+      "end": 1611226132,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611227132,
+      "entry": 1611227300,
+      "end": 1611227788,
+      "win_register": 5,
+      "list_register": 4,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611228604,
+      "entry": 1611228772,
+      "end": 1611229656,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 1,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611229772,
+      "entry": 1611229940,
+      "end": 1611230656,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 2,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611232420,
+      "entry": 1611232588,
+      "end": 1611232836,
+      "win_register": 6,
+      "list_register": 4,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611235692,
+      "entry": 1611235860,
+      "end": 1611235964,
+      "win_register": null,
+      "list_register": null,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611239576,
+      "entry": 1611239744,
+      "end": 1611240396,
+      "win_register": 6,
+      "list_register": 4,
+      "text_calls": 3,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611240608,
+      "entry": 1611240776,
+      "end": 1611241192,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611242304,
+      "entry": 1611242472,
+      "end": 1611243092,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611244740,
+      "entry": 1611244908,
+      "end": 1611245424,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 3,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611422112,
+      "entry": 1611422280,
+      "end": 1611425024,
+      "win_register": 5,
+      "list_register": 4,
+      "text_calls": 10,
+      "class": "list"
+    },
+    {
+      "canonical": 1611444404,
+      "entry": 1611444572,
+      "end": 1611445644,
+      "win_register": 5,
+      "list_register": 4,
+      "text_calls": 3,
+      "class": "list"
+    },
+    {
+      "canonical": 1611448560,
+      "entry": 1611448728,
+      "end": 1611449992,
+      "win_register": 5,
+      "list_register": 4,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611571372,
+      "entry": 1611571540,
+      "end": 1611572320,
+      "win_register": 8,
+      "list_register": null,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611572660,
+      "entry": 1611572828,
+      "end": 1611574328,
+      "win_register": 5,
+      "list_register": 4,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611574160,
+      "entry": 1611574328,
+      "end": 1611575860,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 13,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611585232,
+      "entry": 1611585764,
+      "end": 1611586204,
+      "win_register": 6,
+      "list_register": 8,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611585672,
+      "entry": 1611586204,
+      "end": 1611587360,
+      "win_register": 4,
+      "list_register": 6,
+      "text_calls": 12,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611596236,
+      "entry": 1611596816,
+      "end": 1611599004,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 10,
+      "class": "list"
+    },
+    {
+      "canonical": 1611602240,
+      "entry": 1611602820,
+      "end": 1611603976,
+      "win_register": 8,
+      "list_register": 4,
+      "text_calls": 4,
+      "class": "list"
+    },
+    {
+      "canonical": 1611605408,
+      "entry": 1611605988,
+      "end": 1611606528,
+      "win_register": 4,
+      "list_register": null,
+      "text_calls": 4,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611610892,
+      "entry": 1611611472,
+      "end": 1611612476,
+      "win_register": 5,
+      "list_register": 4,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611614220,
+      "entry": 1611614800,
+      "end": 1611616324,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 5,
+      "class": "list"
+    },
+    {
+      "canonical": 1611670860,
+      "entry": 1611671440,
+      "end": 1611674444,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 6,
+      "class": "list"
+    },
+    {
+      "canonical": 1611674892,
+      "entry": 1611675472,
+      "end": 1611675724,
+      "win_register": 4,
+      "list_register": null,
+      "text_calls": 1,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611683392,
+      "entry": 1611683972,
+      "end": 1611687228,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 6,
+      "class": "list"
+    },
+    {
+      "canonical": 1611687704,
+      "entry": 1611688284,
+      "end": 1611689376,
+      "win_register": 4,
+      "list_register": null,
+      "text_calls": 2,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611689812,
+      "entry": 1611690392,
+      "end": 1611692516,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 6,
+      "class": "list"
+    },
+    {
+      "canonical": 1611695240,
+      "entry": 1611695820,
+      "end": 1611697648,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611699064,
+      "entry": 1611699644,
+      "end": 1611703360,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611705832,
+      "entry": 1611706412,
+      "end": 1611706656,
+      "win_register": 4,
+      "list_register": 5,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611710116,
+      "entry": 1611710696,
+      "end": 1611711668,
+      "win_register": 5,
+      "list_register": 4,
+      "text_calls": 3,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611711088,
+      "entry": 1611711668,
+      "end": 1611712312,
+      "win_register": 4,
+      "list_register": 6,
+      "text_calls": 1,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611714456,
+      "entry": 1611715036,
+      "end": 1611715220,
+      "win_register": 4,
+      "list_register": null,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611719844,
+      "entry": 1611720424,
+      "end": 1611722848,
+      "win_register": 4,
+      "list_register": null,
+      "text_calls": 0,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611904640,
+      "entry": 1611905220,
+      "end": 1611906192,
+      "win_register": 6,
+      "list_register": 4,
+      "text_calls": 6,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611914248,
+      "entry": 1611914828,
+      "end": 1611915648,
+      "win_register": 5,
+      "list_register": 4,
+      "text_calls": 2,
+      "class": "dialog"
+    },
+    {
+      "canonical": 1611915520,
+      "entry": 1611916100,
+      "end": 1611917264,
+      "win_register": null,
+      "list_register": null,
+      "text_calls": 2,
+      "class": "dialog"
+    }
+  ],
+  "patches": [
+    {
+      "address": 1610684508,
+      "before": 3942752351,
+      "after": 3942784463,
+      "adapter": 1611239328
+    },
+    {
+      "address": 1610684836,
+      "before": 3942753679,
+      "after": 3942783352,
+      "adapter": 1611235212
+    },
+    {
+      "address": 1610685176,
+      "before": 3942752184,
+      "after": 3942694864,
+      "adapter": 1610881600
+    },
+    {
+      "address": 1610790292,
+      "before": 3942725905,
+      "after": 3942755134,
+      "adapter": 1611227796
+    },
+    {
+      "address": 1610790476,
+      "before": 3942725912,
+      "after": 3942653696,
+      "adapter": 1610822228
+    },
+    {
+      "address": 1610885844,
+      "before": 3942702017,
+      "after": 3959387356,
+      "adapter": 1610743372
+    },
+    {
+      "address": 1610885912,
+      "before": 3942702000,
+      "after": 3959387339,
+      "adapter": 1610743372
+    },
+    {
+      "address": 1610885968,
+      "before": 3942701986,
+      "after": 3959387325,
+      "adapter": 1610743372
+    },
+    {
+      "address": 1610886792,
+      "before": 3942701577,
+      "after": 3959398147,
+      "adapter": 1610787484
+    },
+    {
+      "address": 1610886896,
+      "before": 3942701551,
+      "after": 3959398121,
+      "adapter": 1610787484
+    },
+    {
+      "address": 1610887012,
+      "before": 3942701522,
+      "after": 3959398092,
+      "adapter": 1610787484
+    },
+    {
+      "address": 1610887100,
+      "before": 3942703113,
+      "after": 3942657279,
+      "adapter": 1610933184
+    },
+    {
+      "address": 1610887204,
+      "before": 3942703087,
+      "after": 3942657253,
+      "adapter": 1610933184
+    },
+    {
+      "address": 1611229632,
+      "before": 3959393083,
+      "after": 3959312494,
+      "adapter": 1610787712
+    },
+    {
+      "address": 1611230480,
+      "before": 3959392871,
+      "after": 3959312282,
+      "adapter": 1610787712
+    },
+    {
+      "address": 1611230620,
+      "before": 3959392836,
+      "after": 3959312247,
+      "adapter": 1610787712
+    },
+    {
+      "address": 1611240152,
+      "before": 3959390453,
+      "after": 3959346289,
+      "adapter": 1610933412
+    },
+    {
+      "address": 1611240220,
+      "before": 3959392049,
+      "after": 3959420335,
+      "adapter": 1611229664
+    },
+    {
+      "address": 1611240352,
+      "before": 3959390659,
+      "after": 3959333332,
+      "adapter": 1610881784
+    },
+    {
+      "address": 1611245240,
+      "before": 3959389181,
+      "after": 3959308592,
+      "adapter": 1610787712
+    },
+    {
+      "address": 1611245316,
+      "before": 3959389162,
+      "after": 3959308573,
+      "adapter": 1610787712
+    },
+    {
+      "address": 1611245384,
+      "before": 3959389145,
+      "after": 3959308556,
+      "adapter": 1610787712
+    },
+    {
+      "address": 1611422596,
+      "before": 3959345045,
+      "after": 3959253168,
+      "adapter": 1610743372
+    },
+    {
+      "address": 1611422728,
+      "before": 3959345012,
+      "after": 3959253135,
+      "adapter": 1610743372
+    },
+    {
+      "address": 1611422820,
+      "before": 3959346198,
+      "after": 3959252109,
+      "adapter": 1610739360
+    },
+    {
+      "address": 1611423416,
+      "before": 3959344637,
+      "after": 3959263991,
+      "adapter": 1610787484
+    },
+    {
+      "address": 1611423608,
+      "before": 3959344589,
+      "after": 3959263943,
+      "adapter": 1610787484
+    },
+    {
+      "address": 1611423928,
+      "before": 3959344712,
+      "after": 3959252835,
+      "adapter": 1610743372
+    },
+    {
+      "address": 1611424060,
+      "before": 3959344679,
+      "after": 3959252802,
+      "adapter": 1610743372
+    },
+    {
+      "address": 1611424152,
+      "before": 3959345865,
+      "after": 3959251776,
+      "adapter": 1610739360
+    },
+    {
+      "address": 1611424780,
+      "before": 3959344296,
+      "after": 3959263650,
+      "adapter": 1610787484
+    },
+    {
+      "address": 1611424880,
+      "before": 3959344271,
+      "after": 3959263625,
+      "adapter": 1610787484
+    },
+    {
+      "address": 1611445204,
+      "before": 3959339190,
+      "after": 3959258544,
+      "adapter": 1610787484
+    },
+    {
+      "address": 1611445340,
+      "before": 3959339359,
+      "after": 3959247482,
+      "adapter": 1610743372
+    },
+    {
+      "address": 1611445536,
+      "before": 3959339245,
+      "after": 3959371930,
+      "adapter": 1611241360
+    },
+    {
+      "address": 1611574712,
+      "before": 3942678629,
+      "after": 3959338133,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611574764,
+      "before": 3942678616,
+      "after": 3959338120,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611574812,
+      "before": 3942678604,
+      "after": 3959338108,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611574864,
+      "before": 3942678591,
+      "after": 3959338095,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611575020,
+      "before": 3942678552,
+      "after": 3959338056,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611575084,
+      "before": 3942678536,
+      "after": 3959338040,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611575136,
+      "before": 3942678523,
+      "after": 3959338027,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611575188,
+      "before": 3942678510,
+      "after": 3959338014,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611575292,
+      "before": 3942678484,
+      "after": 3959337988,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611575528,
+      "before": 3942678425,
+      "after": 3959337929,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611575592,
+      "before": 3942678409,
+      "after": 3959337913,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611575668,
+      "before": 3942678390,
+      "after": 3959337894,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611575732,
+      "before": 3942678374,
+      "after": 3959337878,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611586580,
+      "before": 3942675662,
+      "after": 3959335166,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611586616,
+      "before": 3942675653,
+      "after": 3959335157,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611586652,
+      "before": 3942675644,
+      "after": 3959335148,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611586688,
+      "before": 3942675635,
+      "after": 3959335139,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611586732,
+      "before": 3942675564,
+      "after": 3959333286,
+      "adapter": 1611227980
+    },
+    {
+      "address": 1611587064,
+      "before": 3942675481,
+      "after": 3959333203,
+      "adapter": 1611227980
+    },
+    {
+      "address": 1611587112,
+      "before": 3942675469,
+      "after": 3959333191,
+      "adapter": 1611227980
+    },
+    {
+      "address": 1611587152,
+      "before": 3942675519,
+      "after": 3959335023,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611587196,
+      "before": 3942675448,
+      "after": 3959333170,
+      "adapter": 1611227980
+    },
+    {
+      "address": 1611587236,
+      "before": 3942675498,
+      "after": 3959335002,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611587280,
+      "before": 3942675377,
+      "after": 3959211051,
+      "adapter": 1610739588
+    },
+    {
+      "address": 1611587344,
+      "before": 3942675471,
+      "after": 3959334975,
+      "adapter": 1611235348
+    },
+    {
+      "address": 1611597800,
+      "before": 3959301041,
+      "after": 3959246635,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611597860,
+      "before": 3959302438,
+      "after": 3942648738,
+      "adapter": 1611609780
+    },
+    {
+      "address": 1611598084,
+      "before": 3959300970,
+      "after": 3959246564,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611598152,
+      "before": 3959300953,
+      "after": 3959246547,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611598232,
+      "before": 3959300933,
+      "after": 3959246527,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611598300,
+      "before": 3959300916,
+      "after": 3959246510,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611598468,
+      "before": 3959302286,
+      "after": 3942648586,
+      "adapter": 1611609780
+    },
+    {
+      "address": 1611598600,
+      "before": 3959301044,
+      "after": 3942670839,
+      "adapter": 1611698924
+    },
+    {
+      "address": 1611598776,
+      "before": 3959301000,
+      "after": 3942670795,
+      "adapter": 1611698924
+    },
+    {
+      "address": 1611598984,
+      "before": 3959300883,
+      "after": 3942678437,
+      "adapter": 1611729700
+    },
+    {
+      "address": 1611603520,
+      "before": 3959299611,
+      "after": 3942668747,
+      "adapter": 1611695476
+    },
+    {
+      "address": 1611603592,
+      "before": 3959299593,
+      "after": 3942668729,
+      "adapter": 1611695476
+    },
+    {
+      "address": 1611603780,
+      "before": 3959299749,
+      "after": 3959380830,
+      "adapter": 1611435204
+    },
+    {
+      "address": 1611603956,
+      "before": 3959299640,
+      "after": 3959378983,
+      "adapter": 1611427992
+    },
+    {
+      "address": 1611606264,
+      "before": 3959299128,
+      "after": 3959380192,
+      "adapter": 1611435136
+    },
+    {
+      "address": 1611606316,
+      "before": 3959299115,
+      "after": 3959380179,
+      "adapter": 1611435136
+    },
+    {
+      "address": 1611606420,
+      "before": 3959299089,
+      "after": 3959380153,
+      "adapter": 1611435136
+    },
+    {
+      "address": 1611606484,
+      "before": 3959299073,
+      "after": 3959380137,
+      "adapter": 1611435136
+    },
+    {
+      "address": 1611615128,
+      "before": 3959296912,
+      "after": 3942666707,
+      "adapter": 1611698924
+    },
+    {
+      "address": 1611615740,
+      "before": 3959296556,
+      "after": 3959242150,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611615808,
+      "before": 3959296539,
+      "after": 3959242133,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611615976,
+      "before": 3959297909,
+      "after": 3959421425,
+      "adapter": 1611609780
+    },
+    {
+      "address": 1611616116,
+      "before": 3959296600,
+      "after": 3942674154,
+      "adapter": 1611729700
+    },
+    {
+      "address": 1611672936,
+      "before": 3959282257,
+      "after": 3959227851,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611673192,
+      "before": 3959283605,
+      "after": 3959407121,
+      "adapter": 1611609780
+    },
+    {
+      "address": 1611673468,
+      "before": 3959282327,
+      "after": 3942652122,
+      "adapter": 1611698924
+    },
+    {
+      "address": 1611673732,
+      "before": 3959282058,
+      "after": 3959227652,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611673988,
+      "before": 3959281994,
+      "after": 3959227588,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611674424,
+      "before": 3959282023,
+      "after": 3942659577,
+      "adapter": 1611729700
+    },
+    {
+      "address": 1611675704,
+      "before": 3959281768,
+      "after": 3959362832,
+      "adapter": 1611435136
+    },
+    {
+      "address": 1611684620,
+      "before": 3959279539,
+      "after": 3942649334,
+      "adapter": 1611698924
+    },
+    {
+      "address": 1611684992,
+      "before": 3959279446,
+      "after": 3942649241,
+      "adapter": 1611698924
+    },
+    {
+      "address": 1611686196,
+      "before": 3959278942,
+      "after": 3959224536,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611686688,
+      "before": 3959278957,
+      "after": 3942656511,
+      "adapter": 1611729700
+    },
+    {
+      "address": 1611686952,
+      "before": 3959278753,
+      "after": 3959224347,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611687208,
+      "before": 3959278689,
+      "after": 3959224283,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611689084,
+      "before": 3959278423,
+      "after": 3959359487,
+      "adapter": 1611435136
+    },
+    {
+      "address": 1611689360,
+      "before": 3959278354,
+      "after": 3959359418,
+      "adapter": 1611435136
+    },
+    {
+      "address": 1611691004,
+      "before": 3959277943,
+      "after": 3942647738,
+      "adapter": 1611698924
+    },
+    {
+      "address": 1611691448,
+      "before": 3959277832,
+      "after": 3942647627,
+      "adapter": 1611698924
+    },
+    {
+      "address": 1611691764,
+      "before": 3959277550,
+      "after": 3959223144,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611691856,
+      "before": 3959277527,
+      "after": 3959223121,
+      "adapter": 1610892444
+    },
+    {
+      "address": 1611691992,
+      "before": 3959279106,
+      "after": 3959361822,
+      "adapter": 1611447384
+    },
+    {
+      "address": 1611692404,
+      "before": 3959277528,
+      "after": 3942655082,
+      "adapter": 1611729700
+    },
+    {
+      "address": 1611711156,
+      "before": 3959421734,
+      "after": 3959354043,
+      "adapter": 1611435432
+    },
+    {
+      "address": 1611711228,
+      "before": 3959421716,
+      "after": 3959354025,
+      "adapter": 1611435432
+    },
+    {
+      "address": 1611711648,
+      "before": 3959272717,
+      "after": 3959352117,
+      "adapter": 1611428220
+    },
+    {
+      "address": 1611711980,
+      "before": 3959421528,
+      "after": 3959356882,
+      "adapter": 1611447612
+    },
+    {
+      "address": 1611905456,
+      "before": 3959224330,
+      "after": 3959251615,
+      "adapter": 1611220020
+    },
+    {
+      "address": 1611905636,
+      "before": 3959224082,
+      "after": 3959179918,
+      "adapter": 1610933412
+    },
+    {
+      "address": 1611905680,
+      "before": 3959225684,
+      "after": 3959253970,
+      "adapter": 1611229664
+    },
+    {
+      "address": 1611905808,
+      "before": 3959224039,
+      "after": 3959179875,
+      "adapter": 1610933412
+    },
+    {
+      "address": 1611905848,
+      "before": 3959225642,
+      "after": 3959253928,
+      "adapter": 1611229664
+    },
+    {
+      "address": 1611906152,
+      "before": 3959225566,
+      "after": 3959253852,
+      "adapter": 1611229664
+    },
+    {
+      "address": 1611915340,
+      "before": 3959221656,
+      "after": 3959249152,
+      "adapter": 1611220052
+    },
+    {
+      "address": 1611915492,
+      "before": 3959221618,
+      "after": 3959249114,
+      "adapter": 1611220052
+    },
+    {
+      "address": 1611917148,
+      "before": 3959222817,
+      "after": 3959254084,
+      "adapter": 1611241588
+    },
+    {
+      "address": 1611917204,
+      "before": 3959222803,
+      "after": 3959254070,
+      "adapter": 1611241588
+    },
+    {
+      "address": 1611567000,
+      "before": 3959302189,
+      "after": 3942657455,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611567208,
+      "before": 3959302137,
+      "after": 3942657403,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611567548,
+      "before": 3959302052,
+      "after": 3942657318,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611567760,
+      "before": 3959301999,
+      "after": 3942657265,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611671732,
+      "before": 3959276006,
+      "after": 3959408488,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611672124,
+      "before": 3959275908,
+      "after": 3959408390,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611672452,
+      "before": 3959275826,
+      "after": 3959408308,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611684300,
+      "before": 3959272864,
+      "after": 3959405346,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611685348,
+      "before": 3959272602,
+      "after": 3959405084,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611685680,
+      "before": 3959272519,
+      "after": 3959405001,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611688600,
+      "before": 3959271789,
+      "after": 3959404271,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611690684,
+      "before": 3959271268,
+      "after": 3959403750,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611690948,
+      "before": 3959271202,
+      "after": 3959403684,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611696128,
+      "before": 3959269907,
+      "after": 3959402389,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611696336,
+      "before": 3959269855,
+      "after": 3959402337,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611696584,
+      "before": 3959269793,
+      "after": 3959402275,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611696956,
+      "before": 3959269700,
+      "after": 3959402182,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611699968,
+      "before": 3959268947,
+      "after": 3959401429,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611700008,
+      "before": 3959268937,
+      "after": 3959401419,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611700248,
+      "before": 3959268877,
+      "after": 3959401359,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611700428,
+      "before": 3959268832,
+      "after": 3959401314,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611700860,
+      "before": 3959268724,
+      "after": 3959401206,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611701180,
+      "before": 3959268644,
+      "after": 3959401126,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611701928,
+      "before": 3959268457,
+      "after": 3959400939,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611702208,
+      "before": 3959268387,
+      "after": 3959400869,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611702464,
+      "before": 3959268323,
+      "after": 3959400805,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611705748,
+      "before": 3959267502,
+      "after": 3959399984,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611721852,
+      "before": 3959263476,
+      "after": 3959395958,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611722540,
+      "before": 3959263304,
+      "after": 3959395786,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611722784,
+      "before": 3959263243,
+      "after": 3959395725,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1611722840,
+      "before": 3959263229,
+      "after": 3959395711,
+      "adapter": 1611613788
+    },
+    {
+      "address": 1610885732,
+      "before": 3942700905,
+      "after": 3942843022,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610885760,
+      "before": 3942700898,
+      "after": 3942843015,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610885788,
+      "before": 3942700891,
+      "after": 3942843008,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610886376,
+      "before": 3942700744,
+      "after": 3942842861,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610886460,
+      "before": 3942700723,
+      "after": 3942842840,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610886532,
+      "before": 3942700705,
+      "after": 3942842822,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610887772,
+      "before": 3942700395,
+      "after": 3942842512,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610887800,
+      "before": 3942700388,
+      "after": 3942842505,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610888092,
+      "before": 3942700315,
+      "after": 3942842432,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610888176,
+      "before": 3942700294,
+      "after": 3942842411,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610888248,
+      "before": 3942700276,
+      "after": 3942842393,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610889796,
+      "before": 3942699889,
+      "after": 3942842006,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610890000,
+      "before": 3942699838,
+      "after": 3942841955,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610890244,
+      "before": 3942699777,
+      "after": 3942841894,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610890860,
+      "before": 3942699623,
+      "after": 3942841740,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610890960,
+      "before": 3942699598,
+      "after": 3942841715,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610891564,
+      "before": 3942699447,
+      "after": 3942841564,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610891664,
+      "before": 3942699422,
+      "after": 3942841539,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610893848,
+      "before": 3942698876,
+      "after": 3942840993,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610893900,
+      "before": 3942698863,
+      "after": 3942840980,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610893964,
+      "before": 3942698847,
+      "after": 3942840964,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610894040,
+      "before": 3942698828,
+      "after": 3942840945,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610894256,
+      "before": 3942698774,
+      "after": 3942840891,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610894328,
+      "before": 3942698756,
+      "after": 3942840873,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610894540,
+      "before": 3942698703,
+      "after": 3942840820,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610894620,
+      "before": 3942698683,
+      "after": 3942840800,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1610894676,
+      "before": 3942698669,
+      "after": 3942840786,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1611422464,
+      "before": 3959343938,
+      "after": 3942708839,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1611422492,
+      "before": 3959343931,
+      "after": 3942708832,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1611423024,
+      "before": 3959343798,
+      "after": 3942708699,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1611423108,
+      "before": 3959343777,
+      "after": 3942708678,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1611423180,
+      "before": 3959343759,
+      "after": 3942708660,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1611423800,
+      "before": 3959343604,
+      "after": 3942708505,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1611423828,
+      "before": 3959343597,
+      "after": 3942708498,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1611424388,
+      "before": 3959343457,
+      "after": 3942708358,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1611424472,
+      "before": 3959343436,
+      "after": 3942708337,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1611424544,
+      "before": 3959343418,
+      "after": 3942708319,
+      "adapter": 1611674788
+    },
+    {
+      "address": 1611430684,
+      "before": 3959341883,
+      "after": 3942715224,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611430844,
+      "before": 3959341843,
+      "after": 3942715184,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611430940,
+      "before": 3959341819,
+      "after": 3942715160,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611431532,
+      "before": 3959341671,
+      "after": 3942715012,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611432220,
+      "before": 3959341499,
+      "after": 3942714840,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611432248,
+      "before": 3959341492,
+      "after": 3942714833,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611432276,
+      "before": 3959341485,
+      "after": 3942714826,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611444728,
+      "before": 3959338372,
+      "after": 3942711713,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611444756,
+      "before": 3959338365,
+      "after": 3942711706,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611444920,
+      "before": 3959338324,
+      "after": 3942711665,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611445000,
+      "before": 3959338304,
+      "after": 3942711645,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611445072,
+      "before": 3959338286,
+      "after": 3942711627,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611448996,
+      "before": 3959337305,
+      "after": 3942710646,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611449056,
+      "before": 3959337290,
+      "after": 3942710631,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611449124,
+      "before": 3959337273,
+      "after": 3942710614,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611449324,
+      "before": 3959337223,
+      "after": 3942710564,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611449536,
+      "before": 3959337170,
+      "after": 3942710511,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611449624,
+      "before": 3959337148,
+      "after": 3942710489,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611586424,
+      "before": 3959302948,
+      "after": 3942676289,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611597164,
+      "before": 3959300263,
+      "after": 3942673604,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611597192,
+      "before": 3959300256,
+      "after": 3942673597,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611597320,
+      "before": 3959300224,
+      "after": 3942673565,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611597400,
+      "before": 3959300204,
+      "after": 3942673545,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611597472,
+      "before": 3959300186,
+      "after": 3942673527,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611598388,
+      "before": 3959299957,
+      "after": 3942673298,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611603104,
+      "before": 3959298778,
+      "after": 3942672119,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611603132,
+      "before": 3959298771,
+      "after": 3942672112,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611603400,
+      "before": 3959298704,
+      "after": 3942672045,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611603448,
+      "before": 3959298692,
+      "after": 3942672033,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611603656,
+      "before": 3959298640,
+      "after": 3942671981,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611606180,
+      "before": 3959298009,
+      "after": 3942671350,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611611640,
+      "before": 3959296644,
+      "after": 3942669985,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611611704,
+      "before": 3959296628,
+      "after": 3942669969,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611611780,
+      "before": 3959296609,
+      "after": 3942669950,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611611948,
+      "before": 3959296567,
+      "after": 3942669908,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611612300,
+      "before": 3959296479,
+      "after": 3942669820,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611615052,
+      "before": 3959295791,
+      "after": 3942669132,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611615080,
+      "before": 3959295784,
+      "after": 3942669125,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611615308,
+      "before": 3959295727,
+      "after": 3942669068,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611615388,
+      "before": 3959295707,
+      "after": 3942669048,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611615460,
+      "before": 3959295689,
+      "after": 3942669030,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611615896,
+      "before": 3959295580,
+      "after": 3942668921,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611671600,
+      "before": 3959281654,
+      "after": 3942654995,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611671772,
+      "before": 3959281611,
+      "after": 3942654952,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611672204,
+      "before": 3959281503,
+      "after": 3942654844,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611672532,
+      "before": 3959281421,
+      "after": 3942654762,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611684168,
+      "before": 3959278512,
+      "after": 3942651853,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611684340,
+      "before": 3959278469,
+      "after": 3942651810,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611685428,
+      "before": 3959278197,
+      "after": 3942651538,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611685760,
+      "before": 3959278114,
+      "after": 3942651455,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611688640,
+      "before": 3959277394,
+      "after": 3942650735,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611690552,
+      "before": 3959276916,
+      "after": 3942650257,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611690724,
+      "before": 3959276873,
+      "after": 3942650214,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611691544,
+      "before": 3959276668,
+      "after": 3942650009,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611691616,
+      "before": 3959276650,
+      "after": 3942649991,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611696168,
+      "before": 3959275512,
+      "after": 3942648853,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611696400,
+      "before": 3959275454,
+      "after": 3942648795,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611696648,
+      "before": 3959275392,
+      "after": 3942648733,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611697020,
+      "before": 3959275299,
+      "after": 3942648640,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611700048,
+      "before": 3959274542,
+      "after": 3942647883,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611700100,
+      "before": 3959274529,
+      "after": 3942647870,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611700292,
+      "before": 3959274481,
+      "after": 3942647822,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611700472,
+      "before": 3959274436,
+      "after": 3942647777,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611700940,
+      "before": 3959274319,
+      "after": 3942647660,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611701260,
+      "before": 3959274239,
+      "after": 3942647580,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611701992,
+      "before": 3959274056,
+      "after": 3942647397,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611702272,
+      "before": 3959273986,
+      "after": 3942647327,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611702528,
+      "before": 3959273922,
+      "after": 3942647263,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611705688,
+      "before": 3959273132,
+      "after": 3942646473,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611715116,
+      "before": 3959270775,
+      "after": 3959421332,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611715156,
+      "before": 3959270765,
+      "after": 3959421322,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611715184,
+      "before": 3959270758,
+      "after": 3959421315,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611721060,
+      "before": 3959269289,
+      "after": 3959419846,
+      "adapter": 1611708548
+    },
+    {
+      "address": 1611671688,
+      "before": 3959281643,
+      "after": 3942655025,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611672040,
+      "before": 3959281555,
+      "after": 3942654937,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611672368,
+      "before": 3959281473,
+      "after": 3942654855,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611684256,
+      "before": 3959278501,
+      "after": 3942651883,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611685264,
+      "before": 3959278249,
+      "after": 3942651631,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611685596,
+      "before": 3959278166,
+      "after": 3942651548,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611688556,
+      "before": 3959277426,
+      "after": 3942650808,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611690640,
+      "before": 3959276905,
+      "after": 3942650287,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611690892,
+      "before": 3959276842,
+      "after": 3942650224,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611696088,
+      "before": 3959275543,
+      "after": 3942648925,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611696280,
+      "before": 3959275495,
+      "after": 3942648877,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611696532,
+      "before": 3959275432,
+      "after": 3942648814,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611696892,
+      "before": 3959275342,
+      "after": 3942648724,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611699892,
+      "before": 3959274592,
+      "after": 3942647974,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611699928,
+      "before": 3959274583,
+      "after": 3942647965,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611700208,
+      "before": 3959274513,
+      "after": 3942647895,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611700388,
+      "before": 3959274468,
+      "after": 3942647850,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611700780,
+      "before": 3959274370,
+      "after": 3942647752,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611701100,
+      "before": 3959274290,
+      "after": 3942647672,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611701864,
+      "before": 3959274099,
+      "after": 3942647481,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611702144,
+      "before": 3959274029,
+      "after": 3942647411,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611702400,
+      "before": 3959273965,
+      "after": 3942647347,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611705640,
+      "before": 3959273155,
+      "after": 3942646537,
+      "adapter": 1611708756
+    },
+    {
+      "address": 1611671644,
+      "before": 3959281676,
+      "after": 3959202312,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611671960,
+      "before": 3959281597,
+      "after": 3959202233,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611672288,
+      "before": 3959281515,
+      "after": 3959202151,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611684212,
+      "before": 3959278534,
+      "after": 3959199170,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611685180,
+      "before": 3959278292,
+      "after": 3959198928,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611685512,
+      "before": 3959278209,
+      "after": 3959198845,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611688512,
+      "before": 3959277459,
+      "after": 3959198095,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611690596,
+      "before": 3959276938,
+      "after": 3959197574,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611690836,
+      "before": 3959276878,
+      "after": 3959197514,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611696048,
+      "before": 3959275575,
+      "after": 3959196211,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611696228,
+      "before": 3959275530,
+      "after": 3959196166,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611696476,
+      "before": 3959275468,
+      "after": 3959196104,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611696828,
+      "before": 3959275380,
+      "after": 3959196016,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611699816,
+      "before": 3959274633,
+      "after": 3959195269,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611699852,
+      "before": 3959274624,
+      "after": 3959195260,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611700172,
+      "before": 3959274544,
+      "after": 3959195180,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611700348,
+      "before": 3959274500,
+      "after": 3959195136,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611700700,
+      "before": 3959274412,
+      "after": 3959195048,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611701020,
+      "before": 3959274332,
+      "after": 3959194968,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611701800,
+      "before": 3959274137,
+      "after": 3959194773,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611702080,
+      "before": 3959274067,
+      "after": 3959194703,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611702336,
+      "before": 3959274003,
+      "after": 3959194639,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611705712,
+      "before": 3959273159,
+      "after": 3959193795,
+      "adapter": 1610788996
+    },
+    {
+      "address": 1611571840,
+      "before": 3942679287,
+      "after": 3959334596,
+      "adapter": 1611218328
+    },
+    {
+      "address": 1611571920,
+      "before": 3942679267,
+      "after": 3959334576,
+      "adapter": 1611218328
+    },
+    {
+      "address": 1611572036,
+      "before": 3942679238,
+      "after": 3959334547,
+      "adapter": 1611218328
+    },
+    {
+      "address": 1611572116,
+      "before": 3942679218,
+      "after": 3959334527,
+      "adapter": 1611218328
+    },
+    {
+      "address": 1611721256,
+      "before": 3959419149,
+      "after": 3959297242,
+      "adapter": 1611218328
+    },
+    {
+      "address": 1611721416,
+      "before": 3959419109,
+      "after": 3959297202,
+      "adapter": 1611218328
+    },
+    {
+      "address": 1611721596,
+      "before": 3959419064,
+      "after": 3959297157,
+      "adapter": 1611218328
+    },
+    {
+      "address": 1611721760,
+      "before": 3959419023,
+      "after": 3959297116,
+      "adapter": 1611218328
+    },
+    {
+      "address": 1611721924,
+      "before": 3959418982,
+      "after": 3959297075,
+      "adapter": 1611218328
+    },
+    {
+      "address": 1611568028,
+      "before": 3959309094,
+      "after": 3959388156,
+      "adapter": 1611428756
+    },
+    {
+      "address": 1611568088,
+      "before": 3959308607,
+      "after": 3959236543,
+      "adapter": 1610822364
+    },
+    {
+      "address": 1611568144,
+      "before": 3959309185,
+      "after": 3959236542,
+      "adapter": 1610822416
+    },
+    {
+      "address": 1611568200,
+      "before": 3959309289,
+      "after": 3959254092,
+      "adapter": 1610892672
+    },
+    {
+      "address": 1611568288,
+      "before": 3959309029,
+      "after": 3959388091,
+      "adapter": 1611428756
+    },
+    {
+      "address": 1611568344,
+      "before": 3959308543,
+      "after": 3959236479,
+      "adapter": 1610822364
+    },
+    {
+      "address": 1611568400,
+      "before": 3959309121,
+      "after": 3959236478,
+      "adapter": 1610822416
+    },
+    {
+      "address": 1611568456,
+      "before": 3959309225,
+      "after": 3959254028,
+      "adapter": 1610892672
+    },
+    {
+      "address": 1611568836,
+      "before": 3959308892,
+      "after": 3959253946,
+      "adapter": 1610892724
+    },
+    {
+      "address": 1611568884,
+      "before": 3959308408,
+      "after": 3942656039,
+      "adapter": 1611610008
+    },
+    {
+      "address": 1611568928,
+      "before": 3959308989,
+      "after": 3942656041,
+      "adapter": 1611610060
+    },
+    {
+      "address": 1611568972,
+      "before": 3959309096,
+      "after": 3942678303,
+      "adapter": 1611699152
+    },
+    {
+      "address": 1611569048,
+      "before": 3959308839,
+      "after": 3959253893,
+      "adapter": 1610892724
+    },
+    {
+      "address": 1611569092,
+      "before": 3959308356,
+      "after": 3942655987,
+      "adapter": 1611610008
+    },
+    {
+      "address": 1611569136,
+      "before": 3959308937,
+      "after": 3942655989,
+      "adapter": 1611610060
+    },
+    {
+      "address": 1611569180,
+      "before": 3959309044,
+      "after": 3942678251,
+      "adapter": 1611699152
+    },
+    {
+      "address": 1611721308,
+      "before": 3959270774,
+      "after": 3959349836,
+      "adapter": 1611428756
+    },
+    {
+      "address": 1611721468,
+      "before": 3959270262,
+      "after": 3959198198,
+      "adapter": 1610822364
+    },
+    {
+      "address": 1611721648,
+      "before": 3959270809,
+      "after": 3959198166,
+      "adapter": 1610822416
+    },
+    {
+      "address": 1611721812,
+      "before": 3959270886,
+      "after": 3959215689,
+      "adapter": 1610892672
+    },
+    {
+      "address": 1611722012,
+      "before": 3959270598,
+      "after": 3959349660,
+      "adapter": 1611428756
+    },
+    {
+      "address": 1611722292,
+      "before": 3959270056,
+      "after": 3959197992,
+      "adapter": 1610822364
+    },
+    {
+      "address": 1611722404,
+      "before": 3959270620,
+      "after": 3959197977,
+      "adapter": 1610822416
+    },
+    {
+      "address": 1611722500,
+      "before": 3959270714,
+      "after": 3959215517,
+      "adapter": 1610892672
+    },
+    {
+      "address": 1611712280,
+      "before": 3959421453,
+      "after": 3959299500,
+      "adapter": 1611218384
+    },
+    {
+      "address": 1611897216,
+      "before": 3959417803,
+      "after": 3959259075,
+      "adapter": 1611241620
+    },
+    {
+      "address": 1611897408,
+      "before": 3959417784,
+      "after": 3959381104,
+      "adapter": 1611729928
+    },
+    {
+      "address": 1611883632,
+      "before": 3959421199,
+      "after": 3959146208,
+      "adapter": 1610776568
+    },
+    {
+      "address": 1611887256,
+      "before": 3959420293,
+      "after": 3959145302,
+      "adapter": 1610776568
+    },
+    {
+      "address": 1610887504,
+      "before": 3942701537,
+      "after": 3942847808,
+      "adapter": 1611695704
+    }
+  ],
+  "allocations": [
+    {
+      "name": "theme black text",
+      "address": 1611219100,
+      "size": 8
+    },
+    {
+      "name": "theme white text",
+      "address": 1611219108,
+      "size": 8
+    },
+    {
+      "name": "text 0x60011748 sid",
+      "address": 1611239328,
+      "size": 136
+    },
+    {
+      "name": "text 0x60011748 auto",
+      "address": 1611235212,
+      "size": 136
+    },
+    {
+      "name": "text 0x60011748 sid title",
+      "address": 1610881600,
+      "size": 184
+    },
+    {
+      "name": "text 0x6002b43c sid title",
+      "address": 1611227796,
+      "size": 184
+    },
+    {
+      "name": "text 0x6002b43c sid_auto",
+      "address": 1610822228,
+      "size": 136
+    },
+    {
+      "name": "text 0x600429b0 sid",
+      "address": 1610743372,
+      "size": 228
+    },
+    {
+      "name": "text 0x600429b0 utf16",
+      "address": 1610787484,
+      "size": 228
+    },
+    {
+      "name": "text 0x600429b0 auto",
+      "address": 1610933184,
+      "size": 228
+    },
+    {
+      "name": "text 0x600965bc utf16",
+      "address": 1610787712,
+      "size": 32
+    },
+    {
+      "name": "text 0x60099098 utf16",
+      "address": 1610933412,
+      "size": 32
+    },
+    {
+      "name": "text 0x60099098 auto",
+      "address": 1611229664,
+      "size": 32
+    },
+    {
+      "name": "text 0x60099098 sid_auto",
+      "address": 1610881784,
+      "size": 32
+    },
+    {
+      "name": "text 0x600c59a0 printf",
+      "address": 1610739360,
+      "size": 228
+    },
+    {
+      "name": "text 0x600cb0b4 ascii",
+      "address": 1611241360,
+      "size": 228
+    },
+    {
+      "name": "text 0x600eab90 sid",
+      "address": 1611235348,
+      "size": 32
+    },
+    {
+      "name": "text 0x600ed888 utf16",
+      "address": 1611227980,
+      "size": 32
+    },
+    {
+      "name": "text 0x600ed888 ascii",
+      "address": 1610739588,
+      "size": 32
+    },
+    {
+      "name": "text 0x600f01cc utf16",
+      "address": 1610892444,
+      "size": 228
+    },
+    {
+      "name": "text 0x600f01cc printf",
+      "address": 1611609780,
+      "size": 228
+    },
+    {
+      "name": "text 0x600f01cc sid",
+      "address": 1611698924,
+      "size": 228
+    },
+    {
+      "name": "text 0x600f01cc ascii",
+      "address": 1611729700,
+      "size": 228
+    },
+    {
+      "name": "text 0x600f1940 utf16",
+      "address": 1611695476,
+      "size": 228
+    },
+    {
+      "name": "text 0x600f1940 sid",
+      "address": 1611435204,
+      "size": 228
+    },
+    {
+      "name": "text 0x600f1940 ascii",
+      "address": 1611427992,
+      "size": 228
+    },
+    {
+      "name": "text 0x600f25a0 sid",
+      "address": 1611435136,
+      "size": 32
+    },
+    {
+      "name": "text 0x60106f54 auto",
+      "address": 1611447384,
+      "size": 228
+    },
+    {
+      "name": "text 0x6010bea4 sid",
+      "address": 1611435432,
+      "size": 136
+    },
+    {
+      "name": "text 0x6010bea4 ascii",
+      "address": 1611428220,
+      "size": 136
+    },
+    {
+      "name": "text 0x6010c270 sid",
+      "address": 1611447612,
+      "size": 136
+    },
+    {
+      "name": "text 0x6013b680 sid",
+      "address": 1611220020,
+      "size": 32
+    },
+    {
+      "name": "text 0x6013dc08 utf16",
+      "address": 1611220052,
+      "size": 32
+    },
+    {
+      "name": "text 0x6013e100 auto",
+      "address": 1611241588,
+      "size": 32
+    },
+    {
+      "name": "list raster 0x60073054 67",
+      "address": 1611613788,
+      "size": 208
+    },
+    {
+      "name": "list raster 0x60078810 59",
+      "address": 1611674788,
+      "size": 208
+    },
+    {
+      "name": "list raster 0x60078810 67",
+      "address": 1611708548,
+      "size": 208
+    },
+    {
+      "name": "list raster 0x6007883c 67",
+      "address": 1611708756,
+      "size": 208
+    },
+    {
+      "name": "list raster 0x60078894 67",
+      "address": 1610788996,
+      "size": 208
+    },
+    {
+      "name": "center reader label",
+      "address": 1611613996,
+      "size": 160
+    },
+    {
+      "name": "bookmark notice title",
+      "address": 1611228012,
+      "size": 20
+    },
+    {
+      "name": "reader property menus",
+      "address": 1610828640,
+      "size": 568
+    },
+    {
+      "name": "reader goto input",
+      "address": 1611579848,
+      "size": 252
+    },
+    {
+      "name": "USB list updating caption",
+      "address": 1611580100,
+      "size": 176
+    },
+    {
+      "name": "reader bookmark notice",
+      "address": 1611694436,
+      "size": 284
+    },
+    {
+      "name": "reader aligned title",
+      "address": 1611218328,
+      "size": 56
+    },
+    {
+      "name": "unified browser context menus",
+      "address": 1611687532,
+      "size": 560
+    },
+    {
+      "name": "context menu entry 0x60043990",
+      "address": 1610933444,
+      "size": 8
+    },
+    {
+      "name": "context menu entry 0x60044960",
+      "address": 1611220084,
+      "size": 8
+    },
+    {
+      "name": "context menu entry 0x600cc0f0",
+      "address": 1611229696,
+      "size": 8
+    },
+    {
+      "name": "context menu entry 0x600f3b0c",
+      "address": 1611708964,
+      "size": 8
+    },
+    {
+      "name": "context menu entry 0x60108488",
+      "address": 1610881816,
+      "size": 8
+    },
+    {
+      "name": "context menu entry 0x60109378",
+      "address": 1611614156,
+      "size": 8
+    },
+    {
+      "name": "reader white status pages 0x6007a03c",
+      "address": 1611428756,
+      "size": 52
+    },
+    {
+      "name": "reader white status pages 0x600798dc",
+      "address": 1610822364,
+      "size": 52
+    },
+    {
+      "name": "reader white status pages 0x6007a21c",
+      "address": 1610822416,
+      "size": 52
+    },
+    {
+      "name": "reader white status pages 0x6007a3f4",
+      "address": 1610892672,
+      "size": 52
+    },
+    {
+      "name": "reader white status clock 0x6007a03c",
+      "address": 1610892724,
+      "size": 52
+    },
+    {
+      "name": "reader white status clock 0x600798dc",
+      "address": 1611610008,
+      "size": 52
+    },
+    {
+      "name": "reader white status clock 0x6007a21c",
+      "address": 1611610060,
+      "size": 52
+    },
+    {
+      "name": "reader white status clock 0x6007a3f4",
+      "address": 1611699152,
+      "size": 52
+    },
+    {
+      "name": "reader menu selected text",
+      "address": 1611218384,
+      "size": 36
+    },
+    {
+      "name": "large loading and search",
+      "address": 1611601752,
+      "size": 284
+    },
+    {
+      "name": "plain search input line",
+      "address": 1611241620,
+      "size": 40
+    },
+    {
+      "name": "search input font 32",
+      "address": 1611729928,
+      "size": 68
+    },
+    {
+      "name": "Russian keyboard Enter focus",
+      "address": 1610776568,
+      "size": 92
+    },
+    {
+      "name": "file header flat bottom edge",
+      "address": 1611695704,
+      "size": 60
+    },
+    {
+      "name": "external BMP read mode",
+      "address": 1610787744,
+      "size": 4
+    },
+    {
+      "name": "external BMP drive order",
+      "address": 1610739620,
+      "size": 24
+    },
+    {
+      "name": "external BMP exact reads",
+      "address": 1611674996,
+      "size": 88
+    },
+    {
+      "name": "external BMP decoder entry",
+      "address": 1610822468,
+      "size": 4
+    },
+    {
+      "name": "poweroff window BMP pointer",
+      "address": 1610829208,
+      "size": 4
+    },
+    {
+      "name": "external sleep BMP path",
+      "address": 1611428808,
+      "size": 44
+    },
+    {
+      "name": "external sleep paint",
+      "address": 1611693316,
+      "size": 252
+    },
+    {
+      "name": "external poweroff BMP path",
+      "address": 1611695764,
+      "size": 48
+    },
+    {
+      "name": "external poweroff paint",
+      "address": 1611602036,
+      "size": 216
+    },
+    {
+      "name": "external poweroff preload",
+      "address": 1611675084,
+      "size": 60
+    },
+    {
+      "name": "external poweroff release",
+      "address": 1611699204,
+      "size": 44
+    },
+    {
+      "name": "external BMP decoder fragment 0",
+      "address": 1611723780,
+      "size": 280
+    },
+    {
+      "name": "external BMP decoder fragment 1",
+      "address": 1611724060,
+      "size": 264
+    },
+    {
+      "name": "external BMP decoder fragment 2",
+      "address": 1610947252,
+      "size": 276
+    },
+    {
+      "name": "external BMP decoder fragment 3",
+      "address": 1611694720,
+      "size": 52
+    },
+    {
+      "name": "custom original reading descriptor",
+      "address": 1611602252,
+      "size": 8
+    },
+    {
+      "name": "custom original font path",
+      "address": 1611695812,
+      "size": 8
+    },
+    {
+      "name": "custom original options paint",
+      "address": 1611699248,
+      "size": 8
+    },
+    {
+      "name": "custom original options key",
+      "address": 1611235380,
+      "size": 8
+    },
+    {
+      "name": "custom original centered label",
+      "address": 1611235388,
+      "size": 8
+    },
+    {
+      "name": "custom reading label SIDs",
+      "address": 1611239464,
+      "size": 12
+    },
+    {
+      "name": "custom runtime pointer",
+      "address": 1610881824,
+      "size": 4
+    },
+    {
+      "name": "custom module rb",
+      "address": 1610892776,
+      "size": 4
+    },
+    {
+      "name": "custom module Z",
+      "address": 1611675144,
+      "size": 24
+    },
+    {
+      "name": "custom module C",
+      "address": 1610743600,
+      "size": 24
+    },
+    {
+      "name": "custom runtime bootstrap",
+      "address": 1610940868,
+      "size": 416
+    },
+    {
+      "name": "custom options_paint",
+      "address": 1611694772,
+      "size": 52
+    },
+    {
+      "name": "custom options_key",
+      "address": 1611694824,
+      "size": 52
+    },
+    {
+      "name": "custom reading_descriptor",
+      "address": 1610941284,
+      "size": 52
+    },
+    {
+      "name": "custom absolute_font_join",
+      "address": 1610941336,
+      "size": 52
+    },
+    {
+      "name": "custom load_screen",
+      "address": 1610941388,
+      "size": 52
+    },
+    {
+      "name": "custom reading_label",
+      "address": 1610789204,
+      "size": 52
+    },
+    {
+      "name": "custom ui_load",
+      "address": 1610789256,
+      "size": 52
+    },
+    {
+      "name": "custom ui_load",
+      "address": 1610789308,
+      "size": 52
+    },
+    {
+      "name": "custom original main ready",
+      "address": 1611428356,
+      "size": 8
+    },
+    {
+      "name": "custom optional noop",
+      "address": 1611428364,
+      "size": 8
+    },
+    {
+      "name": "custom ready call",
+      "address": 1610789360,
+      "size": 52
+    },
+    {
+      "name": "custom main ready",
+      "address": 1610789412,
+      "size": 24
+    },
+    {
+      "name": "custom revision query",
+      "address": 1611693568,
+      "size": 52
+    },
+    {
+      "name": "custom same slot revision",
+      "address": 1611694876,
+      "size": 40
+    },
+    {
+      "name": "custom reset config",
+      "address": 1611693620,
+      "size": 52
+    },
+    {
+      "name": "custom factory reset",
+      "address": 1610941440,
+      "size": 24
+    },
+    {
+      "name": "custom safe directory failure",
+      "address": 1611447748,
+      "size": 12
+    }
+  ],
+  "adapters": [
+    {
+      "address": 1611239328,
+      "target": 1611110880,
+      "kind": [
+        "sid",
+        4,
+        8,
+        2
+      ],
+      "win_register": 5,
+      "list_register": 4,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611235212,
+      "target": 1611116520,
+      "kind": [
+        "auto",
+        0,
+        4,
+        1
+      ],
+      "win_register": 5,
+      "list_register": 4,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1610881600,
+      "target": 1611110880,
+      "kind": [
+        "sid",
+        4,
+        8,
+        2
+      ],
+      "win_register": 5,
+      "list_register": 4,
+      "full": false,
+      "title": true,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611227796,
+      "target": 1611110880,
+      "kind": [
+        "sid",
+        4,
+        8,
+        2
+      ],
+      "win_register": 4,
+      "list_register": 6,
+      "full": false,
+      "title": true,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1610822228,
+      "target": 1611111092,
+      "kind": [
+        "sid_auto",
+        0,
+        4,
+        1
+      ],
+      "win_register": 4,
+      "list_register": 6,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1610743372,
+      "target": 1611110880,
+      "kind": [
+        "sid",
+        4,
+        8,
+        2
+      ],
+      "win_register": 5,
+      "list_register": 4,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1610787484,
+      "target": 1611110068,
+      "kind": [
+        "utf16",
+        8,
+        12,
+        2
+      ],
+      "win_register": 5,
+      "list_register": 4,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1610933184,
+      "target": 1611116520,
+      "kind": [
+        "auto",
+        0,
+        4,
+        1
+      ],
+      "win_register": 5,
+      "list_register": 4,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1610787712,
+      "target": 1611110068,
+      "kind": [
+        "utf16",
+        8,
+        12,
+        2
+      ],
+      "win_register": 4,
+      "list_register": null,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1610933412,
+      "target": 1611110068,
+      "kind": [
+        "utf16",
+        8,
+        12,
+        2
+      ],
+      "win_register": 6,
+      "list_register": null,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611229664,
+      "target": 1611116520,
+      "kind": [
+        "auto",
+        0,
+        4,
+        1
+      ],
+      "win_register": 6,
+      "list_register": null,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1610881784,
+      "target": 1611111092,
+      "kind": [
+        "sid_auto",
+        0,
+        4,
+        1
+      ],
+      "win_register": 6,
+      "list_register": null,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1610739360,
+      "target": 1611115716,
+      "kind": [
+        "printf",
+        0,
+        4,
+        1
+      ],
+      "win_register": 5,
+      "list_register": 4,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611241360,
+      "target": 1611110620,
+      "kind": [
+        "ascii",
+        4,
+        8,
+        2
+      ],
+      "win_register": 5,
+      "list_register": 4,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611235348,
+      "target": 1611706196,
+      "kind": [
+        "sid",
+        4,
+        8,
+        2
+      ],
+      "win_register": 4,
+      "list_register": null,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611227980,
+      "target": 1611705956,
+      "kind": [
+        "utf16",
+        4,
+        8,
+        2
+      ],
+      "win_register": 4,
+      "list_register": null,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1610739588,
+      "target": 1611705756,
+      "kind": [
+        "ascii",
+        4,
+        8,
+        2
+      ],
+      "win_register": 4,
+      "list_register": null,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1610892444,
+      "target": 1611110068,
+      "kind": [
+        "utf16",
+        8,
+        12,
+        2
+      ],
+      "win_register": 4,
+      "list_register": 5,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611609780,
+      "target": 1611115716,
+      "kind": [
+        "printf",
+        0,
+        4,
+        1
+      ],
+      "win_register": 4,
+      "list_register": 5,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611698924,
+      "target": 1611110880,
+      "kind": [
+        "sid",
+        4,
+        8,
+        2
+      ],
+      "win_register": 4,
+      "list_register": 5,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611729700,
+      "target": 1611110620,
+      "kind": [
+        "ascii",
+        4,
+        8,
+        2
+      ],
+      "win_register": 4,
+      "list_register": 5,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611695476,
+      "target": 1611110068,
+      "kind": [
+        "utf16",
+        8,
+        12,
+        2
+      ],
+      "win_register": 8,
+      "list_register": 4,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611435204,
+      "target": 1611110880,
+      "kind": [
+        "sid",
+        4,
+        8,
+        2
+      ],
+      "win_register": 8,
+      "list_register": 4,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611427992,
+      "target": 1611110620,
+      "kind": [
+        "ascii",
+        4,
+        8,
+        2
+      ],
+      "win_register": 8,
+      "list_register": 4,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611435136,
+      "target": 1611110880,
+      "kind": [
+        "sid",
+        4,
+        8,
+        2
+      ],
+      "win_register": 4,
+      "list_register": null,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611447384,
+      "target": 1611116520,
+      "kind": [
+        "auto",
+        0,
+        4,
+        1
+      ],
+      "win_register": 4,
+      "list_register": 5,
+      "full": true,
+      "title": false,
+      "normal": 22,
+      "selected": 22,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611435432,
+      "target": 1611706196,
+      "kind": [
+        "sid",
+        4,
+        8,
+        2
+      ],
+      "win_register": 5,
+      "list_register": 4,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611428220,
+      "target": 1611110620,
+      "kind": [
+        "ascii",
+        4,
+        8,
+        2
+      ],
+      "win_register": 5,
+      "list_register": 4,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611447612,
+      "target": 1611706196,
+      "kind": [
+        "sid",
+        4,
+        8,
+        2
+      ],
+      "win_register": 4,
+      "list_register": 6,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611220020,
+      "target": 1611110880,
+      "kind": [
+        "sid",
+        4,
+        8,
+        2
+      ],
+      "win_register": 6,
+      "list_register": null,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611220052,
+      "target": 1611110068,
+      "kind": [
+        "utf16",
+        8,
+        12,
+        2
+      ],
+      "win_register": 5,
+      "list_register": null,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    },
+    {
+      "address": 1611241588,
+      "target": 1611116520,
+      "kind": [
+        "auto",
+        0,
+        4,
+        1
+      ],
+      "win_register": null,
+      "list_register": null,
+      "full": false,
+      "title": false,
+      "normal": 18,
+      "selected": 20,
+      "black": 1611219100,
+      "white": 1611219108
+    }
+  ],
+  "special_adapters": [],
+  "touch_disabled": [
+    {
+      "entry": 1610739352,
+      "end": 1610739644
+    },
+    {
+      "entry": 1610743364,
+      "end": 1610743628
+    },
+    {
+      "entry": 1610748832,
+      "end": 1610749584
+    },
+    {
+      "entry": 1610776560,
+      "end": 1610776680
+    },
+    {
+      "entry": 1610787476,
+      "end": 1610787748
+    },
+    {
+      "entry": 1610788988,
+      "end": 1610789436
+    },
+    {
+      "entry": 1610822220,
+      "end": 1610822472
+    },
+    {
+      "entry": 1610828632,
+      "end": 1610829212
+    },
+    {
+      "entry": 1610881592,
+      "end": 1610881828
+    },
+    {
+      "entry": 1610884268,
+      "end": 1610884896
+    },
+    {
+      "entry": 1610892436,
+      "end": 1610892780
+    },
+    {
+      "entry": 1610933176,
+      "end": 1610933452
+    },
+    {
+      "entry": 1610940860,
+      "end": 1610941464
+    },
+    {
+      "entry": 1610947244,
+      "end": 1610947840
+    },
+    {
+      "entry": 1611218320,
+      "end": 1611218420
+    },
+    {
+      "entry": 1611219092,
+      "end": 1611219120
+    },
+    {
+      "entry": 1611220012,
+      "end": 1611220092
+    },
+    {
+      "entry": 1611227788,
+      "end": 1611228032
+    },
+    {
+      "entry": 1611229656,
+      "end": 1611229704
+    },
+    {
+      "entry": 1611235204,
+      "end": 1611235396
+    },
+    {
+      "entry": 1611239320,
+      "end": 1611239480
+    },
+    {
+      "entry": 1611241352,
+      "end": 1611241660
+    },
+    {
+      "entry": 1611427984,
+      "end": 1611428372
+    },
+    {
+      "entry": 1611428748,
+      "end": 1611428856
+    },
+    {
+      "entry": 1611435128,
+      "end": 1611435196
+    },
+    {
+      "entry": 1611435196,
+      "end": 1611435568
+    },
+    {
+      "entry": 1611447376,
+      "end": 1611447764
+    },
+    {
+      "entry": 1611565196,
+      "end": 1611565936
+    },
+    {
+      "entry": 1611578048,
+      "end": 1611578824
+    },
+    {
+      "entry": 1611579184,
+      "end": 1611579840
+    },
+    {
+      "entry": 1611579840,
+      "end": 1611580308
+    },
+    {
+      "entry": 1611601744,
+      "end": 1611602260
+    },
+    {
+      "entry": 1611604776,
+      "end": 1611605588
+    },
+    {
+      "entry": 1611609772,
+      "end": 1611610116
+    },
+    {
+      "entry": 1611613780,
+      "end": 1611614168
+    },
+    {
+      "entry": 1611674780,
+      "end": 1611675168
+    },
+    {
+      "entry": 1611687524,
+      "end": 1611688092
+    },
+    {
+      "entry": 1611693308,
+      "end": 1611693828
+    },
+    {
+      "entry": 1611694428,
+      "end": 1611694916
+    },
+    {
+      "entry": 1611695468,
+      "end": 1611695820
+    },
+    {
+      "entry": 1611698916,
+      "end": 1611699260
+    },
+    {
+      "entry": 1611708540,
+      "end": 1611708972
+    },
+    {
+      "entry": 1611709972,
+      "end": 1611710696
+    },
+    {
+      "entry": 1611723772,
+      "end": 1611724328
+    },
+    {
+      "entry": 1611729692,
+      "end": 1611730036
+    }
+  ],
+  "normal_font_size": 22,
+  "selected_font_size": 22,
+  "dialog_font_size": 18,
+  "bitmap_adapters": [
+    {
+      "address": 1611613788,
+      "target": 1611083860,
+      "rotated": true,
+      "list_offset": 67
+    },
+    {
+      "address": 1611674788,
+      "target": 1611106320,
+      "rotated": false,
+      "list_offset": 59
+    },
+    {
+      "address": 1611708548,
+      "target": 1611106320,
+      "rotated": false,
+      "list_offset": 67
+    },
+    {
+      "address": 1611708756,
+      "target": 1611106364,
+      "rotated": false,
+      "list_offset": 67
+    },
+    {
+      "address": 1610788996,
+      "target": 1611106452,
+      "rotated": false,
+      "list_offset": 67
+    }
+  ],
+  "repairs": {
+    "white_status": [
+      {
+        "call": 1611568028,
+        "adapter": 1611428756,
+        "target": 1611112508,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611568088,
+        "adapter": 1610822364,
+        "target": 1611110620,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611568144,
+        "adapter": 1610822416,
+        "target": 1611112988,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611568200,
+        "adapter": 1610892672,
+        "target": 1611113460,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611568288,
+        "adapter": 1611428756,
+        "target": 1611112508,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611568344,
+        "adapter": 1610822364,
+        "target": 1611110620,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611568400,
+        "adapter": 1610822416,
+        "target": 1611112988,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611568456,
+        "adapter": 1610892672,
+        "target": 1611113460,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611568836,
+        "adapter": 1610892724,
+        "target": 1611112508,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "clock"
+      },
+      {
+        "call": 1611568884,
+        "adapter": 1611610008,
+        "target": 1611110620,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "clock"
+      },
+      {
+        "call": 1611568928,
+        "adapter": 1611610060,
+        "target": 1611112988,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "clock"
+      },
+      {
+        "call": 1611568972,
+        "adapter": 1611699152,
+        "target": 1611113460,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "clock"
+      },
+      {
+        "call": 1611569048,
+        "adapter": 1610892724,
+        "target": 1611112508,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "clock"
+      },
+      {
+        "call": 1611569092,
+        "adapter": 1611610008,
+        "target": 1611110620,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "clock"
+      },
+      {
+        "call": 1611569136,
+        "adapter": 1611610060,
+        "target": 1611112988,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "clock"
+      },
+      {
+        "call": 1611569180,
+        "adapter": 1611699152,
+        "target": 1611113460,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "clock"
+      },
+      {
+        "call": 1611721308,
+        "adapter": 1611428756,
+        "target": 1611112508,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611721468,
+        "adapter": 1610822364,
+        "target": 1611110620,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611721648,
+        "adapter": 1610822416,
+        "target": 1611112988,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611721812,
+        "adapter": 1610892672,
+        "target": 1611113460,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611722012,
+        "adapter": 1611428756,
+        "target": 1611112508,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611722292,
+        "adapter": 1610822364,
+        "target": 1611110620,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611722404,
+        "adapter": 1610822416,
+        "target": 1611112988,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      },
+      {
+        "call": 1611722500,
+        "adapter": 1610892672,
+        "target": 1611113460,
+        "white": 1611219108,
+        "font_size": 22,
+        "role": "pages"
+      }
+    ],
+    "battery_tables": [
+      {
+        "address": 1611567216,
+        "before": [
+          45577,
+          45579,
+          45581,
+          45583,
+          45585,
+          45587
+        ],
+        "after": [
+          46336,
+          46338,
+          46340,
+          46342,
+          46344,
+          46346
+        ]
+      },
+      {
+        "address": 1611567228,
+        "before": [
+          45578,
+          45580,
+          45582,
+          45584,
+          45586,
+          45588
+        ],
+        "after": [
+          46337,
+          46339,
+          46341,
+          46343,
+          46345,
+          46347
+        ]
+      },
+      {
+        "address": 1611567768,
+        "before": [
+          45589,
+          45591,
+          45593,
+          45595
+        ],
+        "after": [
+          46348,
+          46350,
+          46352,
+          46354
+        ]
+      },
+      {
+        "address": 1611567776,
+        "before": [
+          45590,
+          45592,
+          45594,
+          45596
+        ],
+        "after": [
+          46349,
+          46351,
+          46353,
+          46355
+        ]
+      },
+      {
+        "address": 1611720972,
+        "before": [
+          45577,
+          45579,
+          45581,
+          45583,
+          45585,
+          45587
+        ],
+        "after": [
+          46336,
+          46338,
+          46340,
+          46342,
+          46344,
+          46346
+        ]
+      },
+      {
+        "address": 1611720984,
+        "before": [
+          45578,
+          45580,
+          45582,
+          45584,
+          45586,
+          45588
+        ],
+        "after": [
+          46337,
+          46339,
+          46341,
+          46343,
+          46345,
+          46347
+        ]
+      }
+    ],
+    "entry_edits": [
+      {
+        "address": 1611706412,
+        "before": 3912056944,
+        "after": 3942619593,
+        "adapter": 1611601752
+      }
+    ],
+    "list_counter_formats": [
+      {
+        "canonical": 1610785632,
+        "address": 1610785620
+      },
+      {
+        "canonical": 1610836076,
+        "address": 1610836064
+      },
+      {
+        "canonical": 1610861172,
+        "address": 1610861160
+      },
+      {
+        "canonical": 1610877024,
+        "address": 1610877012
+      },
+      {
+        "canonical": 1610887584,
+        "address": 1610887572
+      },
+      {
+        "canonical": 1611431756,
+        "address": 1611431924
+      },
+      {
+        "canonical": 1611445460,
+        "address": 1611445628
+      },
+      {
+        "canonical": 1611598888,
+        "address": 1611599468
+      },
+      {
+        "canonical": 1611674100,
+        "address": 1611674680
+      },
+      {
+        "canonical": 1611685940,
+        "address": 1611686520
+      },
+      {
+        "canonical": 1611711480,
+        "address": 1611712060
+      }
+    ],
+    "menu": {
+      "call": 1611712280,
+      "adapter": 1611218384,
+      "target": 1611706196,
+      "black": 1611219100
+    },
+    "waiting": {
+      "entry": 1611706412,
+      "adapter": 1611601752,
+      "fallback": 1611706416,
+      "clear": 1611136364,
+      "bitmap": 1611705580,
+      "font_size": 80
+    }
+  },
+  "reader": {
+    "api": {
+      "bitmap": 1611705580,
+      "clear": 1611136364,
+      "sid_width": 1611107612,
+      "utf_width": 1611104108,
+      "sid_draw": 1611706196,
+      "utf_draw": 1611705956,
+      "angle_get": 1611705256,
+      "format_get": 1611552748,
+      "getitem": 1611216752,
+      "fill": 1611099288
+    },
+    "label": 1611613996,
+    "entry_edits": [
+      {
+        "entry": 1611572828,
+        "address": 1610828640,
+        "before": 3912060400,
+        "after": 3942459711
+      },
+      {
+        "entry": 1611569240,
+        "address": 1611579848,
+        "before": 3912060403,
+        "after": 3925871194
+      },
+      {
+        "entry": 1610929052,
+        "address": 1611580100,
+        "before": 3912056894,
+        "after": 3926031304,
+        "caption_y": 705
+      }
+    ],
+    "status_titles": [
+      {
+        "call": 1611571840,
+        "address": 1611218328,
+        "target": 1611705956
+      },
+      {
+        "call": 1611571920,
+        "address": 1611218328,
+        "target": 1611705956
+      },
+      {
+        "call": 1611572036,
+        "address": 1611218328,
+        "target": 1611705956
+      },
+      {
+        "call": 1611572116,
+        "address": 1611218328,
+        "target": 1611705956
+      },
+      {
+        "call": 1611721256,
+        "address": 1611218328,
+        "target": 1611705956
+      },
+      {
+        "call": 1611721416,
+        "address": 1611218328,
+        "target": 1611705956
+      },
+      {
+        "call": 1611721596,
+        "address": 1611218328,
+        "target": 1611705956
+      },
+      {
+        "call": 1611721760,
+        "address": 1611218328,
+        "target": 1611705956
+      },
+      {
+        "call": 1611721924,
+        "address": 1611218328,
+        "target": 1611705956
+      }
+    ],
+    "properties": {
+      "entry": 1611572828,
+      "address": 1610828640,
+      "before": 3912060400,
+      "after": 3942459711
+    },
+    "goto": {
+      "entry": 1611569240,
+      "address": 1611579848,
+      "before": 3912060403,
+      "after": 3925871194
+    },
+    "usb": {
+      "entry": 1610929052,
+      "address": 1611580100,
+      "before": 3912056894,
+      "after": 3926031304,
+      "caption_y": 705
+    },
+    "notice": {
+      "address": 1611694436,
+      "title": 1611228012
+    }
+  },
+  "browser": {
+    "address": 1611687532,
+    "entry_edits": [
+      {
+        "canonical": 1610889616,
+        "entry": 1610889604,
+        "address": 1610933444,
+        "before": 3912060400,
+        "after": 3925879502,
+        "view_section": false
+      },
+      {
+        "canonical": 1610893664,
+        "entry": 1610893652,
+        "address": 1611220084,
+        "before": 3912060400,
+        "after": 3925950150,
+        "view_section": false
+      },
+      {
+        "canonical": 1611448560,
+        "entry": 1611448728,
+        "address": 1611229696,
+        "before": 3912060400,
+        "after": 3942591000,
+        "view_section": false
+      },
+      {
+        "canonical": 1611610892,
+        "entry": 1611611472,
+        "address": 1611708964,
+        "before": 3912060400,
+        "after": 3925892915,
+        "view_section": true
+      },
+      {
+        "canonical": 1611695240,
+        "entry": 1611695820,
+        "address": 1610881816,
+        "before": 3912060400,
+        "after": 3942442257,
+        "view_section": false
+      },
+      {
+        "canonical": 1611699064,
+        "entry": 1611699644,
+        "address": 1611614156,
+        "before": 3912060400,
+        "after": 3942624386,
+        "view_section": false
+      }
+    ],
+    "width": 640,
+    "height": 490,
+    "header_height": 42,
+    "frame_width": 600,
+    "view_heading_sid": 41719
+  },
+  "external_screens": {
+    "api": {
+      "open": 1611931868,
+      "close": 1611929428,
+      "malloc": 1611049352,
+      "free": 1611051480,
+      "gray": 1611103172,
+      "clear": 1611136364,
+      "read": 1611929524
+    },
+    "read_exact": 1611674996,
+    "loader": 1610822468,
+    "drive_order": "DECFGHIJKLMNOPQRSTUVWXY",
+    "entry_edits": [
+      {
+        "name": "sleep",
+        "entry": 1610914632,
+        "first": 3912056863,
+        "after": 3926063213,
+        "adapter": 1611693316,
+        "fallback": 1610914636,
+        "path": 1611428808,
+        "repeats": 2,
+        "prepare": 1611703684
+      },
+      {
+        "name": "poweroff",
+        "entry": 1610686168,
+        "first": 3912056880,
+        "after": 3926097509,
+        "adapter": 1611602036,
+        "fallback": 1610686172,
+        "path": 1611695764,
+        "repeats": 1,
+        "prepare": null
+      }
+    ],
+    "lifecycle": [
+      {
+        "role": "preload",
+        "entry": 1610685748,
+        "first": 3844988932,
+        "after": 3926115876,
+        "adapter": 1611675084,
+        "fallback": 1610685752
+      },
+      {
+        "role": "release",
+        "entry": 1610685656,
+        "first": 3912056848,
+        "after": 3926121929,
+        "adapter": 1611699204,
+        "fallback": 1610685660
+      }
+    ],
+    "poweroff_window_cache": 1610829208,
+    "format": "BMP 758x1024 8-bit BI_RGB",
+    "bytes_per_decoded_image": 776192,
+    "scratch_bytes": 2048,
+    "persistent_cache": false
+  },
+  "customization": {
+    "exports": {
+      "$a.0": 256,
+      "$a.1": 288,
+      "$a.2": 316,
+      "$a.3": 320,
+      "$a.4": 324,
+      "$a.5": 336,
+      "$a.6": 348,
+      "$a.7": 364,
+      "$a.8": 392,
+      "$a.9": 468,
+      "$a.10": 532,
+      "$a.11": 548,
+      "$a.12": 660,
+      "$d.13": 992,
+      "$a.14": 996,
+      "$a.15": 1276,
+      "$a.16": 1476,
+      "$a.17": 1508,
+      "trim": 2464,
+      "field": 2560,
+      "$d.18": 2452,
+      "$a.19": 2464,
+      "$a.20": 2560,
+      "number": 16140,
+      "label_ok": 16248,
+      "$d.21": 3336,
+      "$a.22": 3384,
+      "append": 4272,
+      "digits": 4360,
+      "$d.23": 4228,
+      "$a.24": 4272,
+      "$a.25": 4360,
+      "$d.26": 4520,
+      "$a.27": 4524,
+      "$d.28": 4628,
+      "$a.29": 4636,
+      "$a.30": 4760,
+      "$a.31": 4828,
+      "$d.32": 4896,
+      "$a.33": 4900,
+      "$d.34": 4992,
+      "$a.35": 4996,
+      "read_text": 5364,
+      "$d.36": 5352,
+      "$a.37": 5364,
+      "$d.38": 5640,
+      "$a.39": 5648,
+      "exists": 6496,
+      "remove_file": 6548,
+      "rename_file": 6620,
+      "$d.40": 6476,
+      "$a.41": 6496,
+      "$d.42": 6540,
+      "$a.43": 6548,
+      "$d.44": 6616,
+      "$a.45": 6620,
+      "$d.46": 6716,
+      "$a.47": 6720,
+      "$a.48": 6764,
+      "$d.49": 6868,
+      "$a.50": 6872,
+      "$d.51": 6996,
+      "$a.52": 7000,
+      "$a.53": 7052,
+      "$a.54": 7124,
+      "$d.55": 7196,
+      "$a.56": 7200,
+      "sfnt": 7652,
+      "$d.57": 7644,
+      "$a.58": 7652,
+      "be32": 16312,
+      "be16": 16348,
+      "cmap_has": 16376,
+      "$d.59": 8124,
+      "$a.60": 8144,
+      "$a.61": 8300,
+      "$d.62": 8520,
+      "$a.63": 8524,
+      "$d.64": 8820,
+      "$a.65": 8828,
+      "$d.66": 8924,
+      "$a.67": 8928,
+      "$d.68": 9056,
+      "black": 22704,
+      "white": 22696,
+      "$a.69": 9068,
+      "$d.70": 9084,
+      "$a.71": 9088,
+      "$d.72": 9364,
+      "prototype": 22712,
+      "$a.73": 9376,
+      "context": 9448,
+      "$a.74": 9448,
+      "$a.75": 9456,
+      "title": 10608,
+      "heading": 10512,
+      "keyboard_paint": 10860,
+      "count": 12088,
+      "label_item": 12212,
+      "row": 12964,
+      "footer": 13056,
+      "preview_fonts": 11372,
+      "raster": 11920,
+      "centered": 11940,
+      "preview_picture": 11292,
+      "$d.76": 10476,
+      "$a.77": 10512,
+      "$d.78": 10604,
+      "$a.79": 10608,
+      "$d.80": 10812,
+      "families": 23132,
+      "faces": 23156,
+      "$a.81": 10860,
+      "$d.82": 11272,
+      "keyboard_ru": 22724,
+      "keyboard_en": 22858,
+      "$a.83": 11292,
+      "$d.84": 11364,
+      "$a.85": 11372,
+      "sample_font": 17304,
+      "$d.86": 11892,
+      "$a.87": 11920,
+      "$d.88": 11936,
+      "$a.89": 11940,
+      "$d.90": 12084,
+      "$a.91": 12088,
+      "$a.92": 12212,
+      "mode_name": 17532,
+      "display_path": 17584,
+      "$d.93": 12876,
+      "$a.94": 12964,
+      "$a.95": 13056,
+      "$a.96": 13096,
+      "scan": 13556,
+      "direction": 14996,
+      "close_menu": 14544,
+      "activate": 14568,
+      "$d.97": 13544,
+      "$a.98": 13556,
+      "base_folder": 17688,
+      "$d.99": 14524,
+      "$a.100": 14544,
+      "$d.101": 14564,
+      "$a.102": 14568,
+      "commit_slot": 19668,
+      "activate_slot": 18056,
+      "activate_reads": 17848,
+      "activate_label": 19276,
+      "activate_picker": 18344,
+      "assign": 18832,
+      "picker": 17736,
+      "$d.103": 14992,
+      "$a.104": 14996,
+      "$a.105": 15112,
+      "$d.106": 15472,
+      "$a.107": 15496,
+      "$d.108": 15820,
+      "$a.109": 15824,
+      "$d.110": 16136,
+      "$a.111": 16140,
+      "$d.112": 16244,
+      "$a.113": 16248,
+      "$a.114": 16312,
+      "$a.115": 16348,
+      "$a.116": 16376,
+      "init_window": 17200,
+      "$a.117": 17200,
+      "destroy_window": 17212,
+      "$a.118": 17212,
+      "$d.119": 17300,
+      "$a.120": 17304,
+      "$d.121": 17524,
+      "$a.122": 17532,
+      "$d.123": 17576,
+      "$a.124": 17584,
+      "$d.125": 17684,
+      "$a.126": 17688,
+      "$d.127": 17724,
+      "$a.128": 17736,
+      "root_for": 19844,
+      "$a.129": 17848,
+      "$d.130": 18044,
+      "$a.131": 18056,
+      "$d.132": 18340,
+      "$a.133": 18344,
+      "preview": 19996,
+      "$d.134": 18824,
+      "$a.135": 18832,
+      "$d.136": 19260,
+      "$a.137": 19276,
+      "$d.138": 19656,
+      "$a.139": 19668,
+      "$d.140": 19836,
+      "$a.141": 19844,
+      "$d.142": 19988,
+      "$a.143": 19996,
+      "$d.144": 20484,
+      "events": 23052,
+      "memcpy": 256,
+      "memset": 288,
+      "__aeabi_memcpy": 316,
+      "__aeabi_memcpy4": 320,
+      "__aeabi_memclr": 324,
+      "__aeabi_memclr4": 336,
+      "__aeabi_memset": 348,
+      "slen": 364,
+      "eq": 392,
+      "copy": 468,
+      "lower": 532,
+      "suffix": 548,
+      "valid_path": 660,
+      "utf16": 996,
+      "utf8": 1276,
+      "defaults": 1476,
+      "parse": 1508,
+      "serialize": 3384,
+      "state": 4524,
+      "G": 22684,
+      "absolute": 4636,
+      "absolute16": 4760,
+      "open_file": 4828,
+      "exact": 4900,
+      "reload": 4996,
+      "save": 5648,
+      "ensure": 6720,
+      "load_screen": 6764,
+      "customization_reset": 6872,
+      "font_refresh_needed": 7000,
+      "on_ready": 7052,
+      "apply_ui": 7124,
+      "validate_font": 7200,
+      "validate_reading": 8144,
+      "ui_load": 8300,
+      "reading_descriptor": 8524,
+      "absolute_font_join": 8828,
+      "draw": 8928,
+      "refresh": 9068,
+      "open_menu": 9088,
+      "message": 9376,
+      "menu_paint": 9456,
+      "menu_key": 13096,
+      "options_paint": 15112,
+      "options_key": 15496,
+      "reading_label": 15824
+    },
+    "api": [
+      1611049352,
+      1611051480,
+      1611931868,
+      1611929428,
+      1611929524,
+      1611929580,
+      1611929636,
+      1611929812,
+      1611929996,
+      1611930432,
+      1611930540,
+      1611932916,
+      1611932188,
+      1611140588,
+      1611133640,
+      1611133156,
+      1611705956,
+      1611706196,
+      1611104108,
+      1611705580,
+      1611136364,
+      1611204140,
+      1611151216,
+      1611153244,
+      1611153668,
+      1611153484,
+      1611602252,
+      1612024988,
+      1611723780,
+      1614173484,
+      1611695812,
+      1613561432,
+      1614137824,
+      1614137628,
+      1610770556,
+      1611699248,
+      1611235380,
+      1611103172,
+      1614137548,
+      1614114576,
+      8,
+      1614126664,
+      1614125958,
+      1614125960,
+      0,
+      1611235388,
+      41640,
+      1611239464
+    ],
+    "api_offset": 23192,
+    "relocation_offset": 23384,
+    "relocations": [
+      2452,
+      2456,
+      2460,
+      3336,
+      3340,
+      3344,
+      3348,
+      3352,
+      3356,
+      3360,
+      3364,
+      3368,
+      3372,
+      3376,
+      3380,
+      4228,
+      4232,
+      4236,
+      4240,
+      4244,
+      4248,
+      4252,
+      4256,
+      4260,
+      4264,
+      4268,
+      4628,
+      4632,
+      4896,
+      4992,
+      5352,
+      5356,
+      5360,
+      5640,
+      5644,
+      6476,
+      6480,
+      6484,
+      6488,
+      6492,
+      6540,
+      6544,
+      6616,
+      6716,
+      6868,
+      6996,
+      7196,
+      7644,
+      7648,
+      8136,
+      8520,
+      8820,
+      8824,
+      8924,
+      9056,
+      9060,
+      9064,
+      9084,
+      9364,
+      9368,
+      10476,
+      10480,
+      10484,
+      10488,
+      10492,
+      10496,
+      10500,
+      10504,
+      10508,
+      10604,
+      10812,
+      10816,
+      10820,
+      10824,
+      10828,
+      10832,
+      10836,
+      10840,
+      10844,
+      10848,
+      10852,
+      10856,
+      11272,
+      11276,
+      11280,
+      11288,
+      11368,
+      11896,
+      11900,
+      11904,
+      11908,
+      11912,
+      11936,
+      12084,
+      12876,
+      12880,
+      12884,
+      12888,
+      12892,
+      12896,
+      12900,
+      12904,
+      12908,
+      12912,
+      12916,
+      12920,
+      12924,
+      12928,
+      12932,
+      12936,
+      12940,
+      12944,
+      12948,
+      12952,
+      12956,
+      12960,
+      13544,
+      13548,
+      13552,
+      14524,
+      14528,
+      14532,
+      14536,
+      14540,
+      14564,
+      14992,
+      15472,
+      15476,
+      15480,
+      15484,
+      15488,
+      15492,
+      15820,
+      16136,
+      17300,
+      17524,
+      17528,
+      17576,
+      17580,
+      17684,
+      17724,
+      17728,
+      17732,
+      18044,
+      18048,
+      18052,
+      18340,
+      18824,
+      18828,
+      19260,
+      19264,
+      19268,
+      19272,
+      19656,
+      19660,
+      19664,
+      19836,
+      19840,
+      19988,
+      19992,
+      20484,
+      20488,
+      22688,
+      22692,
+      22716,
+      22992,
+      22996,
+      23000,
+      23004,
+      23008,
+      23012,
+      23016,
+      23020,
+      23064,
+      23080,
+      23096,
+      23112,
+      23132,
+      23136,
+      23140,
+      23144,
+      23148,
+      23152,
+      23156,
+      23160,
+      23164,
+      23168,
+      23172,
+      23176,
+      23180,
+      23184,
+      23188
+    ],
+    "object_sha256": "4094c422ff64f612ddcfab05a42496519f260615ebab37ed9cb0c37a2bf972c1",
+    "revision_guard": {
+      "entry": 1611581704,
+      "before": 167772173,
+      "after": 3925896835,
+      "equal": 1611581764,
+      "changed": 1611581708,
+      "query": 1611693568
+    },
+    "bootstrap": 1610940868,
+    "cache": 1610881824,
+    "hooks": [
+      {
+        "entry": 1610783476,
+        "before": 3912060400,
+        "after": 3926096366,
+        "shim": 1611694772,
+        "export": "options_paint",
+        "fallback": 1611699248
+      },
+      {
+        "entry": 1610771064,
+        "before": 3912060920,
+        "after": 3926099482,
+        "shim": 1611694824,
+        "export": "options_key",
+        "fallback": 1611235380
+      },
+      {
+        "entry": 1611550332,
+        "before": 3912056840,
+        "after": 3942493496,
+        "shim": 1610941284,
+        "export": "reading_descriptor",
+        "fallback": 1611602252
+      },
+      {
+        "entry": 1613537828,
+        "before": 3912057328,
+        "after": 3941996635,
+        "shim": 1610941336,
+        "export": "absolute_font_join",
+        "fallback": 1611695812
+      },
+      {
+        "entry": 1610822468,
+        "before": 3926093870,
+        "after": 3925898272,
+        "shim": 1610941388,
+        "export": "load_screen",
+        "fallback": 1611723780
+      },
+      {
+        "entry": 1611613996,
+        "before": 3912057840,
+        "after": 3942439560,
+        "shim": 1610789204,
+        "export": "reading_label",
+        "fallback": 1611235388
+      },
+      {
+        "entry": 1611151384,
+        "before": 3942646329,
+        "after": 3959332442,
+        "shim": 1610789256,
+        "export": "ui_load",
+        "fallback": 1611153668
+      },
+      {
+        "entry": 1611151412,
+        "before": 3942646322,
+        "after": 3959332448,
+        "shim": 1610789308,
+        "export": "ui_load",
+        "fallback": 1611153668
+      },
+      {
+        "entry": 1610939032,
+        "before": 3912060400,
+        "after": 3942608353,
+        "shim": 1610789412,
+        "export": "on_ready",
+        "fallback": 1611428356
+      },
+      {
+        "entry": 1610773200,
+        "before": 3942740262,
+        "after": 3942687818,
+        "shim": 1610941440,
+        "export": "customization_reset",
+        "fallback": 1611151216
+      }
+    ],
+    "options_count": 8,
+    "module_size": 24152,
+    "module_fnv": 694827060,
+    "module_sha256": "c88b5391baf04714627349b02d104a548e8efa05757dd0729569a74276b90d98",
+    "safe_opendir": 1611930388,
+    "cache_clean": 1613450300,
+    "cache_invalidate": 1613450436
+  },
+  "refinements": {
+    "keyboard_helper": 1611876532,
+    "keyboard_delta": 580,
+    "edits": [
+      {
+        "address": 1611897044,
+        "before": 3959417846,
+        "after": 3818913793
+      },
+      {
+        "address": 1611897092,
+        "before": 3959417834,
+        "after": 3818913793
+      },
+      {
+        "address": 1611897128,
+        "before": 3959417993,
+        "after": 3818913793
+      },
+      {
+        "address": 1611897176,
+        "before": 3959417813,
+        "after": 3818913793
+      },
+      {
+        "address": 1611897264,
+        "before": 3959417791,
+        "after": 3818913793
+      },
+      {
+        "address": 1611897312,
+        "before": 3959417779,
+        "after": 3818913793
+      },
+      {
+        "address": 1611897348,
+        "before": 3959417770,
+        "after": 3818913793
+      }
+    ],
+    "enter": [
+      1611883632,
+      1611887256
+    ],
+    "input_line": {
+      "address": 1611241620,
+      "target": 1611876532
+    },
+    "input_text": {
+      "address": 1611729928,
+      "target": 1611876648,
+      "font_size": 32,
+      "black": 1611219100
+    },
+    "enter_adapter": 1610776568,
+    "header": {
+      "address": 1611695704,
+      "target": 1611106320,
+      "call": 1610887504
+    }
+  },
+  "runtime_tested": false
+}

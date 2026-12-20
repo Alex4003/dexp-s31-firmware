@@ -1,0 +1,14 @@
+{
+  "methods": 1,
+  "native_backends": [
+    "0x6015b9cc",
+    "0x60204638"
+  ],
+  "native_family_query": true,
+  "native_join": true,
+  "registration_vtable_and_freetype_fixtures": true,
+  "files": {
+    "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+    "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+  }
+}

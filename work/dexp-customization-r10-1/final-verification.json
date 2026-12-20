@@ -1,0 +1,28 @@
+{
+  "image": ".\\work\\menu-editor\\builds\\config-header-r10-1-20261207\\DEXP-S31-config-header-r10-1-20261207.img",
+  "sha256": "2eb49c7d7ef6b003a18b183b5e10e6ae831ad4211e2c6b0db0c4c91f2f26ebd3",
+  "size": 238175132,
+  "baseline_r10_unchanged": true,
+  "boot_prefix_unchanged": true,
+  "both_base_crc_valid": true,
+  "outer_md5_valid": true,
+  "changed_files": [
+    "RESOURCE/BID/BMP0.BIN",
+    "SYSTEM/BASE.RKW",
+    "SYSTEM/SLEEP.BIN",
+    "SYSTEM00/BASE.RKW",
+    "SYSTEM00/SLEEP.BIN"
+  ],
+  "unchanged_files": 356,
+  "changed_rids": [
+    "0xb0ec",
+    "0xb23a",
+    "0xb23b",
+    "0xb23c"
+  ],
+  "all_other_graphics_preserved": true,
+  "artifact_hashes_verified": 102,
+  "test_methods": 78,
+  "legacy_cases": 2148,
+  "hardware_tested": false
+}

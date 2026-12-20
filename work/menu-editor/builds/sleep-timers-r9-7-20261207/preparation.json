@@ -1,0 +1,20 @@
+{
+  "base": ".\\work\\menu-editor\\builds\\paratype-preview-r9-7-20261207\\DEXP-S31-paratype-preview-r9-7-20261207.img",
+  "base_sha256": "ddc3897434aa1b247766c2fb976ef5ecf5833feb93024c23f3904ed6f00a7670",
+  "files": {
+    "SYSTEM": {
+      "idle_detect_matches_stock": true,
+      "incoming_references_to_reused_log_block": [],
+      "before_sha256": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb",
+      "after_sha256": "7110ea2d30d287bcedd3740f63ae255aec798fe2a858d8503338cc5b87d8f5a2",
+      "size": 4272428
+    },
+    "SYSTEM00": {
+      "idle_detect_matches_stock": true,
+      "incoming_references_to_reused_log_block": [],
+      "before_sha256": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380",
+      "after_sha256": "3567a5c55d88303b62c4d478c546e69c8364ee5d0fd5774a4682d2d5f8856478",
+      "size": 4273516
+    }
+  }
+}

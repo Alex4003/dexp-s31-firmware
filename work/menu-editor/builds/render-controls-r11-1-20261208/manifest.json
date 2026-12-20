@@ -1,0 +1,350 @@
+{
+  "image_filename": "DEXP-S31-render-controls-r11-1-20261208.img",
+  "output_sha256": "025b59051a45273f7f1fa57291a30963745a3916d12c1e25c247983279bfce80",
+  "size": 238175132,
+  "base_image": ".\\work\\menu-editor\\builds\\render-controls-r11-20261208\\DEXP-S31-render-controls-r11-20261208.img",
+  "base_sha256": "e41f55d541f3a28611d6027a9c41aed52eba9bc3bb26a8db06cb0fb63e8cd56c",
+  "base_version": "R11 (R10.1 + sleep-timers-v2 + text profiles)",
+  "hardware_tested": false,
+  "owner_confirmed_family": "R10 with energy saving; exact installed image/hash unspecified",
+  "boot_prefix_unchanged": true,
+  "fonts_and_bitmaps_identical_to_base": true,
+  "sleep_v2_instructions_identical_to_base": true,
+  "changed_files": [
+    "SYSTEM/BASE.RKW",
+    "SYSTEM/SLEEP.BIN",
+    "SYSTEM00/BASE.RKW",
+    "SYSTEM00/SLEEP.BIN"
+  ],
+  "unchanged_files": 357,
+  "added_files": [],
+  "files": {
+    "SYSTEM/BASE.RKW": {
+      "sha256": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+      "size": 4272428
+    },
+    "SYSTEM/SLEEP.BIN": {
+      "sha256": "a8829bb8053d8daed049df2b881126a954c3a9a481b0f2e988a6d746ad72252c",
+      "size": 53588
+    },
+    "SYSTEM00/BASE.RKW": {
+      "sha256": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3",
+      "size": 4273516
+    },
+    "SYSTEM00/SLEEP.BIN": {
+      "sha256": "a78d2df6cb56665cad54365b1127ce680c02661fc40ac7f276aa75e61cc106b4",
+      "size": 53588
+    }
+  },
+  "customization_menu": "Опции → Кастомизация",
+  "customization_children": [
+    "Обои",
+    "Шрифты",
+    "CSS",
+    "Текст интерфейса",
+    "Текст чтения"
+  ],
+  "book_menu": "Шрифт → Отрисовка текста",
+  "book_menu_shared_with": "Кастомизация → Текст чтения",
+  "ui_antialiasing": [
+    "Штатное",
+    "Выкл.",
+    "Обычное",
+    "Мягкое"
+  ],
+  "reader_antialiasing": [
+    "Штатное",
+    "Выкл.",
+    "По размеру",
+    "Вкл."
+  ],
+  "saturation": [
+    "Штатная",
+    "+1",
+    "+2",
+    "+3",
+    "+4"
+  ],
+  "reader_weight_levels": [
+    0,
+    75,
+    150,
+    225,
+    300
+  ],
+  "reader_default_weight": "delegate native requested value, not force 0",
+  "reader_engine_scope": "native CRengine text renderer; Adobe/PDF not asserted",
+  "configuration_file": "D/E:\\.dexp-config\\RENDER.CFG",
+  "record_size": 32,
+  "autosave": true,
+  "backup_and_final_readback": true,
+  "profile_reset": "only selected domain",
+  "no_configuration_io_in_glyph_hooks": true,
+  "no_configuration_io_in_font_update_hooks": true,
+  "mono_fix": "native FT_Bitmap_Convert expands packed MONO to byte coverage before all GUI blitters",
+  "mono_buffer_owner": "font context +0x386c; native font_free/FT_Bitmap_Done",
+  "mono_allocation_failure": "preserve previous conversion buffer descriptor; return native error; release owned glyph",
+  "saved_r11_off_profile_supported": true,
+  "configuration_format_unchanged_from_r11": true,
+  "previous_features_preserved": [
+    "sleep v2",
+    "sleep and poweroff wallpapers",
+    "UI TTF",
+    "six reading font slots/styles",
+    "external CSS",
+    "hidden configuration/migration",
+    "header/list counters",
+    "brightness controls",
+    "low battery panel"
+  ],
+  "verification": {
+    "mono": {
+      "passed": true,
+      "methods": 7,
+      "cpu": "ARM926EJ-S",
+      "arm_invocations": 194,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      },
+      "modules": {
+        "SYSTEM": "a8829bb8053d8daed049df2b881126a954c3a9a481b0f2e988a6d746ad72252c",
+        "SYSTEM00": "a78d2df6cb56665cad54365b1127ce680c02661fc40ac7f276aa75e61cc106b4"
+      },
+      "native_glyph_function": true,
+      "native_bitmap_convert_and_allocator_wrappers": true,
+      "native_bitmap_done": true,
+      "four_native_gui_rotations": true,
+      "legacy_mono_corruption_reproduced": true,
+      "fixtures": [
+        "SBit raster/cache provider",
+        "FT memory allocation callbacks",
+        "GUI lifecycle and filesystem backend"
+      ],
+      "physical_device_tested": false
+    },
+    "render": {
+      "passed": true,
+      "methods": 15,
+      "cpu": "ARM926EJ-S",
+      "ARM_calls": 838,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      },
+      "modules": {
+        "SYSTEM": "a8829bb8053d8daed049df2b881126a954c3a9a481b0f2e988a6d746ad72252c",
+        "SYSTEM00": "a78d2df6cb56665cad54365b1127ce680c02661fc40ac7f276aa75e61cc106b4"
+      },
+      "physical_device_tested": false,
+      "native_file_wrappers": true,
+      "native_gui_dispatcher": true,
+      "native_font_update": true,
+      "native_reader_AA_and_weight": true,
+      "native_font_reset_wrapper": true,
+      "native_font_menu_constructor": true,
+      "fixtures": [
+        "filesystem backend",
+        "GUI creation/raster",
+        "reader cache cleanup",
+        "book font-reset event delivery",
+        "font parser"
+      ]
+    },
+    "picker": {
+      "cpu": "ARM926EJ-S",
+      "methods": 14,
+      "physical_device_tested": false,
+      "arm_invocations": 197,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      }
+    },
+    "font": {
+      "methods": 9,
+      "cpu": "ARM926EJ-S",
+      "native_ui_initializer": true,
+      "native_ttf_loader_wrapper": true,
+      "native_file_wrappers": true,
+      "freetype_face_parser_fixture": true,
+      "os_fixture": true,
+      "physical_device_tested": false,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      }
+    },
+    "reading": {
+      "methods": 9,
+      "cpu": "ARM926EJ-S",
+      "native_descriptor_constructor_and_free": true,
+      "native_cpp_copy": true,
+      "native_file_wrappers": true,
+      "freetype_face_parser_fixture": true,
+      "physical_device_tested": false,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      }
+    },
+    "backend": {
+      "methods": 1,
+      "native_backends": [
+        "0x6015b9cc",
+        "0x60204638"
+      ],
+      "native_family_query": true,
+      "native_join": true,
+      "registration_vtable_and_freetype_fixtures": true,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      }
+    },
+    "paratype": {
+      "methods": 7,
+      "assignment_combinations_per_variant": 12,
+      "native_alias_and_glyph_wrapper_executed": true,
+      "native_bitmap_damage_executed": true,
+      "face_parser_and_glyph_cache_fixtures": true,
+      "hardware_tested": false,
+      "user_fonts": {
+        "pt-root-ui_bold.ttf": {
+          "size": 381348,
+          "sha256": "ea302d91c40489ee210da709aac3928e8684d014f0e346927fa6bc51c245ff22"
+        },
+        "pt-root-ui_medium.ttf": {
+          "size": 381380,
+          "sha256": "fffac20e803b96065d01046f8d2661809e865b967ecbe1608266e1a7cb6e2ed0"
+        },
+        "pt-root-ui_regular.ttf": {
+          "size": 381212,
+          "sha256": "8bb5aebbc860ae7a509d31e122b25f4f2cfb9c83580213fb725cbd4c53ac0742"
+        }
+      },
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      }
+    },
+    "battery": {
+      "methods": 4,
+      "cpu": "ARM926EJ-S",
+      "native_dialog_create_and_fill": true,
+      "raster_and_font_fixtures": true,
+      "four_orientations": true,
+      "no_io_during_paint": true,
+      "power_logic_unchanged": true,
+      "physical_device_tested": false,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      }
+    },
+    "poweroff": {
+      "cpu": "ARM926EJ-S",
+      "methods": 4,
+      "native_bitmap_and_damage_executed": true,
+      "native_refresh_gate_executed": true,
+      "late_io_rejected": true,
+      "hardware_tested": false,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      }
+    },
+    "poweroff-menu": {
+      "methods": 3,
+      "decoder_fixture_only": true,
+      "native_event_dispatcher": true,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      }
+    },
+    "persistence": {
+      "methods": 3,
+      "actual_native_file_wrappers": true,
+      "final_destination_readback": true,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      }
+    },
+    "redraw": {
+      "cpu": "ARM926EJ-S",
+      "methods": 4,
+      "r9_failure_reproduced": true,
+      "native_fill_and_dirty_bounds_executed": true,
+      "full_frame_comparisons": true,
+      "bitmap_source": "R9",
+      "font_source": "R9 PressStart",
+      "physical_eink_tested": false,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      }
+    },
+    "r10": {
+      "methods": 11,
+      "cpu": "ARM926EJ-S",
+      "css_formats": [
+        3,
+        2,
+        7,
+        4,
+        1,
+        5,
+        11,
+        10
+      ],
+      "native_file_wrappers": true,
+      "native_brightness_key_handler": true,
+      "cpp_and_css_default_and_hardware_fixtures": true,
+      "hardware_tested": false,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      }
+    },
+    "r10-1": {
+      "methods": 9,
+      "files": {
+        "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+        "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      },
+      "hardware_tested": false
+    }
+  },
+  "sleep_verification": {
+    "passed": true,
+    "methods": 14,
+    "arm_invocations": 1442,
+    "cpu": "ARM926EJ-S",
+    "native_rtc_drivers": true,
+    "native_divider": true,
+    "native_deadline_checker": true,
+    "native_idle_dispatcher": true,
+    "fixtures": [
+      "I2C register transport",
+      "OS locks",
+      "poweroff event delivery",
+      "idle callback capture"
+    ],
+    "physical_device_tested": false,
+    "files": {
+      "SYSTEM": {
+        "before": "ddd472368f7dd77bc0f02312b0665d22094a1bf917a1b681ff5dc83e310f7594",
+        "after": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c"
+      },
+      "SYSTEM00": {
+        "before": "9b047651880db19e536fd7a68499c7451bcaf84692821a5febb9e002b22be0d7",
+        "after": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+      }
+    }
+  },
+  "legacy_layout_regression_cases": 2148,
+  "arm_test_methods": 114,
+  "preview_type": "Pillow projections of actual ARM draw calls with shipped font/bitmaps; not physical display screenshots"
+}

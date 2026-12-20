@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "methods": 1,
+  "physical_device_tested": false,
+  "scanning_10000_physical_files_tested": false,
+  "files": {
+    "SYSTEM": "b6fb2f31beb5d919a0820ed4b2e5d3f29889b65b8f392c94d4b22d89f065bc03",
+    "SYSTEM00": "31b9766f61fd0644029f2a52096db5be8ffa7d4957761ffef55ac0d5161d6295"
+  },
+  "modules": {
+    "SYSTEM": "c4e3591f6ba346ffb275738d9fbaa157c1893f272cd05ca4f85cbf18f30dd0e1",
+    "SYSTEM00": "78175499684854e33012dd982e08276ff935221d12c36fd01aca3a8e347203da"
+  },
+  "results": {
+    "SYSTEM": {
+      "books": 10000,
+      "authors": 100,
+      "genres": 4,
+      "shelves": 20,
+      "cache_bytes": 1282532,
+      "pool_bytes": 962500,
+      "peak_fixture_allocated_bytes": 2179452,
+      "emulator_seconds": 8.33
+    },
+    "SYSTEM00": {
+      "books": 10000,
+      "authors": 100,
+      "genres": 4,
+      "shelves": 20,
+      "cache_bytes": 1282532,
+      "pool_bytes": 962500,
+      "peak_fixture_allocated_bytes": 2179452,
+      "emulator_seconds": 9.11
+    }
+  }
+}

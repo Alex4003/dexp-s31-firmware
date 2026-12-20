@@ -1,0 +1,62 @@
+{
+  "image_filename": "DEXP-S31-sleep-keys-r12-5-20261215.img",
+  "output_sha256": "7018d3147573bb0a4c76d4c8f558a9f208dd46028fe5466c86e310b1043feb2c",
+  "size": 238175132,
+  "version": "R12.5",
+  "base_version": "R12.4",
+  "base_image": "DEXP-S31-library-catalog-r12-4-20261214.img",
+  "base_sha256": "ac059ae43d34781f425e846d6646bfc4938f27b92ae9b3dd4da13ccec1844525",
+  "base_hardware_tested": true,
+  "hardware_tested": false,
+  "primary_version_unchanged": "R11.1",
+  "library_entry": "Библиотека",
+  "software_version": "21'06'02 - R12.5",
+  "version_stamp": {
+    "path": "RESOURCE/BID/BMP0.BIN",
+    "record": "0x458",
+    "offset": 87405787,
+    "size": 255374,
+    "version": "21'06'02 - R12.5",
+    "suffix": " - R12.5",
+    "rect": [
+      152,
+      108,
+      280,
+      124
+    ],
+    "changed_pixels": 480,
+    "original_record_sha256": "2c757c0761af325be9a9fe62fa08c50fc4182411bc2477d1124ab0ad0bae1bb8",
+    "updated_record_sha256": "1d7eb56a81e3d6f3e0c89241ee22c967b1f90e7fe9cefa199a2f3fc2eab8d356"
+  },
+  "boot_prefix_unchanged": true,
+  "filesystem_layout_unchanged": true,
+  "added_files": [],
+  "changed_files": [
+    "SYSTEM/BASE.RKW",
+    "SYSTEM00/BASE.RKW",
+    "RESOURCE/BID/BMP0.BIN"
+  ],
+  "unchanged_files": 358,
+  "files": {
+    "SYSTEM/BASE.RKW": {
+      "sha256": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+      "size": 4272428
+    },
+    "SYSTEM00/BASE.RKW": {
+      "sha256": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b",
+      "size": 4273516
+    },
+    "RESOURCE/BID/BMP0.BIN": {
+      "sha256": "928dbd209b67c9286221182da54dd3451e9a34a559eaf6159c541fd558ab4b2b",
+      "size": 95829694
+    }
+  },
+  "sleep_modules_unchanged": true,
+  "sleep_v2_instructions_identical_to_base": true,
+  "changes": [
+    "BookSearch releases PMU 32",
+    "Retry native STOP after temporary veto with wallpaper",
+    "One early scan after idle without wallpaper",
+    "RAM diagnostics under software version"
+  ]
+}

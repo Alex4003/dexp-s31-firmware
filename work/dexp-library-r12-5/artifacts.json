@@ -1,0 +1,1539 @@
+{
+  "image_filename": "DEXP-S31-sleep-keys-r12-5-20261215.img",
+  "output_sha256": "7018d3147573bb0a4c76d4c8f558a9f208dd46028fe5466c86e310b1043feb2c",
+  "size": 238175132,
+  "version": "R12.5",
+  "base_version": "R12.4",
+  "base_image": "DEXP-S31-library-catalog-r12-4-20261214.img",
+  "base_sha256": "ac059ae43d34781f425e846d6646bfc4938f27b92ae9b3dd4da13ccec1844525",
+  "base_hardware_tested": true,
+  "hardware_tested": false,
+  "primary_version_unchanged": "R11.1",
+  "library_entry": "Библиотека",
+  "software_version": "21'06'02 - R12.5",
+  "version_stamp": {
+    "path": "RESOURCE/BID/BMP0.BIN",
+    "record": "0x458",
+    "offset": 87405787,
+    "size": 255374,
+    "version": "21'06'02 - R12.5",
+    "suffix": " - R12.5",
+    "rect": [
+      152,
+      108,
+      280,
+      124
+    ],
+    "changed_pixels": 480,
+    "original_record_sha256": "2c757c0761af325be9a9fe62fa08c50fc4182411bc2477d1124ab0ad0bae1bb8",
+    "updated_record_sha256": "1d7eb56a81e3d6f3e0c89241ee22c967b1f90e7fe9cefa199a2f3fc2eab8d356"
+  },
+  "boot_prefix_unchanged": true,
+  "filesystem_layout_unchanged": true,
+  "added_files": [],
+  "changed_files": [
+    "SYSTEM/BASE.RKW",
+    "SYSTEM00/BASE.RKW",
+    "RESOURCE/BID/BMP0.BIN"
+  ],
+  "unchanged_files": 358,
+  "files": {
+    "SYSTEM/BASE.RKW": {
+      "sha256": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+      "size": 4272428
+    },
+    "SYSTEM00/BASE.RKW": {
+      "sha256": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b",
+      "size": 4273516
+    },
+    "RESOURCE/BID/BMP0.BIN": {
+      "sha256": "928dbd209b67c9286221182da54dd3451e9a34a559eaf6159c541fd558ab4b2b",
+      "size": 95829694
+    }
+  },
+  "sleep_modules_unchanged": true,
+  "sleep_v2_instructions_identical_to_base": true,
+  "changes": [
+    "BookSearch releases PMU 32",
+    "Retry native STOP after temporary veto with wallpaper",
+    "One early scan after idle without wallpaper",
+    "RAM diagnostics under software version"
+  ],
+  "suite": [
+    {
+      "name": "continuous",
+      "exit_code": 0,
+      "seconds": 9.87
+    },
+    {
+      "name": "navigation",
+      "exit_code": 0,
+      "seconds": 48.52
+    },
+    {
+      "name": "catalog",
+      "exit_code": 0,
+      "seconds": 50.6
+    },
+    {
+      "name": "catalog-stress",
+      "exit_code": 0,
+      "seconds": 27.03
+    },
+    {
+      "name": "mono",
+      "exit_code": 0,
+      "seconds": 50.62
+    },
+    {
+      "name": "render",
+      "exit_code": 0,
+      "seconds": 169.51
+    },
+    {
+      "name": "picker",
+      "exit_code": 0,
+      "seconds": 121.55
+    },
+    {
+      "name": "font",
+      "exit_code": 0,
+      "seconds": 90.66
+    },
+    {
+      "name": "reading",
+      "exit_code": 0,
+      "seconds": 93.02
+    },
+    {
+      "name": "backend",
+      "exit_code": 0,
+      "seconds": 7.44
+    },
+    {
+      "name": "paratype",
+      "exit_code": 0,
+      "seconds": 77.58
+    },
+    {
+      "name": "battery",
+      "exit_code": 0,
+      "seconds": 142.32
+    },
+    {
+      "name": "poweroff",
+      "exit_code": 0,
+      "seconds": 128.1
+    },
+    {
+      "name": "poweroff-menu",
+      "exit_code": 0,
+      "seconds": 7.21
+    },
+    {
+      "name": "persistence",
+      "exit_code": 0,
+      "seconds": 11.14
+    },
+    {
+      "name": "redraw",
+      "exit_code": 0,
+      "seconds": 55.18
+    },
+    {
+      "name": "r10",
+      "exit_code": 0,
+      "seconds": 78.25
+    },
+    {
+      "name": "r10-1",
+      "exit_code": 0,
+      "seconds": 54.62
+    },
+    {
+      "name": "regression",
+      "exit_code": 0,
+      "seconds": 29.78
+    },
+    {
+      "name": "sleep",
+      "exit_code": 0,
+      "seconds": 91.98
+    },
+    {
+      "name": "retry",
+      "exit_code": 0,
+      "seconds": 36.88
+    },
+    {
+      "name": "search-power",
+      "exit_code": 0,
+      "seconds": 13.53
+    },
+    {
+      "name": "wake-keys",
+      "exit_code": 0,
+      "seconds": 26.39
+    },
+    {
+      "name": "telemetry",
+      "exit_code": 0,
+      "seconds": 2.4
+    },
+    {
+      "name": "version",
+      "exit_code": 0,
+      "seconds": 2.59
+    }
+  ],
+  "verification": {
+    "continuous": {
+      "methods": 7,
+      "passed": true,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      },
+      "fixtures": [
+        "directory contents",
+        "volume presence",
+        "messages",
+        "scrollbar",
+        "invalidate"
+      ],
+      "hardware_tested": false
+    },
+    "navigation": {
+      "passed": true,
+      "methods": 14,
+      "cpu": "ARM926EJ-S",
+      "hardware_tested": false,
+      "r12_stuck_cursor_reproduced": true,
+      "legacy_reproduction": {
+        "SYSTEM": {
+          "rkw_sha256": "b8ad34534c12f52cbffe69e0f26f8a186f1cdbd4de2196176ceff35b62dd9124",
+          "down_0x0e_at_0": 0,
+          "up_0x16_at_1": 1,
+          "ok_opens_all_books": true,
+          "native_key_api": "bx lr"
+        },
+        "SYSTEM00": {
+          "rkw_sha256": "db81b5a8e4e47fe2ec9689d5ff26b8cb68feaf0f459bf906563435e50e8cf7c1",
+          "down_0x0e_at_0": 0,
+          "up_0x16_at_1": 1,
+          "ok_opens_all_books": true,
+          "native_key_api": "bx lr"
+        }
+      },
+      "native_code_executed": [
+        "GUI event dispatcher",
+        "key pass-through API",
+        "compiled catalogue navigation/scanner/cache/parser",
+        "BookInfo construction"
+      ],
+      "fixtures": [
+        "OS allocation/timers",
+        "filesystem backend",
+        "drawing",
+        "book metadata loader and final engine launch"
+      ],
+      "new_navigation_uses_cursor_assignment": false,
+      "r12_cache_read_by_r12_4_tested": true,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      },
+      "modules": {
+        "SYSTEM": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+        "SYSTEM00": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+      }
+    },
+    "catalog": {
+      "passed": true,
+      "methods": 11,
+      "cpu": "ARM926EJ-S",
+      "hardware_tested": false,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      },
+      "modules": {
+        "SYSTEM": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+        "SYSTEM00": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+      },
+      "fixtures": [
+        "filesystem backend",
+        "OS allocator and timer scheduler",
+        "drawing",
+        "book metadata loader and book engine launch"
+      ],
+      "native_code_executed": [
+        "GUI event dispatcher",
+        "BookInfo constructor/setters/id/destructor",
+        "BookInformations path builder",
+        "catalogue parser/scanner/sort/cache/menu"
+      ]
+    },
+    "catalog-stress": {
+      "passed": true,
+      "methods": 1,
+      "physical_device_tested": false,
+      "scanning_10000_physical_files_tested": false,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      },
+      "modules": {
+        "SYSTEM": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+        "SYSTEM00": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+      },
+      "results": {
+        "SYSTEM": {
+          "books": 10000,
+          "authors": 100,
+          "genres": 4,
+          "shelves": 20,
+          "cache_bytes": 1282532,
+          "pool_bytes": 962500,
+          "peak_fixture_allocated_bytes": 2179440,
+          "emulator_seconds": 11.02
+        },
+        "SYSTEM00": {
+          "books": 10000,
+          "authors": 100,
+          "genres": 4,
+          "shelves": 20,
+          "cache_bytes": 1282532,
+          "pool_bytes": 962500,
+          "peak_fixture_allocated_bytes": 2179440,
+          "emulator_seconds": 11.25
+        }
+      }
+    },
+    "mono": {
+      "passed": true,
+      "methods": 7,
+      "cpu": "ARM926EJ-S",
+      "arm_invocations": 194,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      },
+      "modules": {
+        "SYSTEM": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+        "SYSTEM00": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+      },
+      "native_glyph_function": true,
+      "native_bitmap_convert_and_allocator_wrappers": true,
+      "native_bitmap_done": true,
+      "four_native_gui_rotations": true,
+      "legacy_mono_corruption_reproduced": true,
+      "fixtures": [
+        "SBit raster/cache provider",
+        "FT memory allocation callbacks",
+        "GUI lifecycle and filesystem backend"
+      ],
+      "physical_device_tested": false
+    },
+    "render": {
+      "passed": true,
+      "methods": 15,
+      "cpu": "ARM926EJ-S",
+      "ARM_calls": 838,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      },
+      "modules": {
+        "SYSTEM": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+        "SYSTEM00": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+      },
+      "physical_device_tested": false,
+      "native_file_wrappers": true,
+      "native_gui_dispatcher": true,
+      "native_font_update": true,
+      "native_reader_AA_and_weight": true,
+      "native_font_reset_wrapper": true,
+      "native_font_menu_constructor": true,
+      "fixtures": [
+        "filesystem backend",
+        "GUI creation/raster",
+        "reader cache cleanup",
+        "book font-reset event delivery",
+        "font parser"
+      ]
+    },
+    "picker": {
+      "cpu": "ARM926EJ-S",
+      "methods": 14,
+      "physical_device_tested": false,
+      "arm_invocations": 197,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      }
+    },
+    "font": {
+      "methods": 9,
+      "cpu": "ARM926EJ-S",
+      "native_ui_initializer": true,
+      "native_ttf_loader_wrapper": true,
+      "native_file_wrappers": true,
+      "freetype_face_parser_fixture": true,
+      "os_fixture": true,
+      "physical_device_tested": false,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      }
+    },
+    "reading": {
+      "methods": 9,
+      "cpu": "ARM926EJ-S",
+      "native_descriptor_constructor_and_free": true,
+      "native_cpp_copy": true,
+      "native_file_wrappers": true,
+      "freetype_face_parser_fixture": true,
+      "physical_device_tested": false,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      }
+    },
+    "backend": {
+      "methods": 1,
+      "native_backends": [
+        "0x6015b9cc",
+        "0x60204638"
+      ],
+      "native_family_query": true,
+      "native_join": true,
+      "registration_vtable_and_freetype_fixtures": true,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      }
+    },
+    "paratype": {
+      "methods": 7,
+      "assignment_combinations_per_variant": 12,
+      "native_alias_and_glyph_wrapper_executed": true,
+      "native_bitmap_damage_executed": true,
+      "face_parser_and_glyph_cache_fixtures": true,
+      "hardware_tested": false,
+      "user_fonts": {
+        "pt-root-ui_bold.ttf": {
+          "size": 381348,
+          "sha256": "ea302d91c40489ee210da709aac3928e8684d014f0e346927fa6bc51c245ff22"
+        },
+        "pt-root-ui_medium.ttf": {
+          "size": 381380,
+          "sha256": "fffac20e803b96065d01046f8d2661809e865b967ecbe1608266e1a7cb6e2ed0"
+        },
+        "pt-root-ui_regular.ttf": {
+          "size": 381212,
+          "sha256": "8bb5aebbc860ae7a509d31e122b25f4f2cfb9c83580213fb725cbd4c53ac0742"
+        }
+      },
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      }
+    },
+    "battery": {
+      "methods": 4,
+      "cpu": "ARM926EJ-S",
+      "native_dialog_create_and_fill": true,
+      "raster_and_font_fixtures": true,
+      "four_orientations": true,
+      "no_io_during_paint": true,
+      "power_logic_unchanged": true,
+      "physical_device_tested": false,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      }
+    },
+    "poweroff": {
+      "cpu": "ARM926EJ-S",
+      "methods": 4,
+      "native_bitmap_and_damage_executed": true,
+      "native_refresh_gate_executed": true,
+      "late_io_rejected": true,
+      "hardware_tested": false,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      }
+    },
+    "poweroff-menu": {
+      "methods": 3,
+      "decoder_fixture_only": true,
+      "native_event_dispatcher": true,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      }
+    },
+    "persistence": {
+      "methods": 3,
+      "actual_native_file_wrappers": true,
+      "final_destination_readback": true,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      }
+    },
+    "redraw": {
+      "cpu": "ARM926EJ-S",
+      "methods": 4,
+      "r9_failure_reproduced": true,
+      "native_fill_and_dirty_bounds_executed": true,
+      "full_frame_comparisons": true,
+      "bitmap_source": "R9",
+      "font_source": "R9 PressStart",
+      "physical_eink_tested": false,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      }
+    },
+    "r10": {
+      "methods": 11,
+      "cpu": "ARM926EJ-S",
+      "css_formats": [
+        3,
+        2,
+        7,
+        4,
+        1,
+        5,
+        11,
+        10
+      ],
+      "native_file_wrappers": true,
+      "native_brightness_key_handler": true,
+      "cpp_and_css_default_and_hardware_fixtures": true,
+      "hardware_tested": false,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      }
+    },
+    "r10-1": {
+      "methods": 9,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      },
+      "hardware_tested": false
+    },
+    "sleep": {
+      "passed": true,
+      "methods": 14,
+      "arm_invocations": 1442,
+      "cpu": "ARM926EJ-S",
+      "physical_device_tested": false,
+      "native_rtc_drivers": true,
+      "native_divider": true,
+      "native_deadline_checker": true,
+      "native_idle_dispatcher": true,
+      "fixtures": [
+        "I2C register transport",
+        "OS locks",
+        "poweroff event delivery",
+        "synthetic 200-tick node and callback capture in test 09",
+        "GUI, GPIO and standby endpoints in test 14"
+      ],
+      "test_10": {
+        "reproduced_published_r12_4": true,
+        "v2_bytes_checked_per_module": 60,
+        "other_release_edits_in_protected_ranges": {
+          "SYSTEM": [
+            [
+              "0x60022360",
+              "0x600224c0"
+            ],
+            [
+              "0x600493d0",
+              "0x600493d4"
+            ],
+            [
+              "0x6004952c",
+              "0x60049530"
+            ],
+            [
+              "0x60049544",
+              "0x60049548"
+            ],
+            [
+              "0x60049574",
+              "0x60049578"
+            ],
+            [
+              "0x60049560",
+              "0x60049564"
+            ],
+            [
+              "0x600495ac",
+              "0x600495b0"
+            ],
+            [
+              "0x600495b8",
+              "0x600495bc"
+            ],
+            [
+              "0x600495fc",
+              "0x60049600"
+            ]
+          ],
+          "SYSTEM00": [
+            [
+              "0x60022360",
+              "0x600224c0"
+            ],
+            [
+              "0x600493c0",
+              "0x600493c4"
+            ],
+            [
+              "0x6004951c",
+              "0x60049520"
+            ],
+            [
+              "0x60049534",
+              "0x60049538"
+            ],
+            [
+              "0x60049564",
+              "0x60049568"
+            ],
+            [
+              "0x60049550",
+              "0x60049554"
+            ],
+            [
+              "0x6004959c",
+              "0x600495a0"
+            ],
+            [
+              "0x600495a8",
+              "0x600495ac"
+            ],
+            [
+              "0x600495ec",
+              "0x600495f0"
+            ]
+          ]
+        },
+        "ranges_end_exclusive": true
+      },
+      "files": {
+        "SYSTEM": {
+          "before": "0d3c812e44fdb4e952b08be7602f0c667772deaf499e65dfcc322f9f5895274c",
+          "after": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+          "reference_r12_4": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b"
+        },
+        "SYSTEM00": {
+          "before": "7f0c4e01f0d5938d78b3a93d2678693dbec76555f4532d56ac05f76b5556380b",
+          "after": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b",
+          "reference_r12_4": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+        }
+      }
+    },
+    "retry": {
+      "passed": true,
+      "methods": 7,
+      "physical_device_tested": false,
+      "cpu": "ARM926EJ-S",
+      "hardware_tested": false,
+      "inputs": "Synthetic clock, guard conditions and PMU requests. SCU STOP intercepted.",
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      },
+      "traces": {
+        "SYSTEM": {
+          "before_sha256": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+          "after_sha256": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+          "changed_code_bytes": 56,
+          "manual_and_auto_recovered": [
+            "light",
+            "audio",
+            "USB",
+            "frequency"
+          ],
+          "unguarded_manual_and_auto_rtc": {
+            "0": [
+              "countdown_s",
+              28
+            ],
+            "535": [
+              "countdown_s",
+              28
+            ],
+            "560": [
+              "countdown_s",
+              28
+            ],
+            "561": [
+              "alarm_min",
+              10
+            ],
+            "567": [
+              "alarm_min",
+              10
+            ],
+            "568": [
+              "alarm_min",
+              30
+            ],
+            "589": [
+              "alarm_min",
+              30
+            ],
+            "590": [
+              "alarm_min",
+              60
+            ],
+            "600": [
+              "alarm_min",
+              60
+            ],
+            "601": [
+              "alarm_min",
+              120
+            ],
+            "610": [
+              "alarm_min",
+              120
+            ],
+            "611": [
+              "alarm_min",
+              300
+            ],
+            "628": [
+              "alarm_min",
+              300
+            ]
+          },
+          "established_rtc_deadline": {
+            "target": "13:34",
+            "after_release_at_13_06": [
+              "alarm_min",
+              28
+            ],
+            "event": "0xce"
+          },
+          "native_pmu_trace": [
+            [
+              "PMUStopAPP",
+              37
+            ],
+            [
+              "raw_frequency_request",
+              426
+            ],
+            [
+              "frequency_guard",
+              450
+            ],
+            [
+              "frequency_guard",
+              450
+            ],
+            [
+              "PMUStopAPP",
+              2
+            ],
+            [
+              "raw_frequency_request",
+              0
+            ],
+            [
+              "switch_ARM",
+              24
+            ],
+            [
+              "frequency_guard",
+              24
+            ],
+            [
+              "SCU_STOP_requested",
+              24
+            ],
+            [
+              "PMUStartAPP",
+              37
+            ],
+            [
+              "raw_frequency_request",
+              24
+            ]
+          ],
+          "active_auto_off_tick": 720000,
+          "blocked_13000_ticks": {
+            "battery_poll": 13,
+            "BackLightSet": 13,
+            "frequency": 13
+          }
+        },
+        "SYSTEM00": {
+          "before_sha256": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46",
+          "after_sha256": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b",
+          "changed_code_bytes": 56,
+          "manual_and_auto_recovered": [
+            "light",
+            "audio",
+            "USB",
+            "frequency"
+          ],
+          "unguarded_manual_and_auto_rtc": {
+            "0": [
+              "countdown_s",
+              28
+            ],
+            "535": [
+              "countdown_s",
+              28
+            ],
+            "560": [
+              "countdown_s",
+              28
+            ],
+            "561": [
+              "alarm_min",
+              10
+            ],
+            "567": [
+              "alarm_min",
+              10
+            ],
+            "568": [
+              "alarm_min",
+              30
+            ],
+            "589": [
+              "alarm_min",
+              30
+            ],
+            "590": [
+              "alarm_min",
+              60
+            ],
+            "600": [
+              "alarm_min",
+              60
+            ],
+            "601": [
+              "alarm_min",
+              120
+            ],
+            "610": [
+              "alarm_min",
+              120
+            ],
+            "611": [
+              "alarm_min",
+              300
+            ],
+            "628": [
+              "alarm_min",
+              300
+            ]
+          },
+          "established_rtc_deadline": {
+            "target": "13:34",
+            "after_release_at_13_06": [
+              "alarm_min",
+              28
+            ],
+            "event": "0xce"
+          },
+          "native_pmu_trace": [
+            [
+              "PMUStopAPP",
+              37
+            ],
+            [
+              "raw_frequency_request",
+              426
+            ],
+            [
+              "frequency_guard",
+              450
+            ],
+            [
+              "frequency_guard",
+              450
+            ],
+            [
+              "PMUStopAPP",
+              2
+            ],
+            [
+              "raw_frequency_request",
+              0
+            ],
+            [
+              "switch_ARM",
+              24
+            ],
+            [
+              "frequency_guard",
+              24
+            ],
+            [
+              "SCU_STOP_requested",
+              24
+            ],
+            [
+              "PMUStartAPP",
+              37
+            ],
+            [
+              "raw_frequency_request",
+              24
+            ]
+          ],
+          "active_auto_off_tick": 720000,
+          "blocked_13000_ticks": {
+            "battery_poll": 13,
+            "BackLightSet": 13,
+            "frequency": 13
+          }
+        }
+      }
+    },
+    "search-power": {
+      "passed": true,
+      "methods": 7,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      },
+      "traces": {
+        "SYSTEM": {
+          "handler_ops": [
+            [
+              "PMUStartAPP",
+              32
+            ],
+            [
+              "raw_frequency_request",
+              450
+            ],
+            [
+              "switch_ARM",
+              450
+            ],
+            [
+              "PMUStopAPP",
+              32
+            ],
+            [
+              "raw_frequency_request",
+              24
+            ]
+          ],
+          "post_search_mask": "0x2000000000",
+          "sleep_ops": [
+            [
+              "PMUStopAPP",
+              37
+            ],
+            [
+              "raw_frequency_request",
+              0
+            ],
+            [
+              "switch_ARM",
+              24
+            ],
+            [
+              "frequency_guard",
+              24
+            ],
+            [
+              "SCU_STOP_requested",
+              24
+            ],
+            [
+              "PMUStartAPP",
+              37
+            ],
+            [
+              "raw_frequency_request",
+              24
+            ],
+            [
+              "PMUStartAPP",
+              37
+            ],
+            [
+              "raw_frequency_request",
+              24
+            ]
+          ],
+          "events": [
+            "0x8181",
+            "0x8183"
+          ]
+        },
+        "SYSTEM00": {
+          "handler_ops": [
+            [
+              "PMUStartAPP",
+              32
+            ],
+            [
+              "raw_frequency_request",
+              450
+            ],
+            [
+              "switch_ARM",
+              450
+            ],
+            [
+              "PMUStopAPP",
+              32
+            ],
+            [
+              "raw_frequency_request",
+              24
+            ]
+          ],
+          "post_search_mask": "0x2000000000",
+          "sleep_ops": [
+            [
+              "PMUStopAPP",
+              37
+            ],
+            [
+              "raw_frequency_request",
+              0
+            ],
+            [
+              "switch_ARM",
+              24
+            ],
+            [
+              "frequency_guard",
+              24
+            ],
+            [
+              "SCU_STOP_requested",
+              24
+            ],
+            [
+              "PMUStartAPP",
+              37
+            ],
+            [
+              "raw_frequency_request",
+              24
+            ],
+            [
+              "PMUStartAPP",
+              37
+            ],
+            [
+              "raw_frequency_request",
+              24
+            ]
+          ],
+          "events": [
+            "0x8181",
+            "0x8183"
+          ]
+        }
+      },
+      "hardware_tested": false,
+      "cpu": "ARM926EJ-S",
+      "fixtures": [
+        "query and empty index",
+        "synthetic windows and queue",
+        "GUI and list callbacks",
+        "locks, I2C and peripheral I/O",
+        "PLL-ready input",
+        "SCU STOP intercepted"
+      ]
+    },
+    "wake-keys": {
+      "passed": true,
+      "methods": 7,
+      "cpu": "ARM926EJ-S",
+      "physical_device_tested": false,
+      "fixtures": [
+        "simulated GPIO states and settling delays",
+        "heap, OS locks, debug, queue consumer and idle calls on power-off",
+        "dispatcher tick input, disabled non-key slots",
+        "resume tail entered after hardware restoration"
+      ],
+      "variants": {
+        "SYSTEM": {
+          "before_sha256": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+          "after_sha256": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+          "table": "0x6041e6c0",
+          "wrapper": "0x60069444",
+          "gpio": "0x6008fc38",
+          "scan_codes": [
+            2,
+            5,
+            8,
+            1,
+            0,
+            7,
+            16,
+            15,
+            13,
+            14,
+            6,
+            3,
+            9,
+            11
+          ],
+          "all_physical_keys_pairs": 14,
+          "four_tick_pulse": {
+            "rows_remaining_ticks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "columns": [
+              "old_no_window",
+              "new_no_window",
+              "old_wallpaper",
+              "new_wallpaper"
+            ],
+            "detected": [
+              [
+                true,
+                true,
+                true,
+                true
+              ],
+              [
+                true,
+                true,
+                true,
+                true
+              ],
+              [
+                true,
+                true,
+                true,
+                true
+              ],
+              [
+                true,
+                true,
+                true,
+                true
+              ],
+              [
+                false,
+                true,
+                false,
+                false
+              ],
+              [
+                false,
+                true,
+                false,
+                false
+              ],
+              [
+                false,
+                true,
+                false,
+                false
+              ],
+              [
+                false,
+                true,
+                false,
+                false
+              ],
+              [
+                false,
+                true,
+                false,
+                false
+              ]
+            ]
+          },
+          "released_before_first_sample_has_no_event": true,
+          "native_scan_ticks": [
+            10,
+            19,
+            28,
+            37
+          ],
+          "poweroff_ticks_after_detection": 288,
+          "identical_ranges": {
+            "versions": [
+              "stock",
+              "R11",
+              "R11.1",
+              "R12.4",
+              "R12.5"
+            ],
+            "start_and_size": [
+              [
+                "0x6007c474",
+                784
+              ],
+              [
+                "0x6008f8e4",
+                1792
+              ],
+              [
+                "0x6006941c",
+                56
+              ],
+              [
+                "0x602b44f8",
+                96
+              ],
+              [
+                "0x6041e6c0",
+                40
+              ],
+              [
+                "0x60011ba0",
+                132
+              ]
+            ]
+          },
+          "gates_checked": 6
+        },
+        "SYSTEM00": {
+          "before_sha256": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46",
+          "after_sha256": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b",
+          "table": "0x6041eb00",
+          "wrapper": "0x60069428",
+          "gpio": "0x6008fce0",
+          "scan_codes": [
+            2,
+            5,
+            8,
+            1,
+            0,
+            7,
+            16,
+            15,
+            13,
+            14,
+            6,
+            3,
+            9,
+            11
+          ],
+          "all_physical_keys_pairs": 14,
+          "four_tick_pulse": {
+            "rows_remaining_ticks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "columns": [
+              "old_no_window",
+              "new_no_window",
+              "old_wallpaper",
+              "new_wallpaper"
+            ],
+            "detected": [
+              [
+                true,
+                true,
+                true,
+                true
+              ],
+              [
+                true,
+                true,
+                true,
+                true
+              ],
+              [
+                true,
+                true,
+                true,
+                true
+              ],
+              [
+                true,
+                true,
+                true,
+                true
+              ],
+              [
+                false,
+                true,
+                false,
+                false
+              ],
+              [
+                false,
+                true,
+                false,
+                false
+              ],
+              [
+                false,
+                true,
+                false,
+                false
+              ],
+              [
+                false,
+                true,
+                false,
+                false
+              ],
+              [
+                false,
+                true,
+                false,
+                false
+              ]
+            ]
+          },
+          "released_before_first_sample_has_no_event": true,
+          "native_scan_ticks": [
+            10,
+            19,
+            28,
+            37
+          ],
+          "poweroff_ticks_after_detection": 288,
+          "identical_ranges": {
+            "versions": [
+              "stock",
+              "R11",
+              "R11.1",
+              "R12.4",
+              "R12.5"
+            ],
+            "start_and_size": [
+              [
+                "0x6007c458",
+                784
+              ],
+              [
+                "0x6008f98c",
+                1792
+              ],
+              [
+                "0x60069400",
+                56
+              ],
+              [
+                "0x602b473c",
+                96
+              ],
+              [
+                "0x6041eb00",
+                40
+              ],
+              [
+                "0x60011ba0",
+                132
+              ]
+            ]
+          },
+          "gates_checked": 6
+        }
+      }
+    },
+    "telemetry": {
+      "passed": true,
+      "methods": 4,
+      "files": {
+        "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+        "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+      },
+      "fixtures": [
+        "RTC transport",
+        "SCU return",
+        "cached ADC",
+        "draw call boundary",
+        "locks and external I/O"
+      ],
+      "hardware_tested": false,
+      "observations": {
+        "SYSTEM": {
+          "panel": [
+            "S0 F0 P0 A0 T0",
+            "S2 F1 P21 A628 T300",
+            "S65535 F65535 PFFFFFFFF A1023 T300"
+          ],
+          "panel_rect": [
+            123,
+            412,
+            512,
+            14
+          ],
+          "background_and_labels": [
+            [
+              99,
+              284,
+              46168
+            ],
+            {
+              "41407": [
+                123,
+                364
+              ],
+              "41406": [
+                123,
+                434
+              ],
+              "41441": [
+                123,
+                504
+              ],
+              "41442": [
+                123,
+                574
+              ],
+              "41309": [
+                127,
+                670
+              ],
+              "41683": [
+                117,
+                302
+              ]
+            }
+          ],
+          "manual": [
+            2,
+            1,
+            628,
+            300,
+            33
+          ],
+          "auto": [
+            2,
+            1,
+            628,
+            300,
+            33
+          ],
+          "first_tick_after_full_resume": {
+            "page": 1,
+            "wallpaper": 9,
+            "reload": 9
+          }
+        },
+        "SYSTEM00": {
+          "panel": [
+            "S0 F0 P0 A0 T0",
+            "S2 F1 P21 A628 T300",
+            "S65535 F65535 PFFFFFFFF A1023 T300"
+          ],
+          "panel_rect": [
+            123,
+            412,
+            512,
+            14
+          ],
+          "background_and_labels": [
+            [
+              99,
+              284,
+              46168
+            ],
+            {
+              "41407": [
+                123,
+                364
+              ],
+              "41406": [
+                123,
+                434
+              ],
+              "41441": [
+                123,
+                504
+              ],
+              "41442": [
+                123,
+                574
+              ],
+              "41309": [
+                127,
+                670
+              ],
+              "41683": [
+                117,
+                302
+              ]
+            }
+          ],
+          "manual": [
+            2,
+            1,
+            628,
+            300,
+            33
+          ],
+          "auto": [
+            2,
+            1,
+            628,
+            300,
+            33
+          ],
+          "first_tick_after_full_resume": {
+            "page": 1,
+            "wallpaper": 9,
+            "reload": 9
+          }
+        }
+      }
+    },
+    "version": {
+      "passed": true,
+      "methods": 3,
+      "hardware_tested": false,
+      "packaged_image_checked": true,
+      "base_sha256": "025b59051a45273f7f1fa57291a30963745a3916d12c1e25c247983279bfce80",
+      "bmp_sha256": "928dbd209b67c9286221182da54dd3451e9a34a559eaf6159c541fd558ab4b2b",
+      "version_stamp": {
+        "path": "RESOURCE/BID/BMP0.BIN",
+        "record": "0x458",
+        "offset": 87405787,
+        "size": 255374,
+        "version": "21'06'02 - R12.5",
+        "suffix": " - R12.5",
+        "rect": [
+          152,
+          108,
+          280,
+          124
+        ],
+        "changed_pixels": 480,
+        "original_record_sha256": "2c757c0761af325be9a9fe62fa08c50fc4182411bc2477d1124ab0ad0bae1bb8",
+        "updated_record_sha256": "1d7eb56a81e3d6f3e0c89241ee22c967b1f90e7fe9cefa199a2f3fc2eab8d356"
+      }
+    }
+  },
+  "arm_test_methods": 172,
+  "bitmap_test_methods": 3,
+  "legacy_layout_regression_cases": 2148
+}

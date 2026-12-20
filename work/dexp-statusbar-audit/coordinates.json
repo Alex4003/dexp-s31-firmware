@@ -1,0 +1,237 @@
+{
+  "status": "static analysis, no firmware modifications",
+  "variants": {
+    "SYSTEM": {
+      "sha256": "951ab3cd255ca6054f6ca1c87ce61cbe9c8372837848030c6f86ff351d7c2a0d",
+      "fields": [
+        {
+          "name": "time_12_x_literal",
+          "va": "0x6005001c",
+          "file_offset": "0x441c8",
+          "before": "35020000",
+          "value": 565,
+          "encoding": "u32"
+        },
+        {
+          "name": "time_12_y",
+          "va": "0x6004fd84",
+          "file_offset": "0x43f30",
+          "before": "1c20a0e3",
+          "value": 28,
+          "encoding": "mov_r2"
+        },
+        {
+          "name": "time_24_x_literal",
+          "va": "0x6005003c",
+          "file_offset": "0x441e8",
+          "before": "4f020000",
+          "value": 591,
+          "encoding": "u32"
+        },
+        {
+          "name": "time_24_y",
+          "va": "0x6004fe30",
+          "file_offset": "0x43fdc",
+          "before": "1c20a0e3",
+          "value": 28,
+          "encoding": "mov_r2"
+        },
+        {
+          "name": "date_12_x",
+          "va": "0x6004fdf0",
+          "file_offset": "0x43f9c",
+          "before": "191ea0e3",
+          "value": 400,
+          "encoding": "mov_r1"
+        },
+        {
+          "name": "date_12_y",
+          "va": "0x6004fdec",
+          "file_offset": "0x43f98",
+          "before": "1c20a0e3",
+          "value": 28,
+          "encoding": "mov_r2"
+        },
+        {
+          "name": "date_24_x",
+          "va": "0x6004fe9c",
+          "file_offset": "0x44048",
+          "before": "691fa0e3",
+          "value": 420,
+          "encoding": "mov_r1"
+        },
+        {
+          "name": "date_24_y",
+          "va": "0x6004fe98",
+          "file_offset": "0x44044",
+          "before": "1c20a0e3",
+          "value": 28,
+          "encoding": "mov_r2"
+        },
+        {
+          "name": "battery_12_x",
+          "va": "0x6004fda4",
+          "file_offset": "0x43f50",
+          "before": "b31fa0e3",
+          "value": 716,
+          "encoding": "mov_r1"
+        },
+        {
+          "name": "battery_12_y",
+          "va": "0x6004fda0",
+          "file_offset": "0x43f4c",
+          "before": "1e20a0e3",
+          "value": 30,
+          "encoding": "mov_r2"
+        },
+        {
+          "name": "battery_24_x",
+          "va": "0x6004fe50",
+          "file_offset": "0x43ffc",
+          "before": "b31fa0e3",
+          "value": 716,
+          "encoding": "mov_r1"
+        },
+        {
+          "name": "battery_24_y",
+          "va": "0x6004fe4c",
+          "file_offset": "0x43ff8",
+          "before": "1e20a0e3",
+          "value": 30,
+          "encoding": "mov_r2"
+        }
+      ],
+      "battery_table_offset": "0x43e84",
+      "battery_ids": [
+        "0xb209",
+        "0xb20b",
+        "0xb20d",
+        "0xb20f",
+        "0xb211",
+        "0xb213"
+      ],
+      "formats": {
+        "time_am": "%02d:%02d(am)",
+        "time_pm": "%02d:%02d(pm)",
+        "date": "%02d-%02d-%04d",
+        "time24": "%02d:%02d"
+      }
+    },
+    "SYSTEM00": {
+      "sha256": "8f9b6092372fd234766241c5cbcdc4ee95b6bc4286ff8fde5f53ca965df05a8a",
+      "fields": [
+        {
+          "name": "time_12_x_literal",
+          "va": "0x60050000",
+          "file_offset": "0x441ac",
+          "before": "35020000",
+          "value": 565,
+          "encoding": "u32"
+        },
+        {
+          "name": "time_12_y",
+          "va": "0x6004fd68",
+          "file_offset": "0x43f14",
+          "before": "1c20a0e3",
+          "value": 28,
+          "encoding": "mov_r2"
+        },
+        {
+          "name": "time_24_x_literal",
+          "va": "0x60050020",
+          "file_offset": "0x441cc",
+          "before": "4f020000",
+          "value": 591,
+          "encoding": "u32"
+        },
+        {
+          "name": "time_24_y",
+          "va": "0x6004fe14",
+          "file_offset": "0x43fc0",
+          "before": "1c20a0e3",
+          "value": 28,
+          "encoding": "mov_r2"
+        },
+        {
+          "name": "date_12_x",
+          "va": "0x6004fdd4",
+          "file_offset": "0x43f80",
+          "before": "191ea0e3",
+          "value": 400,
+          "encoding": "mov_r1"
+        },
+        {
+          "name": "date_12_y",
+          "va": "0x6004fdd0",
+          "file_offset": "0x43f7c",
+          "before": "1c20a0e3",
+          "value": 28,
+          "encoding": "mov_r2"
+        },
+        {
+          "name": "date_24_x",
+          "va": "0x6004fe80",
+          "file_offset": "0x4402c",
+          "before": "691fa0e3",
+          "value": 420,
+          "encoding": "mov_r1"
+        },
+        {
+          "name": "date_24_y",
+          "va": "0x6004fe7c",
+          "file_offset": "0x44028",
+          "before": "1c20a0e3",
+          "value": 28,
+          "encoding": "mov_r2"
+        },
+        {
+          "name": "battery_12_x",
+          "va": "0x6004fd88",
+          "file_offset": "0x43f34",
+          "before": "b31fa0e3",
+          "value": 716,
+          "encoding": "mov_r1"
+        },
+        {
+          "name": "battery_12_y",
+          "va": "0x6004fd84",
+          "file_offset": "0x43f30",
+          "before": "1e20a0e3",
+          "value": 30,
+          "encoding": "mov_r2"
+        },
+        {
+          "name": "battery_24_x",
+          "va": "0x6004fe34",
+          "file_offset": "0x43fe0",
+          "before": "b31fa0e3",
+          "value": 716,
+          "encoding": "mov_r1"
+        },
+        {
+          "name": "battery_24_y",
+          "va": "0x6004fe30",
+          "file_offset": "0x43fdc",
+          "before": "1e20a0e3",
+          "value": 30,
+          "encoding": "mov_r2"
+        }
+      ],
+      "battery_table_offset": "0x43e68",
+      "battery_ids": [
+        "0xb209",
+        "0xb20b",
+        "0xb20d",
+        "0xb20f",
+        "0xb211",
+        "0xb213"
+      ],
+      "formats": {
+        "time_am": "%02d:%02d(am)",
+        "time_pm": "%02d:%02d(pm)",
+        "date": "%02d-%02d-%04d",
+        "time24": "%02d:%02d"
+      }
+    }
+  }
+}

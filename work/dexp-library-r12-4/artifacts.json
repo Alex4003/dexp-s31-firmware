@@ -1,0 +1,506 @@
+{
+  "image_filename": "DEXP-S31-library-catalog-r12-4-20261214.img",
+  "output_sha256": "ac059ae43d34781f425e846d6646bfc4938f27b92ae9b3dd4da13ccec1844525",
+  "size": 238175132,
+  "base_image": ".\\work\\menu-editor\\builds\\render-controls-r11-1-20261208\\DEXP-S31-render-controls-r11-1-20261208.img",
+  "base_sha256": "025b59051a45273f7f1fa57291a30963745a3916d12c1e25c247983279bfce80",
+  "base_version": "R11.1 (owner-confirmed primary, 2026-12-14)",
+  "hardware_tested": false,
+  "base_hardware_tested": true,
+  "primary_version_unchanged": "R11.1",
+  "library_entry": "Библиотека",
+  "history": "original BookShelf history flag",
+  "root_navigation_diagnostics": false,
+  "library_views": [
+    "Все книги",
+    "Авторы",
+    "Жанры",
+    "Папки"
+  ],
+  "version": "R12.4",
+  "fix": "continuous Up and Down for file and stock bookshelf lists; library header without version",
+  "r12_hardware_report": "menu appeared; Up/Down did not move selection; OK opened All books",
+  "catalogue_navigation_test": "native event dispatcher and original key pass-through; menu selection by key presses",
+  "catalogue_cache_compatible_with_r12": true,
+  "library_refresh": "USB media-sort completion (synchronous) or manual, native window timer, at most 4 book metadata reads / 48 directory entries per callback",
+  "library_metadata": "FB2 title-info: UTF8/Windows1251/UTF16LE/UTF16BE; existing native .info title/author fallback; other books use filename",
+  "genre_codes": 224,
+  "schema_codes": 186,
+  "library_genres": "uncompressed FB2 only; unknown genre codes retained",
+  "library_cache": "D/E:\\.dexp-library\\CAT0.BIN and CAT1.BIN, generations + checksum + readback",
+  "library_limits": {
+    "books": 16384,
+    "pool_bytes": 8388608,
+    "authors_per_book": 16,
+    "genres_per_book": 16,
+    "path_utf16_units": 239,
+    "directory_depth": 32,
+    "metadata_prefix_bytes": 131072
+  },
+  "library_file_mutations": "only new catalogue cache; source books are read only",
+  "library_cancellation": "Back/Home, window destruction, native focus-lost event 0x3fd",
+  "library_hardware_performance_measured": false,
+  "boot_prefix_unchanged": true,
+  "fonts_and_bitmaps_identical_to_base": true,
+  "sleep_v2_instructions_identical_to_base": true,
+  "changed_files": [
+    "SYSTEM/BASE.RKW",
+    "SYSTEM/SLEEP.BIN",
+    "SYSTEM00/BASE.RKW",
+    "SYSTEM00/SLEEP.BIN"
+  ],
+  "unchanged_files": 357,
+  "added_files": [],
+  "files": {
+    "SYSTEM/BASE.RKW": {
+      "sha256": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+      "size": 4272428
+    },
+    "SYSTEM/SLEEP.BIN": {
+      "sha256": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+      "size": 87668
+    },
+    "SYSTEM00/BASE.RKW": {
+      "sha256": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46",
+      "size": 4273516
+    },
+    "SYSTEM00/SLEEP.BIN": {
+      "sha256": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43",
+      "size": 87668
+    }
+  },
+  "customization_menu": "Опции → Кастомизация",
+  "customization_children": [
+    "Обои",
+    "Шрифты",
+    "CSS",
+    "Текст интерфейса",
+    "Текст чтения"
+  ],
+  "book_menu": "Шрифт → Отрисовка текста",
+  "book_menu_shared_with": "Кастомизация → Текст чтения",
+  "ui_antialiasing": [
+    "Штатное",
+    "Выкл.",
+    "Обычное",
+    "Мягкое"
+  ],
+  "reader_antialiasing": [
+    "Штатное",
+    "Выкл.",
+    "По размеру",
+    "Вкл."
+  ],
+  "saturation": [
+    "Штатная",
+    "+1",
+    "+2",
+    "+3",
+    "+4"
+  ],
+  "reader_weight_levels": [
+    0,
+    75,
+    150,
+    225,
+    300
+  ],
+  "reader_default_weight": "delegate native requested value, not force 0",
+  "reader_engine_scope": "native CRengine text renderer; Adobe/PDF not asserted",
+  "configuration_file": "D/E:\\.dexp-config\\RENDER.CFG",
+  "record_size": 32,
+  "autosave": true,
+  "backup_and_final_readback": true,
+  "profile_reset": "only selected domain",
+  "no_configuration_io_in_glyph_hooks": true,
+  "no_configuration_io_in_font_update_hooks": true,
+  "mono_fix": "native FT_Bitmap_Convert expands packed MONO to byte coverage before all GUI blitters",
+  "mono_buffer_owner": "font context +0x386c; native font_free/FT_Bitmap_Done",
+  "mono_allocation_failure": "preserve previous conversion buffer descriptor; return native error; release owned glyph",
+  "saved_r11_off_profile_supported": true,
+  "configuration_format_unchanged_from_r11": true,
+  "previous_features_preserved": [
+    "sleep v2",
+    "sleep and poweroff wallpapers",
+    "UI TTF",
+    "six reading font slots/styles",
+    "external CSS",
+    "hidden configuration/migration",
+    "header/list counters",
+    "brightness controls",
+    "low battery panel"
+  ],
+  "verification": {
+    "continuous": {
+      "methods": 7,
+      "passed": true,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      },
+      "fixtures": [
+        "directory contents",
+        "volume presence",
+        "messages",
+        "scrollbar",
+        "invalidate"
+      ],
+      "hardware_tested": false
+    },
+    "navigation": {
+      "passed": true,
+      "methods": 14,
+      "cpu": "ARM926EJ-S",
+      "hardware_tested": false,
+      "r12_stuck_cursor_reproduced": true,
+      "legacy_reproduction": {
+        "SYSTEM": {
+          "rkw_sha256": "b8ad34534c12f52cbffe69e0f26f8a186f1cdbd4de2196176ceff35b62dd9124",
+          "down_0x0e_at_0": 0,
+          "up_0x16_at_1": 1,
+          "ok_opens_all_books": true,
+          "native_key_api": "bx lr"
+        },
+        "SYSTEM00": {
+          "rkw_sha256": "db81b5a8e4e47fe2ec9689d5ff26b8cb68feaf0f459bf906563435e50e8cf7c1",
+          "down_0x0e_at_0": 0,
+          "up_0x16_at_1": 1,
+          "ok_opens_all_books": true,
+          "native_key_api": "bx lr"
+        }
+      },
+      "native_code_executed": [
+        "GUI event dispatcher",
+        "key pass-through API",
+        "compiled catalogue navigation/scanner/cache/parser",
+        "BookInfo construction"
+      ],
+      "fixtures": [
+        "OS allocation/timers",
+        "filesystem backend",
+        "drawing",
+        "book metadata loader and final engine launch"
+      ],
+      "new_navigation_uses_cursor_assignment": false,
+      "r12_cache_read_by_r12_4_tested": true,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      },
+      "modules": {
+        "SYSTEM": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+        "SYSTEM00": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+      }
+    },
+    "catalog": {
+      "passed": true,
+      "methods": 11,
+      "cpu": "ARM926EJ-S",
+      "hardware_tested": false,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      },
+      "modules": {
+        "SYSTEM": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+        "SYSTEM00": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+      },
+      "fixtures": [
+        "filesystem backend",
+        "OS allocator and timer scheduler",
+        "drawing",
+        "book metadata loader and book engine launch"
+      ],
+      "native_code_executed": [
+        "GUI event dispatcher",
+        "BookInfo constructor/setters/id/destructor",
+        "BookInformations path builder",
+        "catalogue parser/scanner/sort/cache/menu"
+      ]
+    },
+    "catalog-stress": {
+      "passed": true,
+      "methods": 1,
+      "physical_device_tested": false,
+      "scanning_10000_physical_files_tested": false,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      },
+      "modules": {
+        "SYSTEM": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+        "SYSTEM00": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+      },
+      "results": {
+        "SYSTEM": {
+          "books": 10000,
+          "authors": 100,
+          "genres": 4,
+          "shelves": 20,
+          "cache_bytes": 1282532,
+          "pool_bytes": 962500,
+          "peak_fixture_allocated_bytes": 2179440,
+          "emulator_seconds": 11.24
+        },
+        "SYSTEM00": {
+          "books": 10000,
+          "authors": 100,
+          "genres": 4,
+          "shelves": 20,
+          "cache_bytes": 1282532,
+          "pool_bytes": 962500,
+          "peak_fixture_allocated_bytes": 2179440,
+          "emulator_seconds": 11.9
+        }
+      }
+    },
+    "mono": {
+      "passed": true,
+      "methods": 7,
+      "cpu": "ARM926EJ-S",
+      "arm_invocations": 194,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      },
+      "modules": {
+        "SYSTEM": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+        "SYSTEM00": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+      },
+      "native_glyph_function": true,
+      "native_bitmap_convert_and_allocator_wrappers": true,
+      "native_bitmap_done": true,
+      "four_native_gui_rotations": true,
+      "legacy_mono_corruption_reproduced": true,
+      "fixtures": [
+        "SBit raster/cache provider",
+        "FT memory allocation callbacks",
+        "GUI lifecycle and filesystem backend"
+      ],
+      "physical_device_tested": false
+    },
+    "render": {
+      "passed": true,
+      "methods": 15,
+      "cpu": "ARM926EJ-S",
+      "ARM_calls": 838,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      },
+      "modules": {
+        "SYSTEM": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+        "SYSTEM00": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+      },
+      "physical_device_tested": false,
+      "native_file_wrappers": true,
+      "native_gui_dispatcher": true,
+      "native_font_update": true,
+      "native_reader_AA_and_weight": true,
+      "native_font_reset_wrapper": true,
+      "native_font_menu_constructor": true,
+      "fixtures": [
+        "filesystem backend",
+        "GUI creation/raster",
+        "reader cache cleanup",
+        "book font-reset event delivery",
+        "font parser"
+      ]
+    },
+    "picker": {
+      "cpu": "ARM926EJ-S",
+      "methods": 14,
+      "physical_device_tested": false,
+      "arm_invocations": 197,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      }
+    },
+    "font": {
+      "methods": 9,
+      "cpu": "ARM926EJ-S",
+      "native_ui_initializer": true,
+      "native_ttf_loader_wrapper": true,
+      "native_file_wrappers": true,
+      "freetype_face_parser_fixture": true,
+      "os_fixture": true,
+      "physical_device_tested": false,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      }
+    },
+    "reading": {
+      "methods": 9,
+      "cpu": "ARM926EJ-S",
+      "native_descriptor_constructor_and_free": true,
+      "native_cpp_copy": true,
+      "native_file_wrappers": true,
+      "freetype_face_parser_fixture": true,
+      "physical_device_tested": false,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      }
+    },
+    "backend": {
+      "methods": 1,
+      "native_backends": [
+        "0x6015b9cc",
+        "0x60204638"
+      ],
+      "native_family_query": true,
+      "native_join": true,
+      "registration_vtable_and_freetype_fixtures": true,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      }
+    },
+    "paratype": {
+      "methods": 7,
+      "assignment_combinations_per_variant": 12,
+      "native_alias_and_glyph_wrapper_executed": true,
+      "native_bitmap_damage_executed": true,
+      "face_parser_and_glyph_cache_fixtures": true,
+      "hardware_tested": false,
+      "user_fonts": {
+        "pt-root-ui_bold.ttf": {
+          "size": 381348,
+          "sha256": "ea302d91c40489ee210da709aac3928e8684d014f0e346927fa6bc51c245ff22"
+        },
+        "pt-root-ui_medium.ttf": {
+          "size": 381380,
+          "sha256": "fffac20e803b96065d01046f8d2661809e865b967ecbe1608266e1a7cb6e2ed0"
+        },
+        "pt-root-ui_regular.ttf": {
+          "size": 381212,
+          "sha256": "8bb5aebbc860ae7a509d31e122b25f4f2cfb9c83580213fb725cbd4c53ac0742"
+        }
+      },
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      }
+    },
+    "battery": {
+      "methods": 4,
+      "cpu": "ARM926EJ-S",
+      "native_dialog_create_and_fill": true,
+      "raster_and_font_fixtures": true,
+      "four_orientations": true,
+      "no_io_during_paint": true,
+      "power_logic_unchanged": true,
+      "physical_device_tested": false,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      }
+    },
+    "poweroff": {
+      "cpu": "ARM926EJ-S",
+      "methods": 4,
+      "native_bitmap_and_damage_executed": true,
+      "native_refresh_gate_executed": true,
+      "late_io_rejected": true,
+      "hardware_tested": false,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      }
+    },
+    "poweroff-menu": {
+      "methods": 3,
+      "decoder_fixture_only": true,
+      "native_event_dispatcher": true,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      }
+    },
+    "persistence": {
+      "methods": 3,
+      "actual_native_file_wrappers": true,
+      "final_destination_readback": true,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      }
+    },
+    "redraw": {
+      "cpu": "ARM926EJ-S",
+      "methods": 4,
+      "r9_failure_reproduced": true,
+      "native_fill_and_dirty_bounds_executed": true,
+      "full_frame_comparisons": true,
+      "bitmap_source": "R9",
+      "font_source": "R9 PressStart",
+      "physical_eink_tested": false,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      }
+    },
+    "r10": {
+      "methods": 11,
+      "cpu": "ARM926EJ-S",
+      "css_formats": [
+        3,
+        2,
+        7,
+        4,
+        1,
+        5,
+        11,
+        10
+      ],
+      "native_file_wrappers": true,
+      "native_brightness_key_handler": true,
+      "cpp_and_css_default_and_hardware_fixtures": true,
+      "hardware_tested": false,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      }
+    },
+    "r10-1": {
+      "methods": 9,
+      "files": {
+        "SYSTEM": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+        "SYSTEM00": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      },
+      "hardware_tested": false
+    }
+  },
+  "sleep_verification": {
+    "passed": true,
+    "methods": 14,
+    "arm_invocations": 1442,
+    "cpu": "ARM926EJ-S",
+    "native_rtc_drivers": true,
+    "native_divider": true,
+    "native_deadline_checker": true,
+    "native_idle_dispatcher": true,
+    "fixtures": [
+      "I2C register transport",
+      "OS locks",
+      "poweroff event delivery",
+      "idle callback capture"
+    ],
+    "physical_device_tested": false,
+    "files": {
+      "SYSTEM": {
+        "before": "0d3c812e44fdb4e952b08be7602f0c667772deaf499e65dfcc322f9f5895274c",
+        "after": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b"
+      },
+      "SYSTEM00": {
+        "before": "7f0c4e01f0d5938d78b3a93d2678693dbec76555f4532d56ac05f76b5556380b",
+        "after": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+      }
+    }
+  },
+  "legacy_layout_regression_cases": 2148,
+  "arm_test_methods": 147,
+  "preview_type": "Pillow projections of actual ARM draw calls with shipped font/bitmaps; not physical display screenshots"
+}

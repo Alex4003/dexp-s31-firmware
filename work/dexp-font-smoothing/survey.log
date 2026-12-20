@@ -1,0 +1,678 @@
+{
+  "r10": {
+    "SYSTEM": {
+      "sha256": "90bf56b2f2548ab37c123f2f346a4daa2cecf2a408f6f82ea8e578bdbf8bfc45",
+      "properties": [
+        {
+          "address": "0x60083858",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x60178000",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x60228f44",
+          "value": "Antialiasing: Fsample=%iKHz",
+          "xrefs": [
+            "0x60228bdc"
+          ]
+        },
+        {
+          "address": "0x60228f68",
+          "value": "Antialiasing: cutoff=%f%%",
+          "xrefs": [
+            "0x60228c38"
+          ]
+        },
+        {
+          "address": "0x6024926c",
+          "value": "font.antialiasing.mode",
+          "xrefs": [
+            "0x60249168",
+            "0x6024af1c",
+            "0x6024af40"
+          ]
+        },
+        {
+          "address": "0x60249284",
+          "value": "font.color.default",
+          "xrefs": [
+            "0x60249184",
+            "0x6024b094",
+            "0x6024b104"
+          ]
+        },
+        {
+          "address": "0x602496d8",
+          "value": "font.face.default",
+          "xrefs": [
+            "0x602493d0",
+            "0x60249410",
+            "0x60249458",
+            "0x6024b328"
+          ]
+        },
+        {
+          "address": "0x60249701",
+          "value": "font.face",
+          "xrefs": []
+        },
+        {
+          "address": "0x6024970c",
+          "value": "crengine.font.size",
+          "xrefs": [
+            "0x60249484",
+            "0x602494a8",
+            "0x60249db8",
+            "0x6024b4a0",
+            "0x6024b4cc"
+          ]
+        },
+        {
+          "address": "0x6024975c",
+          "value": "font.face.weight.embolden",
+          "xrefs": [
+            "0x602494f8",
+            "0x6024aff8",
+            "0x6024b01c",
+            "0x6024ebf0",
+            "0x6024ec1c"
+          ]
+        },
+        {
+          "address": "0x60249804",
+          "value": "font.kerning.enabled",
+          "xrefs": [
+            "0x602495d8",
+            "0x6024afac",
+            "0x6024afd0"
+          ]
+        },
+        {
+          "address": "0x602498c1",
+          "value": "font.size",
+          "xrefs": []
+        },
+        {
+          "address": "0x6034bba2",
+          "value": "smooth",
+          "xrefs": []
+        },
+        {
+          "address": "0x6034bba9",
+          "value": "smooth-lcd",
+          "xrefs": []
+        },
+        {
+          "address": "0x6034bbb4",
+          "value": "smooth-lcdv",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c474",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c4d6",
+          "value": "FONT.TTF",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c4f4",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c520",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x603653cc",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x603653ec",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036540c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036542c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036544c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036546c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036548c",
+          "value": "Font.ttf",
+          "xrefs": []
+        }
+      ]
+    },
+    "SYSTEM00": {
+      "sha256": "0a5073eaa3ec40faf9ba3f5c9b0ffb7e68c01b0566cc540af1c29500a4b9f8e8",
+      "properties": [
+        {
+          "address": "0x60083900",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x60178244",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x60229188",
+          "value": "Antialiasing: Fsample=%iKHz",
+          "xrefs": [
+            "0x60228e20"
+          ]
+        },
+        {
+          "address": "0x602291ac",
+          "value": "Antialiasing: cutoff=%f%%",
+          "xrefs": [
+            "0x60228e7c"
+          ]
+        },
+        {
+          "address": "0x602494b0",
+          "value": "font.antialiasing.mode",
+          "xrefs": [
+            "0x602493ac",
+            "0x6024b160",
+            "0x6024b184"
+          ]
+        },
+        {
+          "address": "0x602494c8",
+          "value": "font.color.default",
+          "xrefs": [
+            "0x602493c8",
+            "0x6024b2d8",
+            "0x6024b348"
+          ]
+        },
+        {
+          "address": "0x6024991c",
+          "value": "font.face.default",
+          "xrefs": [
+            "0x60249614",
+            "0x60249654",
+            "0x6024969c",
+            "0x6024b56c"
+          ]
+        },
+        {
+          "address": "0x60249945",
+          "value": "font.face",
+          "xrefs": []
+        },
+        {
+          "address": "0x60249950",
+          "value": "crengine.font.size",
+          "xrefs": [
+            "0x602496c8",
+            "0x602496ec",
+            "0x60249ffc",
+            "0x6024b6e4",
+            "0x6024b710"
+          ]
+        },
+        {
+          "address": "0x602499a0",
+          "value": "font.face.weight.embolden",
+          "xrefs": [
+            "0x6024973c",
+            "0x6024b23c",
+            "0x6024b260",
+            "0x6024ee34",
+            "0x6024ee60"
+          ]
+        },
+        {
+          "address": "0x60249a48",
+          "value": "font.kerning.enabled",
+          "xrefs": [
+            "0x6024981c",
+            "0x6024b1f0",
+            "0x6024b214"
+          ]
+        },
+        {
+          "address": "0x60249b05",
+          "value": "font.size",
+          "xrefs": []
+        },
+        {
+          "address": "0x6034bdea",
+          "value": "smooth",
+          "xrefs": []
+        },
+        {
+          "address": "0x6034bdf1",
+          "value": "smooth-lcd",
+          "xrefs": []
+        },
+        {
+          "address": "0x6034bdfc",
+          "value": "smooth-lcdv",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c874",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c8d6",
+          "value": "FONT.TTF",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c8f4",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c920",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x603657cc",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x603657ec",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036580c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036582c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036584c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036586c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036588c",
+          "value": "Font.ttf",
+          "xrefs": []
+        }
+      ]
+    }
+  },
+  "r10-1-v2": {
+    "SYSTEM": {
+      "sha256": "5915e39184675da848174f6db70b8cdea9ee2c64c18f260114fd70625635470f",
+      "properties": [
+        {
+          "address": "0x60083858",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x60178000",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x60228f44",
+          "value": "Antialiasing: Fsample=%iKHz",
+          "xrefs": [
+            "0x60228bdc"
+          ]
+        },
+        {
+          "address": "0x60228f68",
+          "value": "Antialiasing: cutoff=%f%%",
+          "xrefs": [
+            "0x60228c38"
+          ]
+        },
+        {
+          "address": "0x6024926c",
+          "value": "font.antialiasing.mode",
+          "xrefs": [
+            "0x60249168",
+            "0x6024af1c",
+            "0x6024af40"
+          ]
+        },
+        {
+          "address": "0x60249284",
+          "value": "font.color.default",
+          "xrefs": [
+            "0x60249184",
+            "0x6024b094",
+            "0x6024b104"
+          ]
+        },
+        {
+          "address": "0x602496d8",
+          "value": "font.face.default",
+          "xrefs": [
+            "0x602493d0",
+            "0x60249410",
+            "0x60249458",
+            "0x6024b328"
+          ]
+        },
+        {
+          "address": "0x60249701",
+          "value": "font.face",
+          "xrefs": []
+        },
+        {
+          "address": "0x6024970c",
+          "value": "crengine.font.size",
+          "xrefs": [
+            "0x60249484",
+            "0x602494a8",
+            "0x60249db8",
+            "0x6024b4a0",
+            "0x6024b4cc"
+          ]
+        },
+        {
+          "address": "0x6024975c",
+          "value": "font.face.weight.embolden",
+          "xrefs": [
+            "0x602494f8",
+            "0x6024aff8",
+            "0x6024b01c",
+            "0x6024ebf0",
+            "0x6024ec1c"
+          ]
+        },
+        {
+          "address": "0x60249804",
+          "value": "font.kerning.enabled",
+          "xrefs": [
+            "0x602495d8",
+            "0x6024afac",
+            "0x6024afd0"
+          ]
+        },
+        {
+          "address": "0x602498c1",
+          "value": "font.size",
+          "xrefs": []
+        },
+        {
+          "address": "0x6034bba2",
+          "value": "smooth",
+          "xrefs": []
+        },
+        {
+          "address": "0x6034bba9",
+          "value": "smooth-lcd",
+          "xrefs": []
+        },
+        {
+          "address": "0x6034bbb4",
+          "value": "smooth-lcdv",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c474",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c4d6",
+          "value": "FONT.TTF",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c4f4",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c520",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x603653cc",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x603653ec",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036540c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036542c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036544c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036546c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036548c",
+          "value": "Font.ttf",
+          "xrefs": []
+        }
+      ]
+    },
+    "SYSTEM00": {
+      "sha256": "b0ce31f8722deed84b080ae4aa2731a74efcb7001853860f55e02a25c5b2343e",
+      "properties": [
+        {
+          "address": "0x60083900",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x60178244",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x60229188",
+          "value": "Antialiasing: Fsample=%iKHz",
+          "xrefs": [
+            "0x60228e20"
+          ]
+        },
+        {
+          "address": "0x602291ac",
+          "value": "Antialiasing: cutoff=%f%%",
+          "xrefs": [
+            "0x60228e7c"
+          ]
+        },
+        {
+          "address": "0x602494b0",
+          "value": "font.antialiasing.mode",
+          "xrefs": [
+            "0x602493ac",
+            "0x6024b160",
+            "0x6024b184"
+          ]
+        },
+        {
+          "address": "0x602494c8",
+          "value": "font.color.default",
+          "xrefs": [
+            "0x602493c8",
+            "0x6024b2d8",
+            "0x6024b348"
+          ]
+        },
+        {
+          "address": "0x6024991c",
+          "value": "font.face.default",
+          "xrefs": [
+            "0x60249614",
+            "0x60249654",
+            "0x6024969c",
+            "0x6024b56c"
+          ]
+        },
+        {
+          "address": "0x60249945",
+          "value": "font.face",
+          "xrefs": []
+        },
+        {
+          "address": "0x60249950",
+          "value": "crengine.font.size",
+          "xrefs": [
+            "0x602496c8",
+            "0x602496ec",
+            "0x60249ffc",
+            "0x6024b6e4",
+            "0x6024b710"
+          ]
+        },
+        {
+          "address": "0x602499a0",
+          "value": "font.face.weight.embolden",
+          "xrefs": [
+            "0x6024973c",
+            "0x6024b23c",
+            "0x6024b260",
+            "0x6024ee34",
+            "0x6024ee60"
+          ]
+        },
+        {
+          "address": "0x60249a48",
+          "value": "font.kerning.enabled",
+          "xrefs": [
+            "0x6024981c",
+            "0x6024b1f0",
+            "0x6024b214"
+          ]
+        },
+        {
+          "address": "0x60249b05",
+          "value": "font.size",
+          "xrefs": []
+        },
+        {
+          "address": "0x6034bdea",
+          "value": "smooth",
+          "xrefs": []
+        },
+        {
+          "address": "0x6034bdf1",
+          "value": "smooth-lcd",
+          "xrefs": []
+        },
+        {
+          "address": "0x6034bdfc",
+          "value": "smooth-lcdv",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c874",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c8d6",
+          "value": "FONT.TTF",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c8f4",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6035c920",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x603657cc",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x603657ec",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036580c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036582c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036584c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036586c",
+          "value": "Font.ttf",
+          "xrefs": []
+        },
+        {
+          "address": "0x6036588c",
+          "value": "Font.ttf",
+          "xrefs": []
+        }
+      ]
+    }
+  }
+}

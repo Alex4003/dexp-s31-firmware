@@ -1,0 +1,9 @@
+test_cached_samples_and_deadline (__main__.Diagnostics.test_cached_samples_and_deadline) ... ok
+test_full_line_native_printf_ascii_utf16 (__main__.Diagnostics.test_full_line_native_printf_ascii_utf16) ... ok
+test_manual_and_auto_after_frequency_veto (__main__.Diagnostics.test_manual_and_auto_after_frequency_veto) ... ok
+test_no_screen_or_skipped_stop (__main__.Diagnostics.test_no_screen_or_skipped_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.962s
+
+OK

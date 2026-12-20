@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "SYSTEM": {
+      "sha256": "3ed298ef35b4a1195b6f13d74d224c88a25e15cdad343162182c9cdd0733fa7a",
+      "arm_execution_cases": 877,
+      "crc": true,
+      "key_actions_and_paint_tables_unchanged": true
+    },
+    "SYSTEM00": {
+      "sha256": "6c210ce60b860cfdfa1e1962970751ddcba4a95dfbf52b15fefa78f4107e0f62",
+      "arm_execution_cases": 877,
+      "crc": true,
+      "key_actions_and_paint_tables_unchanged": true
+    }
+  },
+  "runtime_tested": false,
+  "date": "DD.MM.YYYY",
+  "bitmap_sha256": "7d1b33a5a18ef5ede4244e4b5811b9556a7e2e6aeb323f371b2c2165acbbb612",
+  "reskinned_resources": 230
+}

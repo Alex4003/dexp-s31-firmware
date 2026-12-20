@@ -1,0 +1,13 @@
+test_01_linked_sites_and_touch_entries (__main__.AdaptiveFirmware.test_01_linked_sites_and_touch_entries) ... ok
+test_02_menu_and_page_frames (__main__.AdaptiveFirmware.test_02_menu_and_page_frames) ... SYSTEM executing embedded clock policy
+SYSTEM00 executing embedded clock policy
+ok
+test_03_idle_and_power_owners (__main__.AdaptiveFirmware.test_03_idle_and_power_owners) ... ok
+test_04_controls_repeated_idle_and_wallpaper (__main__.AdaptiveFirmware.test_04_controls_repeated_idle_and_wallpaper) ... ok
+test_05_boot_and_late_mode_with_and_without_irq (__main__.AdaptiveFirmware.test_05_boot_and_late_mode_with_and_without_irq) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 44.962s
+
+OK
+OK

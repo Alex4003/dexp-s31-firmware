@@ -1,0 +1,16 @@
+{
+  "arm_tests": 56,
+  "cpu": "ARM926EJ-S",
+  "physical_device_tested": false,
+  "native_font_api": "modeled success/failure; actual native event dispatcher and CreateWindow wrapper executed",
+  "files": {
+    "SYSTEM": {
+      "base_sha256": "57a84ca64e143f21ca47851b6d98dcb58d5f2326abcdbbc31d5c128fc15c000c",
+      "module_sha256": "b9ed7ff0562bd2adb3e243eb8804584916e1aef0d6d5efa28daf871a1dbe8b9c"
+    },
+    "SYSTEM00": {
+      "base_sha256": "b482549744b9a8f48de616bb73b66a7922e98c6b0b75916307e0a4cd9f422978",
+      "module_sha256": "1764a12d99de9ef291f1ed434b2ec7a3bd0ee7252f9a37b3f3546f9b6fee3230"
+    }
+  }
+}

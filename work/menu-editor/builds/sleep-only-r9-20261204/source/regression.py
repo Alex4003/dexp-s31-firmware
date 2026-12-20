@@ -1,0 +1,29 @@
+"""Preserved R6.1 reader/layout checks with the intentional root hook removed.
+
+New root/choice behavior is tested against the actual ARM image in test_native.
+Only legacy screen tests use this temporary in-memory view of the old root.
+"""
+import sys,json,struct
+from native_sleep import HERE,EDITOR,fw
+for name in ('dexp-repair-r8','dexp-minimal-r6','dexp-minimal-r5','dexp-minimal-r4','dexp-minimal-r3','dexp-minimal'):
+    sys.path.append(str(HERE.parent/name))
+import verify_refinements as r6
+from check_refinements import extra_checks
+from check_reader import check as reader_check
+from check_context import check as context_check
+from check_rotation import check as rotation_check
+
+def main():
+    result={}
+    c=fw.validate(json.loads((EDITOR/'builds/minimal-r6-1-poweroff-usb-20261204/project.json').read_text(encoding='utf-8')))
+    for v in fw.VARIANTS:
+        raw=fw.resource_file(v+'/BASE.RKW');tested=(HERE/(v+'.rkw')).read_bytes();data=bytearray(tested)
+        meta=json.loads((HERE.parent/'dexp-repair-r8/stable'/(v+'.json')).read_text());m=json.loads((HERE/(v+'.json')).read_text())
+        for hook in m['hooks'][:2]:struct.pack_into('<I',data,hook['address']-fw.BIAS,hook['before'])
+        struct.pack_into('<I',data,len(data)-8,fw.crc(data[0x41ac:-8]));struct.pack_into('<I',data,len(data)-4,fw.crc(data[:-4]))
+        counts={}
+        for title,fn in (('lists',r6.check),('refinements',extra_checks),('reader',reader_check),('context',context_check),('rotation',rotation_check)):
+            counts[title]=fn(data,raw,meta,v,c);print(v,title,counts[title],flush=True)
+        result[v]={'base_sha256':fw.digest(tested),'cases':counts,'arm_cases':sum(counts.values()),'legacy_view_restores_only':m['hooks'][:2]}
+    (HERE/'regressions.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
+if __name__=='__main__':main()

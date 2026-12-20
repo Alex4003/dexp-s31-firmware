@@ -1,0 +1,8 @@
+test_corrupt_final_write_is_detected_and_previous_path_restored (test_persistence.SaveTests.test_corrupt_final_write_is_detected_and_previous_path_restored) ... ok
+test_refused_final_write_does_not_report_success (test_persistence.SaveTests.test_refused_final_write_does_not_report_success) ... ok
+test_write_success_reads_final_path_and_enables_it (test_persistence.SaveTests.test_write_success_reads_final_path_and_enables_it) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 11.984s
+
+OK

@@ -1,0 +1,14 @@
+SYSTEM {"result": 1, "group_count": 3, "unknown_count": 1, "groups": [[102], [101, 103], [104]], "flat": [102, 4294967295, 101, 103, 4294967295, 104, 4294967295], "authors": ["Толстой", "Лем", "Толстой", ""]}
+SYSTEM {"result": 1, "group_count": 2, "unknown_count": 0, "groups": [[101], [102]], "flat": [101, 4294967295, 102, 4294967295], "authors": ["Лем", "Лемур"]}
+SYSTEM {"result": 1, "group_count": 1, "unknown_count": 0, "groups": [[101, 102]], "flat": [101, 102, 4294967295], "authors": ["Лемур", "Лем"]}
+SYSTEM {"result": 1, "group_count": 2, "unknown_count": 0, "groups": [[101], [102]], "flat": [101, 4294967295, 102, 4294967295], "authors": ["Лем", "лем"]}
+SYSTEM {"result": 1, "group_count": 2, "unknown_count": 0, "groups": [[101], [102]], "flat": [101, 4294967295, 102, 4294967295], "authors": ["Лем", "Лем "]}
+SYSTEM {"result": 1, "group_count": 1, "unknown_count": 2, "groups": [[101, 102]], "flat": [101, 102, 4294967295], "authors": ["", ""]}
+SYSTEM {"result": 1, "group_count": 1, "unknown_count": 0, "groups": [[101, 102]], "flat": [101, 102, 4294967295], "authors": ["Пушкин; Гоголь", "Пушкин"]}
+SYSTEM00 {"result": 1, "group_count": 3, "unknown_count": 1, "groups": [[102], [101, 103], [104]], "flat": [102, 4294967295, 101, 103, 4294967295, 104, 4294967295], "authors": ["Толстой", "Лем", "Толстой", ""]}
+SYSTEM00 {"result": 1, "group_count": 2, "unknown_count": 0, "groups": [[101], [102]], "flat": [101, 4294967295, 102, 4294967295], "authors": ["Лем", "Лемур"]}
+SYSTEM00 {"result": 1, "group_count": 1, "unknown_count": 0, "groups": [[101, 102]], "flat": [101, 102, 4294967295], "authors": ["Лемур", "Лем"]}
+SYSTEM00 {"result": 1, "group_count": 2, "unknown_count": 0, "groups": [[101], [102]], "flat": [101, 4294967295, 102, 4294967295], "authors": ["Лем", "лем"]}
+SYSTEM00 {"result": 1, "group_count": 2, "unknown_count": 0, "groups": [[101], [102]], "flat": [101, 4294967295, 102, 4294967295], "authors": ["Лем", "Лем "]}
+SYSTEM00 {"result": 1, "group_count": 1, "unknown_count": 2, "groups": [[101, 102]], "flat": [101, 102, 4294967295], "authors": ["", ""]}
+SYSTEM00 {"result": 1, "group_count": 1, "unknown_count": 0, "groups": [[101, 102]], "flat": [101, 102, 4294967295], "authors": ["Пушкин; Гоголь", "Пушкин"]}

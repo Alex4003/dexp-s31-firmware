@@ -1,0 +1,911 @@
+{
+  "variant": "SYSTEM",
+  "base_sha256": "03d9eca5a44df48ebf6f7b286ebd81081ca72102f7a8051e666808dc4131f2ea",
+  "output_sha256": "b51773ee82154d391f8fd2b77f80697c8ca9b832b33eba38ce411e467c502b5a",
+  "allocations": [
+    {
+      "name": "sleep setting paths",
+      "address": 1611687456,
+      "size": 56
+    },
+    {
+      "name": "sleep setting rb",
+      "address": 1610786176,
+      "size": 4
+    },
+    {
+      "name": "sleep setting wb",
+      "address": 1610778636,
+      "size": 4
+    },
+    {
+      "name": "sleep title",
+      "address": 1610881812,
+      "size": 28
+    },
+    {
+      "name": "sleep write error",
+      "address": 1611565740,
+      "size": 28
+    },
+    {
+      "name": "sleep read setting fragment 0",
+      "address": 1611578432,
+      "size": 180
+    },
+    {
+      "name": "sleep write setting fragment 0",
+      "address": 1611709872,
+      "size": 176
+    },
+    {
+      "name": "sleep native 0x60029b00",
+      "address": 1610773844,
+      "size": 8
+    },
+    {
+      "name": "sleep native 0x60026a84",
+      "address": 1610779680,
+      "size": 8
+    },
+    {
+      "name": "sleep create window fragment 0",
+      "address": 1610774992,
+      "size": 156
+    },
+    {
+      "name": "sleep key fragment 0",
+      "address": 1611604204,
+      "size": 272
+    },
+    {
+      "name": "sleep key fragment 1",
+      "address": 1611604476,
+      "size": 172
+    },
+    {
+      "name": "sleep choose decoder fragment 0",
+      "address": 1611578612,
+      "size": 44
+    },
+    {
+      "name": "sleep label fragment 0",
+      "address": 1610783320,
+      "size": 116
+    },
+    {
+      "name": "choice paint dispatch",
+      "address": 1611710048,
+      "size": 64
+    },
+    {
+      "name": "choice explicit module load",
+      "address": 1611613540,
+      "size": 48
+    },
+    {
+      "name": "picker safe opendir",
+      "address": 1610783436,
+      "size": 12
+    },
+    {
+      "name": "picker choice label",
+      "address": 1611723716,
+      "size": 28
+    },
+    {
+      "name": "sleep default label",
+      "address": 1611708356,
+      "size": 28
+    },
+    {
+      "name": "picker strict BMP fragment 0",
+      "address": 1611604648,
+      "size": 280
+    },
+    {
+      "name": "picker strict BMP fragment 1",
+      "address": 1611565352,
+      "size": 264
+    },
+    {
+      "name": "picker strict BMP fragment 2",
+      "address": 1610775148,
+      "size": 276
+    },
+    {
+      "name": "picker strict BMP fragment 3",
+      "address": 1611565288,
+      "size": 52
+    },
+    {
+      "name": "coordinate focus frame",
+      "address": 1611565616,
+      "size": 116
+    },
+    {
+      "name": "sleep path record name",
+      "address": 1611729412,
+      "size": 28
+    },
+    {
+      "name": "configured sleep BMP fragment 0",
+      "address": 1611577888,
+      "size": 272
+    },
+    {
+      "name": "configured sleep BMP fragment 1",
+      "address": 1610775424,
+      "size": 104
+    },
+    {
+      "name": "picker module cache",
+      "address": 1610755236,
+      "size": 4
+    },
+    {
+      "name": "picker internal module path",
+      "address": 1611674540,
+      "size": 20
+    },
+    {
+      "name": "picker explicit load fragment 0",
+      "address": 1611578160,
+      "size": 272
+    },
+    {
+      "name": "picker explicit load fragment 1",
+      "address": 1610785692,
+      "size": 92
+    },
+    {
+      "name": "picker explicit choice fragment 0",
+      "address": 1610775528,
+      "size": 84
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1610785784,
+      "size": 168
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1611604928,
+      "size": 80
+    },
+    {
+      "name": "sleep paint fragment 2",
+      "address": 1611674560,
+      "size": 20
+    }
+  ],
+  "reserves": [
+    [
+      1610786176,
+      1610786180
+    ],
+    [
+      1610773844,
+      1610773852
+    ],
+    [
+      1610774992,
+      1610775616
+    ],
+    [
+      1610778636,
+      1610778640
+    ],
+    [
+      1610779680,
+      1610779688
+    ],
+    [
+      1610781500,
+      1610781504
+    ],
+    [
+      1610783320,
+      1610783448
+    ],
+    [
+      1610788476,
+      1610788480
+    ],
+    [
+      1610760832,
+      1610760840
+    ],
+    [
+      1610757932,
+      1610757936
+    ],
+    [
+      1610755236,
+      1610755240
+    ],
+    [
+      1610881812,
+      1610881840
+    ],
+    [
+      1611447580,
+      1611447596
+    ],
+    [
+      1611565288,
+      1611565348
+    ],
+    [
+      1611565740,
+      1611565768
+    ],
+    [
+      1611578432,
+      1611578656
+    ],
+    [
+      1611604204,
+      1611605008
+    ],
+    [
+      1611609520,
+      1611609536
+    ],
+    [
+      1611613540,
+      1611613588
+    ],
+    [
+      1611674540,
+      1611674588
+    ],
+    [
+      1611687456,
+      1611687512
+    ],
+    [
+      1611694332,
+      1611694336
+    ],
+    [
+      1611695224,
+      1611695240
+    ],
+    [
+      1611698676,
+      1611698680
+    ],
+    [
+      1611708356,
+      1611708392
+    ],
+    [
+      1611709872,
+      1611710116
+    ],
+    [
+      1611723716,
+      1611723748
+    ],
+    [
+      1611729412,
+      1611729456
+    ]
+  ],
+  "released": [
+    {
+      "name": "poweroff window BMP pointer",
+      "address": 1611694332,
+      "size": 4
+    },
+    {
+      "name": "external poweroff BMP path",
+      "address": 1611613540,
+      "size": 48
+    },
+    {
+      "name": "external poweroff paint",
+      "address": 1611709872,
+      "size": 216
+    },
+    {
+      "name": "external poweroff preload",
+      "address": 1611565288,
+      "size": 60
+    },
+    {
+      "name": "external poweroff release",
+      "address": 1611729412,
+      "size": 44
+    }
+  ],
+  "restored_shutdown": [
+    {
+      "address": 1610686168,
+      "before": 3926124468,
+      "after": 3912056880
+    },
+    {
+      "address": 1610685748,
+      "before": 3926088427,
+      "after": 3844988932
+    },
+    {
+      "address": 1610685656,
+      "before": 3926129481,
+      "after": 3912056848
+    }
+  ],
+  "hooks": [
+    {
+      "address": 1610783488,
+      "before": 3912060400,
+      "after": 3926073832,
+      "adapter": 1611604648
+    },
+    {
+      "address": 1610771076,
+      "before": 3912060920,
+      "after": 3926076824,
+      "adapter": 1611604204
+    },
+    {
+      "address": 1611580136,
+      "before": 3942642061,
+      "after": 3942645377,
+      "adapter": 1611578612
+    }
+  ],
+  "api": {
+    "open": 1611931288,
+    "close": 1611928848,
+    "malloc": 1611049380,
+    "free": 1611051508,
+    "gray": 1611709684,
+    "clear": 1611136392,
+    "read": 1611928944,
+    "write": 1611929000,
+    "create": 1611140420,
+    "close_win": 1611133668,
+    "invalidate": 1611133184,
+    "normalize": 1611203972,
+    "select": 1610770568,
+    "bitmap": 1611705000,
+    "label": 1611708196,
+    "fill": 1611099316,
+    "sid_draw": 1611705616,
+    "utf_draw": 1611705376,
+    "sid_width": 1611107640,
+    "utf_width": 1611104136,
+    "angle_get": 1611704676,
+    "format_get": 1611552580,
+    "getitem": 1611216584,
+    "frame": 1611565616,
+    "decode": 1611604648,
+    "mode_write": 1611709872,
+    "opendir": 1611929416,
+    "readdir": 1611929852,
+    "closedir": 1611929960,
+    "unlink": 1611931608
+  },
+  "root": 10113,
+  "choice": 27168,
+  "count": 7,
+  "sids": [
+    41558,
+    41682,
+    41686,
+    41684,
+    41761,
+    41798,
+    41683
+  ],
+  "prototype": 1614114548,
+  "table": 1614113992,
+  "read": 1611578432,
+  "write": 1611709872,
+  "paint": 1611710048,
+  "key": 1611604204,
+  "create": 1611613540,
+  "draw": 1610783320,
+  "oldpaint": 1610773844,
+  "oldkey": 1610779680,
+  "oldload": 1611565348,
+  "sleep": 1611578612,
+  "paths": 1611687456,
+  "strings": {
+    "title": 1610881812,
+    "stock": 1611708356,
+    "disk": 1611723716,
+    "error": 1611565740
+  },
+  "file": "SLEEP.SET",
+  "format": {
+    "stock": "S0",
+    "disk": "S1",
+    "default": "disk"
+  },
+  "boot_io": false,
+  "external_poweroff": false,
+  "custom_module": false,
+  "extra_touch_reserves": false,
+  "code_bytes": 1724,
+  "free_bytes": 208,
+  "paint_fix_hooks": [
+    {
+      "address": 1610783488,
+      "before": 3942643673,
+      "after": 3926073832,
+      "adapter": 1611604648
+    }
+  ],
+  "paint_fix_allocations": [
+    {
+      "name": "sleep label fragment 0",
+      "address": 1610783320,
+      "size": 116
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1611604648,
+      "size": 308
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1610775148,
+      "size": 132
+    }
+  ],
+  "released_paint": [
+    {
+      "name": "sleep label fragment 0",
+      "address": 1610783320,
+      "size": 92
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1610775148,
+      "size": 308
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1610775456,
+      "size": 108
+    }
+  ],
+  "native_full_fill": true,
+  "normal_font": 26,
+  "selected_font": 29,
+  "text_left": 48,
+  "frame_x": 32,
+  "first_y": 112,
+  "pitch": 96,
+  "unchanged_sleep_logic": true,
+  "released_menu_code": [
+    {
+      "name": "sleep stock label",
+      "address": 1611447580,
+      "size": 16
+    },
+    {
+      "name": "sleep disk label",
+      "address": 1611609520,
+      "size": 16
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1611604648,
+      "size": 308
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1610775148,
+      "size": 132
+    }
+  ],
+  "new_allocations": [
+    {
+      "name": "choice paint dispatch",
+      "address": 1611710048,
+      "size": 64
+    },
+    {
+      "name": "choice explicit module load",
+      "address": 1611613540,
+      "size": 48
+    },
+    {
+      "name": "picker safe opendir",
+      "address": 1610783436,
+      "size": 12
+    },
+    {
+      "name": "picker choice label",
+      "address": 1611723716,
+      "size": 28
+    },
+    {
+      "name": "sleep default label",
+      "address": 1611708356,
+      "size": 28
+    },
+    {
+      "name": "picker strict BMP fragment 0",
+      "address": 1611604648,
+      "size": 280
+    },
+    {
+      "name": "picker strict BMP fragment 1",
+      "address": 1611565352,
+      "size": 264
+    },
+    {
+      "name": "picker strict BMP fragment 2",
+      "address": 1610775148,
+      "size": 276
+    },
+    {
+      "name": "picker strict BMP fragment 3",
+      "address": 1611565288,
+      "size": 52
+    },
+    {
+      "name": "coordinate focus frame",
+      "address": 1611565616,
+      "size": 116
+    },
+    {
+      "name": "sleep path record name",
+      "address": 1611729412,
+      "size": 28
+    },
+    {
+      "name": "configured sleep BMP fragment 0",
+      "address": 1611577888,
+      "size": 272
+    },
+    {
+      "name": "configured sleep BMP fragment 1",
+      "address": 1610775424,
+      "size": 104
+    },
+    {
+      "name": "picker module cache",
+      "address": 1610755236,
+      "size": 4
+    },
+    {
+      "name": "picker internal module path",
+      "address": 1611674540,
+      "size": 20
+    },
+    {
+      "name": "picker explicit load fragment 0",
+      "address": 1611578160,
+      "size": 272
+    },
+    {
+      "name": "picker explicit load fragment 1",
+      "address": 1610785692,
+      "size": 92
+    },
+    {
+      "name": "picker explicit choice fragment 0",
+      "address": 1610775528,
+      "size": 84
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1610785784,
+      "size": 168
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1611604928,
+      "size": 80
+    },
+    {
+      "name": "sleep paint fragment 2",
+      "address": 1611674560,
+      "size": 20
+    }
+  ],
+  "new_reserves": [
+    [
+      1610755236,
+      1610755240
+    ],
+    [
+      1610757932,
+      1610757936
+    ],
+    [
+      1610760832,
+      1610760840
+    ],
+    [
+      1610772944,
+      1610773016
+    ],
+    [
+      1610775148,
+      1610775616
+    ],
+    [
+      1610781500,
+      1610781504
+    ],
+    [
+      1610783436,
+      1610783448
+    ],
+    [
+      1610785692,
+      1610785952
+    ],
+    [
+      1610788476,
+      1610788480
+    ],
+    [
+      1611447580,
+      1611447596
+    ],
+    [
+      1611565288,
+      1611565348
+    ],
+    [
+      1611565352,
+      1611565740
+    ],
+    [
+      1611577888,
+      1611578432
+    ],
+    [
+      1611604648,
+      1611605008
+    ],
+    [
+      1611609520,
+      1611609536
+    ],
+    [
+      1611613540,
+      1611613588
+    ],
+    [
+      1611674540,
+      1611674588
+    ],
+    [
+      1611694332,
+      1611694336
+    ],
+    [
+      1611695224,
+      1611695240
+    ],
+    [
+      1611698676,
+      1611698680
+    ],
+    [
+      1611708356,
+      1611708392
+    ],
+    [
+      1611710048,
+      1611710116
+    ],
+    [
+      1611723716,
+      1611723748
+    ],
+    [
+      1611729412,
+      1611729456
+    ]
+  ],
+  "released_picker_code": [
+    {
+      "name": "external BMP decoder fragment 0",
+      "address": 1611565348,
+      "size": 280
+    },
+    {
+      "name": "external BMP decoder fragment 1",
+      "address": 1611577888,
+      "size": 268
+    },
+    {
+      "name": "external BMP decoder fragment 2",
+      "address": 1611578156,
+      "size": 276
+    },
+    {
+      "name": "external BMP decoder fragment 3",
+      "address": 1611565628,
+      "size": 112
+    }
+  ],
+  "released_options_data": [
+    {
+      "name": "descriptor options",
+      "address": 1610772944,
+      "size": 72
+    },
+    {
+      "name": "localized fields options",
+      "address": 1610785692,
+      "size": 260
+    }
+  ],
+  "edits": [
+    {
+      "address": 1611929808,
+      "before": 3850870788,
+      "after": 3942359165
+    },
+    {
+      "address": 1611565348,
+      "before": 3912060912,
+      "after": 3925871677
+    },
+    {
+      "address": 1611604568,
+      "before": 3788898996,
+      "after": 3942438498
+    },
+    {
+      "address": 1611604560,
+      "before": 3959215582,
+      "after": 3942648003
+    },
+    {
+      "address": 1610783488,
+      "before": 3926073832,
+      "after": 3926100182
+    }
+  ],
+  "native_paint": 1610785784,
+  "entry_key": 1611604204,
+  "picker_apply": 1610775528,
+  "frame": 1611565616,
+  "configured": 1611577888,
+  "strict": 1611604648,
+  "module_loader": 1611578160,
+  "module_cache": 1610755236,
+  "module": {
+    "exports": {
+      "$a.0": 64,
+      "$d.1": 1472,
+      "$a.2": 1540,
+      "open_menu": 1556,
+      "$d.3": 1552,
+      "$a.4": 1556,
+      "$d.5": 2684,
+      "prototype": 5956,
+      "init": 2724,
+      "$a.6": 2724,
+      "destroy": 2736,
+      "$d.7": 2800,
+      "paint": 2804,
+      "$a.8": 2804,
+      "$d.9": 3680,
+      "key": 3720,
+      "$a.10": 3720,
+      "save": 4460,
+      "$d.11": 4436,
+      "$a.12": 4460,
+      "record": 5148,
+      "$d.13": 5116,
+      "$a.14": 5148,
+      "$d.15": 5424,
+      "events": 5968,
+      "memcpy": 64,
+      "__aeabi_memcpy": 96,
+      "__aeabi_memcpy4": 124,
+      "paint_choice": 152,
+      "open_picker": 1540
+    },
+    "relocations": [
+      1488,
+      1496,
+      1500,
+      1504,
+      1508,
+      1520,
+      1528,
+      1532,
+      1536,
+      1552,
+      2700,
+      2704,
+      2708,
+      3696,
+      3704,
+      3708,
+      3712,
+      3716,
+      4452,
+      4456,
+      5116,
+      5120,
+      5124,
+      5136,
+      5144,
+      5424,
+      5436,
+      5960,
+      5980,
+      5996,
+      6012,
+      6028
+    ],
+    "relocation_offset": 6048,
+    "size": 6176,
+    "api": {
+      "open": 1611931288,
+      "close": 1611928848,
+      "malloc": 1611049380,
+      "free": 1611051508,
+      "gray": 1611709684,
+      "clear": 1611136392,
+      "read": 1611928944,
+      "write": 1611929000,
+      "create": 1611140420,
+      "close_win": 1611133668,
+      "invalidate": 1611133184,
+      "normalize": 1611203972,
+      "select": 1610770568,
+      "bitmap": 1611705000,
+      "label": 1611708196,
+      "fill": 1611099316,
+      "sid_draw": 1611705616,
+      "utf_draw": 1611705376,
+      "sid_width": 1611107640,
+      "utf_width": 1611104136,
+      "angle_get": 1611704676,
+      "format_get": 1611552580,
+      "getitem": 1611216584,
+      "frame": 1611565616,
+      "decode": 1611604648,
+      "mode_write": 1611709872,
+      "opendir": 1611929416,
+      "readdir": 1611929852,
+      "closedir": 1611929960,
+      "unlink": 1611931608
+    },
+    "command": [
+      ".\\work\\toolchain\\ziglang\\zig.exe",
+      "cc",
+      "-target",
+      "arm-freestanding-eabi",
+      "-mcpu=arm926ej_s",
+      "-marm",
+      "-Oz",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-stack-protector",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-I",
+      ".\\work\\dexp-sleep-r9-3\\SYSTEM",
+      "-c",
+      ".\\work\\dexp-sleep-r9-3\\picker.c",
+      "-o",
+      ".\\work\\dexp-sleep-r9-3\\SYSTEM\\picker.o"
+    ],
+    "sha256": "125955abd5fdf3133f0bc8efbaa205185e7ad2ccdc7bd9ace5b5c6fa2c25997d",
+    "fnv": 3191944685
+  },
+  "pick_label": 1611723716,
+  "no_boot_hooks": true,
+  "picker_loaded_only_on_explicit_input": true,
+  "choice_rows": 2,
+  "choice_footer": true,
+  "no_rename_api": true
+}

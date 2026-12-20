@@ -1,0 +1,12 @@
+{
+  "cpu": "ARM926EJ-S",
+  "methods": 4,
+  "native_bitmap_and_damage_executed": true,
+  "native_refresh_gate_executed": true,
+  "late_io_rejected": true,
+  "hardware_tested": false,
+  "files": {
+    "SYSTEM": "b44b07b84e2a027c423cd4ca76013f7575a886b7bb860e7fc9a53b2abd301162",
+    "SYSTEM00": "c8320f78e420c994c3872b0f2bd8c55d702c4209763ee147e4148e096a48ec29"
+  }
+}

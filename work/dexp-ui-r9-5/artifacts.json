@@ -1,0 +1,134 @@
+{
+  "image_filename": "DEXP-S31-ui-font-wallpapers-r9-5-20261204.img",
+  "output_sha256": "79f1913b02206099fd95b67c6c28d2efa9b67f3ae3236e3690cd2da7cd53597b",
+  "size": 238175132,
+  "base_image": ".\\work\\menu-editor\\builds\\poweroff-picker-r9-4-20261204\\DEXP-S31-poweroff-picker-r9-4-20261204.img",
+  "base_sha256": "d729b04cc3802aa7cb15824eb48da7daba3516dfe8d76e1541e3ea2cdc1167c0",
+  "base_boot_and_sleep_hardware_confirmed": true,
+  "hardware_tested": false,
+  "files": {
+    "SYSTEM/BASE.RKW": {
+      "sha256": "b44b07b84e2a027c423cd4ca76013f7575a886b7bb860e7fc9a53b2abd301162",
+      "size": 4272428
+    },
+    "SYSTEM/SLEEP.BIN": {
+      "sha256": "477a951a4947b6544f49987bc821956965d6bb0eb20f523f048dff82383f577d",
+      "size": 13948
+    },
+    "SYSTEM00/BASE.RKW": {
+      "sha256": "c8320f78e420c994c3872b0f2bd8c55d702c4209763ee147e4148e096a48ec29",
+      "size": 4273516
+    },
+    "SYSTEM00/SLEEP.BIN": {
+      "sha256": "733303d43b9bac4c99d1dc42ee885047415a486e2f8ad704ffd9e3603069b2e1",
+      "size": 13948
+    }
+  },
+  "added_files": [],
+  "unchanged_files": 357,
+  "boot_prefix_unchanged": true,
+  "bitmaps_and_fonts_identical_to_r9_4": true,
+  "ui_font_init_uses_cache_only": true,
+  "no_configuration_io_during_boot": true,
+  "picker_load_trigger": "explicit Options menu, first main-menu input or native shutdown creation",
+  "frame": "native rectangle fill 680x68 at x=32, rowY-14, border=3",
+  "normal_font": 26,
+  "selected_font": 29,
+  "setting": "Опции → Обои → Сон → Выбрать файл",
+  "formats": [
+    "BMP 758x1024 8-bit BI_RGB"
+  ],
+  "settings": [
+    "SLEEP.SET",
+    "SLEEP.PTH",
+    "POWEROFF.SET",
+    "POWEROFF.PTH",
+    "UIFONT.SET",
+    "UIFONT.PTH"
+  ],
+  "font_verification": {
+    "methods": 9,
+    "cpu": "ARM926EJ-S",
+    "native_ui_initializer": true,
+    "native_ttf_loader_wrapper": true,
+    "native_file_wrappers": true,
+    "freetype_face_parser_fixture": true,
+    "os_fixture": true,
+    "physical_device_tested": false,
+    "files": {
+      "SYSTEM": "b44b07b84e2a027c423cd4ca76013f7575a886b7bb860e7fc9a53b2abd301162",
+      "SYSTEM00": "c8320f78e420c994c3872b0f2bd8c55d702c4209763ee147e4148e096a48ec29"
+    }
+  },
+  "ui_font_setting": "Опции → Шрифты → Шрифт интерфейса",
+  "ui_font_default": "PressStart",
+  "ui_font_limit_bytes": 2097152,
+  "ui_font_path_encoding": "printable ASCII",
+  "ui_font_restore": "first main-menu key input after startup",
+  "poweroff_verification": {
+    "cpu": "ARM926EJ-S",
+    "methods": 4,
+    "native_bitmap_and_damage_executed": true,
+    "native_refresh_gate_executed": true,
+    "late_io_rejected": true,
+    "hardware_tested": false,
+    "files": {
+      "SYSTEM": "b44b07b84e2a027c423cd4ca76013f7575a886b7bb860e7fc9a53b2abd301162",
+      "SYSTEM00": "c8320f78e420c994c3872b0f2bd8c55d702c4209763ee147e4148e096a48ec29"
+    }
+  },
+  "poweroff_menu_verification": {
+    "methods": 3,
+    "decoder_fixture_only": true,
+    "native_event_dispatcher": true,
+    "files": {
+      "SYSTEM": "b44b07b84e2a027c423cd4ca76013f7575a886b7bb860e7fc9a53b2abd301162",
+      "SYSTEM00": "c8320f78e420c994c3872b0f2bd8c55d702c4209763ee147e4148e096a48ec29"
+    }
+  },
+  "poweroff_native_bitmap": true,
+  "poweroff_setting": "Опции → Обои → Выключение → Выбрать файл",
+  "poweroff_default": "stock",
+  "menu_choices": [
+    "По умолчанию",
+    "Выбрать файл"
+  ],
+  "current_path_footer": true,
+  "native_rename_api_removed": true,
+  "final_destination_readback": true,
+  "persistence_verification": {
+    "methods": 3,
+    "actual_native_file_wrappers": true,
+    "final_destination_readback": true,
+    "files": {
+      "SYSTEM": "b44b07b84e2a027c423cd4ca76013f7575a886b7bb860e7fc9a53b2abd301162",
+      "SYSTEM00": "c8320f78e420c994c3872b0f2bd8c55d702c4209763ee147e4148e096a48ec29"
+    }
+  },
+  "backward_compatible_default": "Screens/sleep.bmp on D/E if SLEEP.PTH is absent",
+  "picker_verification": {
+    "cpu": "ARM926EJ-S",
+    "methods": 14,
+    "physical_device_tested": false,
+    "arm_invocations": 197,
+    "files": {
+      "SYSTEM": "b44b07b84e2a027c423cd4ca76013f7575a886b7bb860e7fc9a53b2abd301162",
+      "SYSTEM00": "c8320f78e420c994c3872b0f2bd8c55d702c4209763ee147e4148e096a48ec29"
+    }
+  },
+  "redraw_verification": {
+    "cpu": "ARM926EJ-S",
+    "methods": 4,
+    "r9_failure_reproduced": true,
+    "native_fill_and_dirty_bounds_executed": true,
+    "full_frame_comparisons": true,
+    "bitmap_source": "R9",
+    "font_source": "R9 PressStart",
+    "physical_eink_tested": false,
+    "files": {
+      "SYSTEM": "b44b07b84e2a027c423cd4ca76013f7575a886b7bb860e7fc9a53b2abd301162",
+      "SYSTEM00": "c8320f78e420c994c3872b0f2bd8c55d702c4209763ee147e4148e096a48ec29"
+    }
+  },
+  "regression_cases": 2148
+}

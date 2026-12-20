@@ -1,0 +1,20 @@
+test_apply_and_failure_menu (__main__.NativeTests.test_apply_and_failure_menu) ... ok
+test_binary_boundaries (__main__.NativeTests.test_binary_boundaries) ... ok
+test_cursor_wrap_and_both_windows (__main__.NativeTests.test_cursor_wrap_and_both_windows) ... ok
+test_native_list_dispatch_and_constructor (__main__.NativeTests.test_native_list_dispatch_and_constructor) ... ok
+test_open_sleep_point_and_back (__main__.NativeTests.test_open_sleep_point_and_back) ... ok
+test_original_options_dispatch (__main__.NativeTests.test_original_options_dispatch) ... ok
+test_paint_root_and_choice (__main__.NativeTests.test_paint_root_and_choice) ... ok
+test_read_e_and_preference (__main__.NativeTests.test_read_e_and_preference) ... ok
+test_real_sleep_decoder_and_fallback (__main__.NativeTests.test_real_sleep_decoder_and_fallback) ... ok
+test_records (__main__.NativeTests.test_records) ... ok
+test_sleep_routes (__main__.NativeTests.test_sleep_routes) ... ok
+test_unrelated_windows_passthrough (__main__.NativeTests.test_unrelated_windows_passthrough) ... ok
+test_write_and_cold_read (__main__.NativeTests.test_write_and_cold_read) ... ok
+test_write_errors (__main__.NativeTests.test_write_errors) ... ok
+test_write_fallback (__main__.NativeTests.test_write_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 63.836s
+
+OK

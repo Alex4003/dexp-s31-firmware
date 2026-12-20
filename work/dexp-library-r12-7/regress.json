@@ -1,0 +1,37 @@
+{
+  "files": {
+    "SYSTEM": "949f2f063ebc5cfebc74c78ecb73a0274ea86adfe634d7c663e07037a95b4ede",
+    "SYSTEM00": "8191ca2359d8a36637fcf8806913239e9b1fe181d49bd0f58cee76d55e2790d8"
+  },
+  "tests": {
+    "adaptive": [
+      "AdaptiveFirmware",
+      5
+    ],
+    "telemetry": [
+      "Diagnostics",
+      7
+    ],
+    "wake_keys": [
+      "WakeKeys",
+      7
+    ],
+    "retry": [
+      "Retry",
+      7
+    ],
+    "sleep_policy": [
+      "FinalSleepTests",
+      14
+    ]
+  },
+  "runner": "23ae5c866daeb14afd6539df4dfae09e2b5df930bc19a8caec7a45e6b91fe2e3",
+  "log": "145cebf630d636f126bbc118079424b2e70bf6b6a21d70214e0db71a9f28de68",
+  "sources": {
+    "adaptive": "fdfb09dfe2d07d9516dbba9623f0ba27d262722c5c2f6931b5a1d4187be2c12c",
+    "telemetry": "5fb564ace42021df2c29a9245b595f72cdaa087e1e21f6c5a47bd95b459681c9",
+    "wake_keys": "3eecca827b3482ea92bbda22e52a1e3ffc748357e7a73fece18b64ef54068338",
+    "retry": "240776df3cdda95e164bbbbb3c2f05bc66a4e85f70ffe407d1a847dbf5222519",
+    "sleep_policy": "6f7f666f5789553432fcced9e82023b8bd214434ddcc1aba3788201fcb54f8ec"
+  }
+}

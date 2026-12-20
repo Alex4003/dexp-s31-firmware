@@ -1,0 +1,2785 @@
+{
+  "variant": "SYSTEM",
+  "base_sha256": "b51773ee82154d391f8fd2b77f80697c8ca9b832b33eba38ce411e467c502b5a",
+  "output_sha256": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+  "allocations": [
+    {
+      "name": "sleep setting paths",
+      "address": 1611687456,
+      "size": 56
+    },
+    {
+      "name": "sleep setting rb",
+      "address": 1610786176,
+      "size": 4
+    },
+    {
+      "name": "sleep title",
+      "address": 1610881812,
+      "size": 28
+    },
+    {
+      "name": "sleep read setting fragment 0",
+      "address": 1611578432,
+      "size": 180
+    },
+    {
+      "name": "sleep native 0x60029b00",
+      "address": 1610773844,
+      "size": 8
+    },
+    {
+      "name": "sleep native 0x60026a84",
+      "address": 1610779680,
+      "size": 8
+    },
+    {
+      "name": "sleep key fragment 0",
+      "address": 1611604204,
+      "size": 272
+    },
+    {
+      "name": "sleep key fragment 1",
+      "address": 1611604476,
+      "size": 172
+    },
+    {
+      "name": "sleep choose decoder fragment 0",
+      "address": 1611578612,
+      "size": 44
+    },
+    {
+      "name": "sleep label fragment 0",
+      "address": 1610783320,
+      "size": 116
+    },
+    {
+      "name": "choice paint dispatch",
+      "address": 1611710048,
+      "size": 64
+    },
+    {
+      "name": "choice explicit module load",
+      "address": 1611613540,
+      "size": 48
+    },
+    {
+      "name": "picker safe opendir",
+      "address": 1610783436,
+      "size": 12
+    },
+    {
+      "name": "picker strict BMP fragment 0",
+      "address": 1611604648,
+      "size": 280
+    },
+    {
+      "name": "picker strict BMP fragment 1",
+      "address": 1611565352,
+      "size": 264
+    },
+    {
+      "name": "picker strict BMP fragment 2",
+      "address": 1610775148,
+      "size": 276
+    },
+    {
+      "name": "picker strict BMP fragment 3",
+      "address": 1611565288,
+      "size": 52
+    },
+    {
+      "name": "coordinate focus frame",
+      "address": 1611565616,
+      "size": 116
+    },
+    {
+      "name": "sleep path record name",
+      "address": 1611729412,
+      "size": 28
+    },
+    {
+      "name": "configured sleep BMP fragment 0",
+      "address": 1611577888,
+      "size": 272
+    },
+    {
+      "name": "configured sleep BMP fragment 1",
+      "address": 1610775424,
+      "size": 104
+    },
+    {
+      "name": "picker module cache",
+      "address": 1610755236,
+      "size": 4
+    },
+    {
+      "name": "picker internal module path",
+      "address": 1611674540,
+      "size": 20
+    },
+    {
+      "name": "poweroff creator dispatch",
+      "address": 1610910368,
+      "size": 56
+    },
+    {
+      "name": "poweroff paint dispatch",
+      "address": 1610912836,
+      "size": 28
+    },
+    {
+      "name": "poweroff destroy dispatch",
+      "address": 1610912932,
+      "size": 28
+    },
+    {
+      "name": "poweroff resource dispatch",
+      "address": 1611687396,
+      "size": 52
+    },
+    {
+      "name": "legacy menu writer dispatch",
+      "address": 1610912800,
+      "size": 32
+    },
+    {
+      "name": "original poweroff create",
+      "address": 1610760832,
+      "size": 8
+    },
+    {
+      "name": "original poweroff paint",
+      "address": 1611565340,
+      "size": 8
+    },
+    {
+      "name": "original poweroff destroy",
+      "address": 1611687448,
+      "size": 8
+    },
+    {
+      "name": "original poweroff resource",
+      "address": 1611447580,
+      "size": 8
+    },
+    {
+      "name": "original reading descriptor",
+      "address": 1611447588,
+      "size": 8
+    },
+    {
+      "name": "original reading join",
+      "address": 1611609520,
+      "size": 8
+    },
+    {
+      "name": "original reading label",
+      "address": 1611609528,
+      "size": 8
+    },
+    {
+      "name": "original reading battery_paint",
+      "address": 1611695224,
+      "size": 8
+    },
+    {
+      "name": "original reading dialog_create",
+      "address": 1611695232,
+      "size": 8
+    },
+    {
+      "name": "original reading ft_new",
+      "address": 1611729440,
+      "size": 8
+    },
+    {
+      "name": "original reading ft_destroy",
+      "address": 1611729448,
+      "size": 8
+    },
+    {
+      "name": "original reading css",
+      "address": 1610913324,
+      "size": 8
+    },
+    {
+      "name": "original reading light",
+      "address": 1610913332,
+      "size": 8
+    },
+    {
+      "name": "original reading search",
+      "address": 1610913340,
+      "size": 8
+    },
+    {
+      "name": "original reading open",
+      "address": 1610913528,
+      "size": 8
+    },
+    {
+      "name": "original reading sid",
+      "address": 1610913536,
+      "size": 8
+    },
+    {
+      "name": "reading label SIDs",
+      "address": 1610913544,
+      "size": 12
+    },
+    {
+      "name": "render original update",
+      "address": 1611674560,
+      "size": 8
+    },
+    {
+      "name": "render original aa",
+      "address": 1611674568,
+      "size": 8
+    },
+    {
+      "name": "render original weight",
+      "address": 1611674576,
+      "size": 8
+    },
+    {
+      "name": "render original command",
+      "address": 1610913292,
+      "size": 8
+    },
+    {
+      "name": "render original glyph",
+      "address": 1610913300,
+      "size": 8
+    },
+    {
+      "name": "reader rendering menu item",
+      "address": 1610774992,
+      "size": 108
+    },
+    {
+      "name": "screens explicit load fragment 0",
+      "address": 1611578160,
+      "size": 272
+    },
+    {
+      "name": "screens explicit load fragment 1",
+      "address": 1611747344,
+      "size": 92
+    },
+    {
+      "name": "screens root paint fragment 0",
+      "address": 1610785692,
+      "size": 260
+    },
+    {
+      "name": "cached UI font dispatch fragment 0",
+      "address": 1611723716,
+      "size": 32
+    },
+    {
+      "name": "deferred UI first main input fragment 0",
+      "address": 1610912968,
+      "size": 40
+    },
+    {
+      "name": "reading cached descriptor fragment 0",
+      "address": 1610913012,
+      "size": 32
+    },
+    {
+      "name": "reading cached join fragment 0",
+      "address": 1610913436,
+      "size": 32
+    },
+    {
+      "name": "reading cached label fragment 0",
+      "address": 1611565732,
+      "size": 32
+    },
+    {
+      "name": "reading cached battery_paint fragment 0",
+      "address": 1611708356,
+      "size": 32
+    },
+    {
+      "name": "reading cached ft_new fragment 0",
+      "address": 1610914236,
+      "size": 32
+    },
+    {
+      "name": "reading cached ft_destroy fragment 0",
+      "address": 1610912884,
+      "size": 32
+    },
+    {
+      "name": "reading cached css fragment 0",
+      "address": 1610775100,
+      "size": 32
+    },
+    {
+      "name": "reading cached light fragment 0",
+      "address": 1610910440,
+      "size": 32
+    },
+    {
+      "name": "reading cached search fragment 0",
+      "address": 1610772944,
+      "size": 32
+    },
+    {
+      "name": "reading cached open fragment 0",
+      "address": 1610772976,
+      "size": 32
+    },
+    {
+      "name": "reading cached sid fragment 0",
+      "address": 1611747436,
+      "size": 32
+    },
+    {
+      "name": "empty list footer fallback",
+      "address": 1610912916,
+      "size": 12
+    },
+    {
+      "name": "list header counter dispatch fragment 0",
+      "address": 1611747468,
+      "size": 32
+    },
+    {
+      "name": "sleep settings explicit preload fragment 0",
+      "address": 1611604928,
+      "size": 24
+    },
+    {
+      "name": "dialog module preload fragment 0",
+      "address": 1611604952,
+      "size": 20
+    },
+    {
+      "name": "render cached update fragment 0",
+      "address": 1611604972,
+      "size": 32
+    },
+    {
+      "name": "render cached aa fragment 0",
+      "address": 1613627828,
+      "size": 32
+    },
+    {
+      "name": "render cached weight fragment 0",
+      "address": 1613627860,
+      "size": 32
+    },
+    {
+      "name": "render cached glyph fragment 0",
+      "address": 1613627916,
+      "size": 32
+    },
+    {
+      "name": "reader render menu unavailable fallback fragment 0",
+      "address": 1613628004,
+      "size": 56
+    },
+    {
+      "name": "render cached command fragment 0",
+      "address": 1613627948,
+      "size": 32
+    },
+    {
+      "name": "render common GUI glyph fragment 0",
+      "address": 1610775528,
+      "size": 64
+    }
+  ],
+  "reserves": [
+    [
+      1610786176,
+      1610786180
+    ],
+    [
+      1610773844,
+      1610773852
+    ],
+    [
+      1610774992,
+      1610775616
+    ],
+    [
+      1610778636,
+      1610778640
+    ],
+    [
+      1610779680,
+      1610779688
+    ],
+    [
+      1610781500,
+      1610781504
+    ],
+    [
+      1610783320,
+      1610783448
+    ],
+    [
+      1610788476,
+      1610788480
+    ],
+    [
+      1610760832,
+      1610760840
+    ],
+    [
+      1610757932,
+      1610757936
+    ],
+    [
+      1610755236,
+      1610755240
+    ],
+    [
+      1610881812,
+      1610881840
+    ],
+    [
+      1611447580,
+      1611447596
+    ],
+    [
+      1611565288,
+      1611565348
+    ],
+    [
+      1611565740,
+      1611565768
+    ],
+    [
+      1611578432,
+      1611578656
+    ],
+    [
+      1611604204,
+      1611605008
+    ],
+    [
+      1611609520,
+      1611609536
+    ],
+    [
+      1611613540,
+      1611613588
+    ],
+    [
+      1611674540,
+      1611674588
+    ],
+    [
+      1611687456,
+      1611687512
+    ],
+    [
+      1611694332,
+      1611694336
+    ],
+    [
+      1611695224,
+      1611695240
+    ],
+    [
+      1611698676,
+      1611698680
+    ],
+    [
+      1611708356,
+      1611708392
+    ],
+    [
+      1611709872,
+      1611710116
+    ],
+    [
+      1611723716,
+      1611723748
+    ],
+    [
+      1611729412,
+      1611729456
+    ]
+  ],
+  "released": [
+    {
+      "name": "poweroff window BMP pointer",
+      "address": 1611694332,
+      "size": 4
+    },
+    {
+      "name": "external poweroff BMP path",
+      "address": 1611613540,
+      "size": 48
+    },
+    {
+      "name": "external poweroff paint",
+      "address": 1611709872,
+      "size": 216
+    },
+    {
+      "name": "external poweroff preload",
+      "address": 1611565288,
+      "size": 60
+    },
+    {
+      "name": "external poweroff release",
+      "address": 1611729412,
+      "size": 44
+    }
+  ],
+  "restored_shutdown": [
+    {
+      "address": 1610686168,
+      "before": 3926124468,
+      "after": 3912056880
+    },
+    {
+      "address": 1610685748,
+      "before": 3926088427,
+      "after": 3844988932
+    },
+    {
+      "address": 1610685656,
+      "before": 3926129481,
+      "after": 3912056848
+    }
+  ],
+  "hooks": [
+    {
+      "address": 1610783488,
+      "before": 3912060400,
+      "after": 3926073832,
+      "adapter": 1611604648
+    },
+    {
+      "address": 1610771076,
+      "before": 3912060920,
+      "after": 3926076824,
+      "adapter": 1611604204
+    },
+    {
+      "address": 1611580136,
+      "before": 3942642061,
+      "after": 3942645377,
+      "adapter": 1611578612
+    }
+  ],
+  "api": {
+    "open": 1611931288,
+    "close": 1611928848,
+    "malloc": 1611049380,
+    "free": 1611051508,
+    "gray": 1611709684,
+    "clear": 1611136392,
+    "read": 1611928944,
+    "write": 1611929000,
+    "create": 1611140420,
+    "close_win": 1611133668,
+    "invalidate": 1611133184,
+    "normalize": 1611203972,
+    "select": 1610770568,
+    "bitmap": 1611705000,
+    "label": 1611708196,
+    "fill": 1611099316,
+    "sid_draw": 1611705616,
+    "utf_draw": 1611705376,
+    "sid_width": 1611107640,
+    "utf_width": 1611104136,
+    "angle_get": 1611704676,
+    "format_get": 1611552580,
+    "getitem": 1611216584,
+    "frame": 1611565616,
+    "decode": 1611604648,
+    "mode_write": 1610912800,
+    "opendir": 1611929416,
+    "readdir": 1611929852,
+    "closedir": 1611929960,
+    "unlink": 1611931608,
+    "seek": 1611929056,
+    "tell": 1611929232,
+    "font_make": 1611153076,
+    "font_free": 1611153316,
+    "font_load": 1611153500,
+    "ui_init": 1611151048,
+    "ft_error": 1614136800,
+    "ft_face": 1614136604,
+    "original_poweroff_create": 1610760832,
+    "original_poweroff_paint": 1611565340,
+    "original_poweroff_destroy": 1611687448,
+    "window_bitmap": 1611105204,
+    "window_bitmap90": 1611087184,
+    "window_bitmap180": 1611083888,
+    "window_bitmap270": 1611082800,
+    "bitmap_header": 1615453640,
+    "original_descriptor": 1611447588,
+    "descriptor_new": 1612024408,
+    "descriptor_free": 1612024684,
+    "original_join": 1611609520,
+    "string_copy": 1613560852,
+    "original_label": 1611609528,
+    "original_battery_paint": 1611695224,
+    "reading_table": 1614172460,
+    "reading_sids": 1610913544,
+    "original_ft_new": 1611729440,
+    "original_ft_destroy": 1611729448,
+    "ft_done": 1611954520,
+    "font_face": 1611154292,
+    "font_update": 1611154488,
+    "font_cmap": 1611154652,
+    "font_glyph": 1611155248,
+    "glyph_done": 1611989516,
+    "original_css": 1610913324,
+    "original_light": 1610913332,
+    "original_search": 1610913340,
+    "string_ctor": 1612506236,
+    "udiv": 1613441284,
+    "options_state": 1614113968,
+    "light_on": 1614136384,
+    "original_open": 1610913528,
+    "original_sid": 1610913536,
+    "mkdir": 1611932224,
+    "attr_get": 1611922832,
+    "attr_set": 1611922180,
+    "header0_start": 1610885552,
+    "header0_end": 1610887600,
+    "header1_start": 1611422112,
+    "header1_end": 1611424856,
+    "header2_start": 1611444404,
+    "header2_end": 1611445476,
+    "header3_start": 1611596236,
+    "header3_end": 1611598424,
+    "header4_start": 1611602240,
+    "header4_end": 1611603396,
+    "header5_start": 1611614220,
+    "header5_end": 1611615744,
+    "header6_start": 1611670860,
+    "header6_end": 1611673864,
+    "header7_start": 1611683392,
+    "header7_end": 1611686648,
+    "header8_start": 1611689812,
+    "header8_end": 1611691936,
+    "render_original_update": 1611674560,
+    "render_original_aa": 1611674568,
+    "render_original_weight": 1611674576,
+    "render_original_command": 1610913292,
+    "render_original_glyph": 1610913300,
+    "render_ui_state": 1614136400,
+    "render_manager": 1614526332,
+    "render_weight_get": 1612765480,
+    "render_font_index": 1611704852,
+    "render_font_reset": 1611550996,
+    "render_bitmap_convert": 1611977444,
+    "render_bitmap_done": 1611977368
+  },
+  "root": 10113,
+  "choice": 27168,
+  "count": 7,
+  "sids": [
+    41558,
+    41682,
+    41686,
+    41684,
+    41761,
+    41798,
+    41683
+  ],
+  "prototype": 1614114548,
+  "table": 1614113992,
+  "read": 1611578432,
+  "write": 1610912800,
+  "paint": 1611710048,
+  "key": 1611604204,
+  "create": 1611613540,
+  "draw": 1610783320,
+  "oldpaint": 1610773844,
+  "oldkey": 1610779680,
+  "oldload": 1611565348,
+  "sleep": 1611578612,
+  "paths": 1611687456,
+  "strings": {
+    "title": 1610881812,
+    "stock": 1611708356,
+    "disk": 1611723716,
+    "error": 1611565740
+  },
+  "file": "SLEEP.SET",
+  "format": {
+    "stock": "S0",
+    "disk": "S1",
+    "default": "disk"
+  },
+  "boot_io": false,
+  "external_poweroff": false,
+  "custom_module": false,
+  "extra_touch_reserves": false,
+  "code_bytes": 1724,
+  "free_bytes": 404,
+  "paint_fix_hooks": [
+    {
+      "address": 1610783488,
+      "before": 3942643673,
+      "after": 3926073832,
+      "adapter": 1611604648
+    }
+  ],
+  "paint_fix_allocations": [
+    {
+      "name": "sleep label fragment 0",
+      "address": 1610783320,
+      "size": 116
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1611604648,
+      "size": 308
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1610775148,
+      "size": 132
+    }
+  ],
+  "released_paint": [
+    {
+      "name": "sleep label fragment 0",
+      "address": 1610783320,
+      "size": 92
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1610775148,
+      "size": 308
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1610775456,
+      "size": 108
+    }
+  ],
+  "native_full_fill": true,
+  "normal_font": 26,
+  "selected_font": 29,
+  "text_left": 48,
+  "frame_x": 32,
+  "first_y": 112,
+  "pitch": 96,
+  "unchanged_sleep_logic": true,
+  "released_menu_code": [
+    {
+      "name": "sleep stock label",
+      "address": 1611447580,
+      "size": 16
+    },
+    {
+      "name": "sleep disk label",
+      "address": 1611609520,
+      "size": 16
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1611604648,
+      "size": 308
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1610775148,
+      "size": 132
+    }
+  ],
+  "new_allocations": [
+    {
+      "name": "poweroff creator dispatch",
+      "address": 1610910368,
+      "size": 56
+    },
+    {
+      "name": "poweroff paint dispatch",
+      "address": 1610912836,
+      "size": 28
+    },
+    {
+      "name": "poweroff destroy dispatch",
+      "address": 1610912932,
+      "size": 28
+    },
+    {
+      "name": "poweroff resource dispatch",
+      "address": 1611687396,
+      "size": 52
+    },
+    {
+      "name": "legacy menu writer dispatch",
+      "address": 1610912800,
+      "size": 32
+    },
+    {
+      "name": "original poweroff create",
+      "address": 1610760832,
+      "size": 8
+    },
+    {
+      "name": "original poweroff paint",
+      "address": 1611565340,
+      "size": 8
+    },
+    {
+      "name": "original poweroff destroy",
+      "address": 1611687448,
+      "size": 8
+    },
+    {
+      "name": "original poweroff resource",
+      "address": 1611447580,
+      "size": 8
+    },
+    {
+      "name": "original reading descriptor",
+      "address": 1611447588,
+      "size": 8
+    },
+    {
+      "name": "original reading join",
+      "address": 1611609520,
+      "size": 8
+    },
+    {
+      "name": "original reading label",
+      "address": 1611609528,
+      "size": 8
+    },
+    {
+      "name": "original reading battery_paint",
+      "address": 1611695224,
+      "size": 8
+    },
+    {
+      "name": "original reading dialog_create",
+      "address": 1611695232,
+      "size": 8
+    },
+    {
+      "name": "original reading ft_new",
+      "address": 1611729440,
+      "size": 8
+    },
+    {
+      "name": "original reading ft_destroy",
+      "address": 1611729448,
+      "size": 8
+    },
+    {
+      "name": "original reading css",
+      "address": 1610913324,
+      "size": 8
+    },
+    {
+      "name": "original reading light",
+      "address": 1610913332,
+      "size": 8
+    },
+    {
+      "name": "original reading search",
+      "address": 1610913340,
+      "size": 8
+    },
+    {
+      "name": "original reading open",
+      "address": 1610913528,
+      "size": 8
+    },
+    {
+      "name": "original reading sid",
+      "address": 1610913536,
+      "size": 8
+    },
+    {
+      "name": "reading label SIDs",
+      "address": 1610913544,
+      "size": 12
+    },
+    {
+      "name": "render original update",
+      "address": 1611674560,
+      "size": 8
+    },
+    {
+      "name": "render original aa",
+      "address": 1611674568,
+      "size": 8
+    },
+    {
+      "name": "render original weight",
+      "address": 1611674576,
+      "size": 8
+    },
+    {
+      "name": "render original command",
+      "address": 1610913292,
+      "size": 8
+    },
+    {
+      "name": "render original glyph",
+      "address": 1610913300,
+      "size": 8
+    },
+    {
+      "name": "reader rendering menu item",
+      "address": 1610774992,
+      "size": 108
+    },
+    {
+      "name": "screens explicit load fragment 0",
+      "address": 1611578160,
+      "size": 272
+    },
+    {
+      "name": "screens explicit load fragment 1",
+      "address": 1611747344,
+      "size": 92
+    },
+    {
+      "name": "screens root paint fragment 0",
+      "address": 1610785692,
+      "size": 260
+    },
+    {
+      "name": "cached UI font dispatch fragment 0",
+      "address": 1611723716,
+      "size": 32
+    },
+    {
+      "name": "deferred UI first main input fragment 0",
+      "address": 1610912968,
+      "size": 40
+    },
+    {
+      "name": "reading cached descriptor fragment 0",
+      "address": 1610913012,
+      "size": 32
+    },
+    {
+      "name": "reading cached join fragment 0",
+      "address": 1610913436,
+      "size": 32
+    },
+    {
+      "name": "reading cached label fragment 0",
+      "address": 1611565732,
+      "size": 32
+    },
+    {
+      "name": "reading cached battery_paint fragment 0",
+      "address": 1611708356,
+      "size": 32
+    },
+    {
+      "name": "reading cached ft_new fragment 0",
+      "address": 1610914236,
+      "size": 32
+    },
+    {
+      "name": "reading cached ft_destroy fragment 0",
+      "address": 1610912884,
+      "size": 32
+    },
+    {
+      "name": "reading cached css fragment 0",
+      "address": 1610775100,
+      "size": 32
+    },
+    {
+      "name": "reading cached light fragment 0",
+      "address": 1610910440,
+      "size": 32
+    },
+    {
+      "name": "reading cached search fragment 0",
+      "address": 1610772944,
+      "size": 32
+    },
+    {
+      "name": "reading cached open fragment 0",
+      "address": 1610772976,
+      "size": 32
+    },
+    {
+      "name": "reading cached sid fragment 0",
+      "address": 1611747436,
+      "size": 32
+    },
+    {
+      "name": "empty list footer fallback",
+      "address": 1610912916,
+      "size": 12
+    },
+    {
+      "name": "list header counter dispatch fragment 0",
+      "address": 1611747468,
+      "size": 32
+    },
+    {
+      "name": "sleep settings explicit preload fragment 0",
+      "address": 1611604928,
+      "size": 24
+    },
+    {
+      "name": "dialog module preload fragment 0",
+      "address": 1611604952,
+      "size": 20
+    },
+    {
+      "name": "render cached update fragment 0",
+      "address": 1611604972,
+      "size": 32
+    },
+    {
+      "name": "render cached aa fragment 0",
+      "address": 1613627828,
+      "size": 32
+    },
+    {
+      "name": "render cached weight fragment 0",
+      "address": 1613627860,
+      "size": 32
+    },
+    {
+      "name": "render cached glyph fragment 0",
+      "address": 1613627916,
+      "size": 32
+    },
+    {
+      "name": "reader render menu unavailable fallback fragment 0",
+      "address": 1613628004,
+      "size": 56
+    },
+    {
+      "name": "render cached command fragment 0",
+      "address": 1613627948,
+      "size": 32
+    },
+    {
+      "name": "render common GUI glyph fragment 0",
+      "address": 1610775528,
+      "size": 64
+    }
+  ],
+  "new_reserves": [
+    [
+      1610757932,
+      1610757936
+    ],
+    [
+      1610760832,
+      1610760840
+    ],
+    [
+      1610772944,
+      1610773016
+    ],
+    [
+      1610774992,
+      1610775148
+    ],
+    [
+      1610775528,
+      1610775616
+    ],
+    [
+      1610778636,
+      1610778640
+    ],
+    [
+      1610781500,
+      1610781504
+    ],
+    [
+      1610785692,
+      1610785952
+    ],
+    [
+      1610788476,
+      1610788480
+    ],
+    [
+      1610910368,
+      1610910428
+    ],
+    [
+      1610910440,
+      1610910488
+    ],
+    [
+      1610912800,
+      1610912832
+    ],
+    [
+      1610912836,
+      1610912864
+    ],
+    [
+      1610912884,
+      1610912928
+    ],
+    [
+      1610912932,
+      1610912960
+    ],
+    [
+      1610912968,
+      1610913008
+    ],
+    [
+      1610913012,
+      1610913048
+    ],
+    [
+      1610913292,
+      1610913324
+    ],
+    [
+      1610913324,
+      1610913352
+    ],
+    [
+      1610913436,
+      1610913472
+    ],
+    [
+      1610913528,
+      1610913556
+    ],
+    [
+      1610914236,
+      1610914276
+    ],
+    [
+      1611447580,
+      1611447596
+    ],
+    [
+      1611565340,
+      1611565348
+    ],
+    [
+      1611565732,
+      1611565768
+    ],
+    [
+      1611578160,
+      1611578432
+    ],
+    [
+      1611604928,
+      1611605008
+    ],
+    [
+      1611609520,
+      1611609536
+    ],
+    [
+      1611674560,
+      1611674588
+    ],
+    [
+      1611687396,
+      1611687456
+    ],
+    [
+      1611694332,
+      1611694336
+    ],
+    [
+      1611695224,
+      1611695240
+    ],
+    [
+      1611698676,
+      1611698680
+    ],
+    [
+      1611708356,
+      1611708392
+    ],
+    [
+      1611709872,
+      1611710048
+    ],
+    [
+      1611710112,
+      1611710116
+    ],
+    [
+      1611723716,
+      1611723748
+    ],
+    [
+      1611729440,
+      1611729456
+    ],
+    [
+      1611747344,
+      1611747512
+    ],
+    [
+      1613627828,
+      1613627912
+    ],
+    [
+      1613627916,
+      1613628000
+    ],
+    [
+      1613628004,
+      1613628088
+    ]
+  ],
+  "released_picker_code": [
+    {
+      "name": "external BMP decoder fragment 0",
+      "address": 1611565348,
+      "size": 280
+    },
+    {
+      "name": "external BMP decoder fragment 1",
+      "address": 1611577888,
+      "size": 268
+    },
+    {
+      "name": "external BMP decoder fragment 2",
+      "address": 1611578156,
+      "size": 276
+    },
+    {
+      "name": "external BMP decoder fragment 3",
+      "address": 1611565628,
+      "size": 112
+    }
+  ],
+  "released_options_data": [
+    {
+      "name": "descriptor options",
+      "address": 1610772944,
+      "size": 72
+    },
+    {
+      "name": "localized fields options",
+      "address": 1610785692,
+      "size": 260
+    }
+  ],
+  "edits": [
+    {
+      "address": 1610685748,
+      "before": 3844988932,
+      "after": 3925924697
+    },
+    {
+      "address": 1610686168,
+      "before": 3912056880,
+      "after": 3925925209
+    },
+    {
+      "address": 1610685656,
+      "before": 3912056848,
+      "after": 3925925361
+    },
+    {
+      "address": 1611093916,
+      "before": 3912057848,
+      "after": 3926016912
+    },
+    {
+      "address": 1611604568,
+      "before": 3942438498,
+      "after": 3925868557
+    },
+    {
+      "address": 1611604476,
+      "before": 3818917896,
+      "after": 3818917896
+    },
+    {
+      "address": 1611604552,
+      "before": 3959214478,
+      "after": 3959214478
+    },
+    {
+      "address": 1611710048,
+      "before": 3788554936,
+      "after": 3788554936
+    },
+    {
+      "address": 1611710052,
+      "before": 3852415008,
+      "after": 3852415008
+    },
+    {
+      "address": 1611710056,
+      "before": 3780902915,
+      "after": 3780902915
+    },
+    {
+      "address": 1611710060,
+      "before": 452753761,
+      "after": 452753738
+    },
+    {
+      "address": 1611710064,
+      "before": 3852451864,
+      "after": 3852451864
+    },
+    {
+      "address": 1611710068,
+      "before": 3852255232,
+      "after": 3852255232
+    },
+    {
+      "address": 1611710072,
+      "before": 3814457344,
+      "after": 3814457344
+    },
+    {
+      "address": 1611710076,
+      "before": 184318301,
+      "after": 184318278
+    },
+    {
+      "address": 1611710080,
+      "before": 3852414988,
+      "after": 3852414988
+    },
+    {
+      "address": 1611710084,
+      "before": 3767320579,
+      "after": 3767320579
+    },
+    {
+      "address": 1611710088,
+      "before": 3778019100,
+      "after": 3778019100
+    },
+    {
+      "address": 1611710092,
+      "before": 27168,
+      "after": 27168
+    },
+    {
+      "address": 1611710096,
+      "before": 1610755236,
+      "after": 1610755236
+    },
+    {
+      "address": 1611710100,
+      "before": 152,
+      "after": 1320
+    },
+    {
+      "address": 1611151216,
+      "before": 3942646329,
+      "after": 3942788883
+    },
+    {
+      "address": 1611151244,
+      "before": 3942646322,
+      "after": 3942788876
+    },
+    {
+      "address": 1610941492,
+      "before": 3912057328,
+      "after": 3942638627
+    },
+    {
+      "address": 1611550164,
+      "before": 3912056840,
+      "after": 3942486470
+    },
+    {
+      "address": 1613537248,
+      "before": 3912057328,
+      "after": 3941989805
+    },
+    {
+      "address": 1611708196,
+      "before": 3912057840,
+      "after": 3942610142
+    },
+    {
+      "address": 1611225480,
+      "before": 3912057072,
+      "after": 3925989261
+    },
+    {
+      "address": 1611959760,
+      "before": 3813736448,
+      "after": 3942384377
+    },
+    {
+      "address": 1611953664,
+      "before": 3912057328,
+      "after": 3942385563
+    },
+    {
+      "address": 1612726460,
+      "before": 3912057086,
+      "after": 3942157918
+    },
+    {
+      "address": 1610757996,
+      "before": 3912060400,
+      "after": 3925906653
+    },
+    {
+      "address": 1611422112,
+      "before": 3912060400,
+      "after": 3942483466
+    },
+    {
+      "address": 1611931288,
+      "before": 3912056894,
+      "after": 3942356180
+    },
+    {
+      "address": 1611110908,
+      "before": 3912060415,
+      "after": 3926027674
+    },
+    {
+      "address": 1610887468,
+      "before": 3801026668,
+      "after": 3785363461
+    },
+    {
+      "address": 1610887472,
+      "before": 3943268940,
+      "after": 3942860757
+    },
+    {
+      "address": 1610888440,
+      "before": 3796835894,
+      "after": 3785363461
+    },
+    {
+      "address": 1610888444,
+      "before": 3943268697,
+      "after": 3942860514
+    },
+    {
+      "address": 1611598360,
+      "before": 3801030530,
+      "after": 3785363460
+    },
+    {
+      "address": 1611598364,
+      "before": 3943091217,
+      "after": 3942683034
+    },
+    {
+      "address": 1611603324,
+      "before": 3852408460,
+      "after": 3785363464
+    },
+    {
+      "address": 1611603336,
+      "before": 3943089974,
+      "after": 3942681791
+    },
+    {
+      "address": 1611615484,
+      "before": 3852407016,
+      "after": 3785363460
+    },
+    {
+      "address": 1611615496,
+      "before": 3943086934,
+      "after": 3942678751
+    },
+    {
+      "address": 1611673620,
+      "before": 3801030518,
+      "after": 3785363460
+    },
+    {
+      "address": 1611673624,
+      "before": 3943072402,
+      "after": 3942664219
+    },
+    {
+      "address": 1611685792,
+      "before": 3801026700,
+      "after": 3785363460
+    },
+    {
+      "address": 1611685796,
+      "before": 3943069359,
+      "after": 3942661176
+    },
+    {
+      "address": 1611691596,
+      "before": 3852407108,
+      "after": 3785363460
+    },
+    {
+      "address": 1611691608,
+      "before": 3943067906,
+      "after": 3942659723
+    },
+    {
+      "address": 1610887516,
+      "before": 3942845728,
+      "after": 3818913793
+    },
+    {
+      "address": 1611578432,
+      "before": 3912056944,
+      "after": 3925875166
+    },
+    {
+      "address": 1611226632,
+      "before": 3912056944,
+      "after": 3925963122
+    },
+    {
+      "address": 1611581196,
+      "before": 167772173,
+      "after": 3785359360
+    },
+    {
+      "address": 1611154488,
+      "before": 3818925058,
+      "after": 3925981163
+    },
+    {
+      "address": 1613537104,
+      "before": 3912057328,
+      "after": 3925891223
+    },
+    {
+      "address": 1612765440,
+      "before": 3813670912,
+      "after": 3926084147
+    },
+    {
+      "address": 1611155248,
+      "before": 3912060415,
+      "after": 3926486709
+    },
+    {
+      "address": 1611581140,
+      "before": 3912056944,
+      "after": 3926380244
+    },
+    {
+      "address": 1611109000,
+      "before": 3959340638,
+      "after": 3959339606
+    }
+  ],
+  "native_paint": 1610785692,
+  "entry_key": 1611604204,
+  "picker_apply": 1611604628,
+  "frame": 1611565616,
+  "configured": 1611577888,
+  "strict": 1611604648,
+  "module_loader": 1611578160,
+  "module_cache": 1610755236,
+  "module": {
+    "exports": {
+      "$a.0": 144,
+      "$d.1": 268,
+      "$a.2": 272,
+      "technical": 536,
+      "storage_volume": 1056,
+      "$d.3": 524,
+      "storage_volumes": 36632,
+      "$a.4": 536,
+      "equal_name": 18652,
+      "$d.5": 1020,
+      "filename.names": 51476,
+      "$a.6": 1056,
+      "$d.7": 1300,
+      "$a.8": 1320,
+      "selected_path": 2864,
+      "$d.9": 2776,
+      "ui_active": 36636,
+      "ui_path": 36637,
+      "$a.10": 2864,
+      "$d.11": 3396,
+      "$a.12": 3420,
+      "open_menu": 3436,
+      "$d.13": 3432,
+      "$a.14": 3436,
+      "$d.15": 4796,
+      "prototype": 51752,
+      "$a.16": 4836,
+      "record": 4888,
+      "$d.17": 4880,
+      "$a.18": 4888,
+      "$d.19": 5184,
+      "$a.20": 5200,
+      "ui_apply": 5524,
+      "$d.21": 5496,
+      "ui_transaction": 48024,
+      "ui_previous": 48025,
+      "$a.22": 5524,
+      "narrow": 23856,
+      "$d.23": 5768,
+      "$a.24": 5788,
+      "choice_window": 5796,
+      "setting_for": 8832,
+      "$d.25": 6064,
+      "off_prototype": 51844,
+      "$a.26": 6084,
+      "open_group": 6112,
+      "$d.27": 6320,
+      "group_prototype": 51936,
+      "$a.28": 6340,
+      "$d.29": 6472,
+      "$a.30": 6488,
+      "migrate_record": 31660,
+      "reading_ready": 7112,
+      "css_ready": 7836,
+      "render_ready": 8352,
+      "ui_validate": 9192,
+      "$d.31": 7076,
+      "ui_seen": 36880,
+      "storage_seen": 48268,
+      "$a.32": 7112,
+      "$d.33": 7792,
+      "reading_seen": 43536,
+      "reading": 36888,
+      "reading_files": 47780,
+      "reading_valid": 43416,
+      "$a.34": 7836,
+      "$d.35": 8312,
+      "css_seen": 43540,
+      "styles": 43544,
+      "css_records": 47524,
+      "$a.36": 8352,
+      "render_ok": 33636,
+      "render_apply_ui": 33788,
+      "render_apply_reader": 33916,
+      "$d.37": 8784,
+      "render_seen": 47480,
+      "render_cfg": 47484,
+      "render_file": 48270,
+      "render_backup": 48304,
+      "render_last_mode": 51748,
+      "render_last_weight": 47516,
+      "$a.38": 8832,
+      "$d.39": 9176,
+      "$a.40": 9192,
+      "cmap_has": 32588,
+      "$d.41": 10700,
+      "font_family": 43440,
+      "$a.42": 10752,
+      "$d.43": 11220,
+      "alias_faces": 36884,
+      "alias_family": 51384,
+      "$a.44": 11240,
+      "$d.45": 11372,
+      "$a.46": 11384,
+      "$d.47": 12088,
+      "$a.48": 12128,
+      "$d.49": 12216,
+      "$a.50": 12224,
+      "$d.51": 12472,
+      "$a.52": 12496,
+      "panel_rect": 13212,
+      "$d.53": 13168,
+      "$a.54": 13212,
+      "$d.55": 13400,
+      "$a.56": 13404,
+      "css_read": 13652,
+      "$d.57": 13624,
+      "$a.58": 13652,
+      "$d.59": 14596,
+      "$a.60": 14616,
+      "$d.61": 15196,
+      "$a.62": 15228,
+      "$d.63": 15568,
+      "$a.64": 15644,
+      "$d.65": 15764,
+      "$a.66": 15772,
+      "$d.67": 16412,
+      "$a.68": 16468,
+      "$d.69": 16560,
+      "$a.70": 16576,
+      "$d.71": 16628,
+      "$a.72": 16644,
+      "$d.73": 16700,
+      "$a.74": 16716,
+      "$d.75": 17176,
+      "$a.76": 17192,
+      "$d.77": 17984,
+      "$a.78": 17992,
+      "render_window": 34100,
+      "$d.79": 18096,
+      "open_render": 18100,
+      "$a.80": 18100,
+      "$d.81": 18308,
+      "off_pixels": 47520,
+      "$a.82": 18324,
+      "$d.83": 18432,
+      "$a.84": 18444,
+      "$d.85": 18500,
+      "$a.86": 18512,
+      "$d.87": 18632,
+      "sample_active": 48020,
+      "$a.88": 18652,
+      "init": 18736,
+      "destroy": 18748,
+      "$d.89": 18812,
+      "paint": 18816,
+      "$a.90": 18816,
+      "$d.91": 19752,
+      "key": 19808,
+      "$a.92": 19808,
+      "css_commit": 23120,
+      "reading_save_file": 20876,
+      "save": 21148,
+      "reading_prepare_sample": 21836,
+      "$d.93": 20836,
+      "$a.94": 20876,
+      "reading_commit": 23956,
+      "$d.95": 21140,
+      "$a.96": 21148,
+      "storage_unlink": 23720,
+      "$d.97": 21812,
+      "$a.98": 21836,
+      "reading_release_samples": 24532,
+      "sample_path": 24628,
+      "$d.99": 23088,
+      "$a.100": 23120,
+      "$d.101": 23688,
+      "$a.102": 23720,
+      "$d.103": 23848,
+      "$a.104": 23856,
+      "$d.105": 24496,
+      "$a.106": 24532,
+      "$d.107": 24624,
+      "$a.108": 24628,
+      "$d.109": 24836,
+      "off_destroy": 24848,
+      "$a.110": 24848,
+      "$d.111": 24892,
+      "off_key": 24896,
+      "$a.112": 24896,
+      "$d.113": 25140,
+      "group_paint": 25152,
+      "$a.114": 25152,
+      "$d.115": 25704,
+      "group_key": 25768,
+      "$a.116": 25768,
+      "open_reading": 26264,
+      "css_window": 26304,
+      "$d.117": 26252,
+      "$a.118": 26264,
+      "reading_window": 28140,
+      "$d.119": 26612,
+      "css_prototype": 52028,
+      "css_paint": 26640,
+      "$a.120": 26640,
+      "$d.121": 27684,
+      "css_names": 51524,
+      "css_key": 27740,
+      "$a.122": 27740,
+      "$d.123": 28128,
+      "$a.124": 28140,
+      "$d.125": 28492,
+      "reading_prototype": 52120,
+      "reading_destroy": 28520,
+      "$a.126": 28520,
+      "$d.127": 28580,
+      "reading_paint": 28584,
+      "$a.128": 28584,
+      "reading_draw_sample": 31460,
+      "$d.129": 30432,
+      "stock_names": 51556,
+      "face_names": 51580,
+      "reading_key": 30520,
+      "$a.130": 30520,
+      "$d.131": 31436,
+      "$a.132": 31460,
+      "$d.133": 31640,
+      "$a.134": 31660,
+      "stored_equal": 32316,
+      "$d.135": 32284,
+      "$a.136": 32316,
+      "$d.137": 32576,
+      "$a.138": 32588,
+      "$d.139": 33776,
+      "$a.140": 33788,
+      "$d.141": 33900,
+      "$a.142": 33916,
+      "$d.143": 34072,
+      "$a.144": 34100,
+      "$d.145": 34404,
+      "render_prototype": 52212,
+      "render_paint": 34428,
+      "$a.146": 34428,
+      "$d.147": 35400,
+      "render_aa_name.ui": 51644,
+      "render_aa_name.reader": 51660,
+      "render_sat_name.names": 51624,
+      "render_key": 35480,
+      "$a.148": 35480,
+      "render_commit": 35932,
+      "$d.149": 35924,
+      "$a.150": 35932,
+      "$d.151": 36596,
+      "events": 51764,
+      "off_events": 51856,
+      "group_events": 51948,
+      "css_events": 52040,
+      "reading_events": 52132,
+      "render_events": 52224,
+      "__aeabi_memclr4": 144,
+      "memcpy": 172,
+      "__aeabi_memcpy": 204,
+      "__aeabi_memcpy4": 232,
+      "__aeabi_uidivmod": 260,
+      "storage_open": 272,
+      "paint_choice": 1320,
+      "open_picker": 3420,
+      "mode_write": 4836,
+      "choice_enter": 5200,
+      "open_sleep_choice": 5788,
+      "open_poweroff_choice": 6084,
+      "open_ui_choice": 6092,
+      "open_wallpapers": 6100,
+      "open_fonts": 6340,
+      "open_customization": 6352,
+      "ui_font_load": 6364,
+      "ui_ready": 6488,
+      "reading_ft_new": 10752,
+      "reading_ft_destroy": 11240,
+      "reading_descriptor": 11384,
+      "absolute_font_join": 12128,
+      "reading_label": 12224,
+      "battery_paint": 12496,
+      "css_style": 13404,
+      "list_pages": 14616,
+      "list_header_sid": 15228,
+      "search_paint": 15644,
+      "light_paint": 15772,
+      "render_font_update": 16468,
+      "render_reader_aa": 16576,
+      "render_reader_weight": 16644,
+      "render_font_glyph": 16716,
+      "render_glyph": 17192,
+      "render_reader_command": 17992,
+      "poweroff_create": 18144,
+      "poweroff_paint": 18324,
+      "poweroff_destroy": 18444,
+      "poweroff_resource": 18512
+    },
+    "bridges": {
+      "poweroff_create": 32,
+      "poweroff_paint": 36,
+      "poweroff_destroy": 40,
+      "poweroff_resource": 44,
+      "choice_enter": 48,
+      "open_fonts": 52,
+      "mode_write": 56,
+      "ui_font_load": 60,
+      "ui_ready": 64,
+      "open_customization": 68,
+      "reading_descriptor": 72,
+      "absolute_font_join": 76,
+      "reading_label": 80,
+      "battery_paint": 84,
+      "reading_ft_new": 88,
+      "reading_ft_destroy": 92,
+      "css_style": 96,
+      "list_pages": 100,
+      "light_paint": 104,
+      "search_paint": 108,
+      "storage_open": 112,
+      "list_header_sid": 116,
+      "render_font_update": 120,
+      "render_glyph": 124,
+      "render_reader_aa": 128,
+      "render_reader_weight": 132,
+      "render_reader_command": 136,
+      "render_font_glyph": 140
+    },
+    "relocations": [
+      528,
+      532,
+      1020,
+      1024,
+      1028,
+      1032,
+      1036,
+      1040,
+      1044,
+      1048,
+      1052,
+      1300,
+      1316,
+      2792,
+      2796,
+      2800,
+      2808,
+      2812,
+      2816,
+      2820,
+      2824,
+      2828,
+      2832,
+      2836,
+      2840,
+      2844,
+      2848,
+      2852,
+      2856,
+      2860,
+      3396,
+      3408,
+      3416,
+      3432,
+      4812,
+      4816,
+      4820,
+      4880,
+      4884,
+      5184,
+      5196,
+      5500,
+      5504,
+      5508,
+      5512,
+      5520,
+      5768,
+      5772,
+      5776,
+      5784,
+      6068,
+      6324,
+      6472,
+      6476,
+      6484,
+      7076,
+      7080,
+      7084,
+      7088,
+      7092,
+      7096,
+      7100,
+      7104,
+      7108,
+      7792,
+      7796,
+      7808,
+      7812,
+      7816,
+      7820,
+      8312,
+      8316,
+      8324,
+      8328,
+      8332,
+      8784,
+      8788,
+      8792,
+      8796,
+      8804,
+      8812,
+      8820,
+      8828,
+      9176,
+      9180,
+      10700,
+      10728,
+      10736,
+      11228,
+      11232,
+      11372,
+      12088,
+      12096,
+      12100,
+      12104,
+      12112,
+      12116,
+      12120,
+      12472,
+      12476,
+      12480,
+      12488,
+      13188,
+      13196,
+      13200,
+      13204,
+      13624,
+      13628,
+      13632,
+      13636,
+      14596,
+      15204,
+      15212,
+      16428,
+      16444,
+      16448,
+      16452,
+      16460,
+      16464,
+      16560,
+      16564,
+      16628,
+      16632,
+      16636,
+      16700,
+      16704,
+      16708,
+      17984,
+      17988,
+      18308,
+      18432,
+      18500,
+      18636,
+      18640,
+      18644,
+      18648,
+      19768,
+      19772,
+      19776,
+      19784,
+      19788,
+      19792,
+      19796,
+      19800,
+      19804,
+      20852,
+      20856,
+      20860,
+      20868,
+      20872,
+      21140,
+      21144,
+      21812,
+      21820,
+      21832,
+      23116,
+      23700,
+      23704,
+      23716,
+      23848,
+      24500,
+      24512,
+      24516,
+      24528,
+      24836,
+      24844,
+      25720,
+      25724,
+      25728,
+      25736,
+      25740,
+      25744,
+      25748,
+      25752,
+      25756,
+      25760,
+      25764,
+      26616,
+      26620,
+      26624,
+      27700,
+      27704,
+      27712,
+      27716,
+      27720,
+      27724,
+      27728,
+      27732,
+      27736,
+      28132,
+      28496,
+      28500,
+      28504,
+      30444,
+      30448,
+      30452,
+      30456,
+      30464,
+      30468,
+      30472,
+      30476,
+      30480,
+      30488,
+      30492,
+      30496,
+      30500,
+      30504,
+      30508,
+      30512,
+      30516,
+      31440,
+      31448,
+      31456,
+      31640,
+      31652,
+      32284,
+      32300,
+      32304,
+      32308,
+      32576,
+      33908,
+      34072,
+      34080,
+      34088,
+      34408,
+      34412,
+      35416,
+      35420,
+      35424,
+      35428,
+      35436,
+      35440,
+      35444,
+      35448,
+      35452,
+      35456,
+      35460,
+      35464,
+      35468,
+      35472,
+      35476,
+      36596,
+      36612,
+      36616,
+      36628,
+      51476,
+      51480,
+      51484,
+      51488,
+      51492,
+      51496,
+      51500,
+      51504,
+      51508,
+      51512,
+      51516,
+      51520,
+      51524,
+      51528,
+      51532,
+      51536,
+      51540,
+      51544,
+      51548,
+      51552,
+      51556,
+      51560,
+      51564,
+      51568,
+      51572,
+      51576,
+      51580,
+      51584,
+      51588,
+      51592,
+      51624,
+      51628,
+      51632,
+      51636,
+      51640,
+      51644,
+      51648,
+      51652,
+      51656,
+      51660,
+      51664,
+      51668,
+      51672,
+      51736,
+      51740,
+      51744,
+      51756,
+      51776,
+      51792,
+      51808,
+      51824,
+      51848,
+      51868,
+      51884,
+      51900,
+      51916,
+      51940,
+      51960,
+      51976,
+      51992,
+      52008,
+      52032,
+      52052,
+      52068,
+      52084,
+      52100,
+      52124,
+      52144,
+      52160,
+      52176,
+      52192,
+      52216,
+      52236,
+      52252,
+      52268,
+      52284
+    ],
+    "relocation_offset": 52304,
+    "size": 53588,
+    "api": {
+      "open": 1611931288,
+      "close": 1611928848,
+      "malloc": 1611049380,
+      "free": 1611051508,
+      "gray": 1611709684,
+      "clear": 1611136392,
+      "read": 1611928944,
+      "write": 1611929000,
+      "create": 1611140420,
+      "close_win": 1611133668,
+      "invalidate": 1611133184,
+      "normalize": 1611203972,
+      "select": 1610770568,
+      "bitmap": 1611705000,
+      "label": 1611708196,
+      "fill": 1611099316,
+      "sid_draw": 1611705616,
+      "utf_draw": 1611705376,
+      "sid_width": 1611107640,
+      "utf_width": 1611104136,
+      "angle_get": 1611704676,
+      "format_get": 1611552580,
+      "getitem": 1611216584,
+      "frame": 1611565616,
+      "decode": 1611604648,
+      "mode_write": 1610912800,
+      "opendir": 1611929416,
+      "readdir": 1611929852,
+      "closedir": 1611929960,
+      "unlink": 1611931608,
+      "seek": 1611929056,
+      "tell": 1611929232,
+      "font_make": 1611153076,
+      "font_free": 1611153316,
+      "font_load": 1611153500,
+      "ui_init": 1611151048,
+      "ft_error": 1614136800,
+      "ft_face": 1614136604,
+      "original_poweroff_create": 1610760832,
+      "original_poweroff_paint": 1611565340,
+      "original_poweroff_destroy": 1611687448,
+      "window_bitmap": 1611105204,
+      "window_bitmap90": 1611087184,
+      "window_bitmap180": 1611083888,
+      "window_bitmap270": 1611082800,
+      "bitmap_header": 1615453640,
+      "original_descriptor": 1611447588,
+      "descriptor_new": 1612024408,
+      "descriptor_free": 1612024684,
+      "original_join": 1611609520,
+      "string_copy": 1613560852,
+      "original_label": 1611609528,
+      "original_battery_paint": 1611695224,
+      "reading_table": 1614172460,
+      "reading_sids": 1610913544,
+      "original_ft_new": 1611729440,
+      "original_ft_destroy": 1611729448,
+      "ft_done": 1611954520,
+      "font_face": 1611154292,
+      "font_update": 1611154488,
+      "font_cmap": 1611154652,
+      "font_glyph": 1611155248,
+      "glyph_done": 1611989516,
+      "original_css": 1610913324,
+      "original_light": 1610913332,
+      "original_search": 1610913340,
+      "string_ctor": 1612506236,
+      "udiv": 1613441284,
+      "options_state": 1614113968,
+      "light_on": 1614136384,
+      "original_open": 1610913528,
+      "original_sid": 1610913536,
+      "mkdir": 1611932224,
+      "attr_get": 1611922832,
+      "attr_set": 1611922180,
+      "header0_start": 1610885552,
+      "header0_end": 1610887600,
+      "header1_start": 1611422112,
+      "header1_end": 1611424856,
+      "header2_start": 1611444404,
+      "header2_end": 1611445476,
+      "header3_start": 1611596236,
+      "header3_end": 1611598424,
+      "header4_start": 1611602240,
+      "header4_end": 1611603396,
+      "header5_start": 1611614220,
+      "header5_end": 1611615744,
+      "header6_start": 1611670860,
+      "header6_end": 1611673864,
+      "header7_start": 1611683392,
+      "header7_end": 1611686648,
+      "header8_start": 1611689812,
+      "header8_end": 1611691936,
+      "render_original_update": 1611674560,
+      "render_original_aa": 1611674568,
+      "render_original_weight": 1611674576,
+      "render_original_command": 1610913292,
+      "render_original_glyph": 1610913300,
+      "render_ui_state": 1614136400,
+      "render_manager": 1614526332,
+      "render_weight_get": 1612765480,
+      "render_font_index": 1611704852,
+      "render_font_reset": 1611550996,
+      "render_bitmap_convert": 1611977444,
+      "render_bitmap_done": 1611977368
+    },
+    "command": [
+      ".\\work\\toolchain\\ziglang\\zig.exe",
+      "cc",
+      "-target",
+      "arm-freestanding-eabi",
+      "-mcpu=arm926ej_s",
+      "-marm",
+      "-Oz",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-stack-protector",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-I",
+      ".\\work\\dexp-render-r11-1\\SYSTEM",
+      "-c",
+      ".\\work\\dexp-render-r11-1\\picker.c",
+      "-o",
+      ".\\work\\dexp-render-r11-1\\SYSTEM\\picker.o"
+    ],
+    "sha256": "a8829bb8053d8daed049df2b881126a954c3a9a481b0f2e988a6d746ad72252c",
+    "fnv": 88118700
+  },
+  "pick_label": 1611723716,
+  "no_boot_hooks": true,
+  "picker_loaded_only_on_explicit_input": true,
+  "choice_rows": 2,
+  "choice_footer": true,
+  "no_rename_api": true,
+  "released_r9_3": [
+    {
+      "name": "sleep setting wb",
+      "address": 1610778636,
+      "size": 4
+    },
+    {
+      "name": "sleep write error",
+      "address": 1611565740,
+      "size": 28
+    },
+    {
+      "name": "sleep write setting fragment 0",
+      "address": 1611709872,
+      "size": 176
+    },
+    {
+      "name": "sleep create window fragment 0",
+      "address": 1610774992,
+      "size": 156
+    },
+    {
+      "name": "picker choice label",
+      "address": 1611723716,
+      "size": 28
+    },
+    {
+      "name": "sleep default label",
+      "address": 1611708356,
+      "size": 28
+    },
+    {
+      "name": "picker explicit load fragment 0",
+      "address": 1611578160,
+      "size": 272
+    },
+    {
+      "name": "picker explicit load fragment 1",
+      "address": 1610785692,
+      "size": 92
+    },
+    {
+      "name": "picker explicit choice fragment 0",
+      "address": 1610775528,
+      "size": 84
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1610785784,
+      "size": 168
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1611604928,
+      "size": 80
+    },
+    {
+      "name": "sleep paint fragment 2",
+      "address": 1611674560,
+      "size": 20
+    }
+  ],
+  "ui": {
+    "main_entry": 1610941492,
+    "shim": 1610912968,
+    "load_sites": [
+      1611151216,
+      1611151244
+    ],
+    "load_tail": 1611723716,
+    "apply_after_main_input": true
+  },
+  "data_edits": [
+    {
+      "address": 1610881812,
+      "size": 26
+    },
+    {
+      "address": 1611613540,
+      "size": 48
+    },
+    {
+      "address": 1611747336,
+      "size": 8
+    }
+  ],
+  "reading": {
+    "entries": {
+      "descriptor": 1611550164,
+      "join": 1613537248,
+      "label": 1611708196,
+      "battery_paint": 1611225480,
+      "dialog_create": 1611226632,
+      "ft_new": 1611959760,
+      "ft_destroy": 1611953664,
+      "css": 1612726460,
+      "light": 1610757996,
+      "search": 1611422112,
+      "open": 1611931288,
+      "sid": 1611110908
+    },
+    "trampolines": {
+      "descriptor": 1611447588,
+      "join": 1611609520,
+      "label": 1611609528,
+      "battery_paint": 1611695224,
+      "dialog_create": 1611695232,
+      "ft_new": 1611729440,
+      "ft_destroy": 1611729448,
+      "css": 1610913324,
+      "light": 1610913332,
+      "search": 1610913340,
+      "open": 1610913528,
+      "sid": 1610913536
+    },
+    "same_slot": 1611581196,
+    "dialog_preload": 1611604952
+  },
+  "sleep_preload": 1611604928,
+  "root_rows": 8,
+  "root_pitch": 96,
+  "list_pages": [
+    {
+      "call": 1610887472,
+      "window_register": 5,
+      "argument": 1610887468
+    },
+    {
+      "call": 1610888444,
+      "window_register": 5,
+      "argument": 1610888440
+    },
+    {
+      "call": 1611598364,
+      "window_register": 4,
+      "argument": 1611598360
+    },
+    {
+      "call": 1611603336,
+      "window_register": 8,
+      "argument": 1611603324
+    },
+    {
+      "call": 1611615496,
+      "window_register": 4,
+      "argument": 1611615484
+    },
+    {
+      "call": 1611673624,
+      "window_register": 4,
+      "argument": 1611673620
+    },
+    {
+      "call": 1611685796,
+      "window_register": 4,
+      "argument": 1611685792
+    },
+    {
+      "call": 1611691608,
+      "window_register": 4,
+      "argument": 1611691596
+    }
+  ],
+  "game_touch_reserve": [
+    1611747336,
+    1611747512
+  ],
+  "off": {
+    "entries": {
+      "create": 1610685748,
+      "paint": 1610686168,
+      "destroy": 1610685656,
+      "resource": 1611093916
+    },
+    "trampolines": {
+      "create": 1610760832,
+      "paint": 1611565340,
+      "destroy": 1611687448,
+      "resource": 1611447580
+    },
+    "creator": 1610910368,
+    "paint": 1610912836,
+    "destroy": 1610912932,
+    "resource": 1611687396,
+    "choice_select": 1610770568,
+    "resource_id": 32766,
+    "settings": [
+      "POWEROFF.SET",
+      "POWEROFF.PTH"
+    ],
+    "native_bitmap_pipeline": true
+  },
+  "render": {
+    "entries": {
+      "update": 1611154488,
+      "aa": 1613537104,
+      "weight": 1612765440,
+      "command": 1611581140,
+      "glyph": 1611155248
+    },
+    "trampolines": {
+      "update": 1611674560,
+      "aa": 1611674568,
+      "weight": 1611674576,
+      "command": 1610913292,
+      "glyph": 1610913300
+    },
+    "menu": {
+      "constructor": 1611581352,
+      "table": 1610774992,
+      "table_pointer": 1611581876,
+      "count": 9,
+      "index": 7,
+      "label": 27200
+    },
+    "gui_call": 1611109000,
+    "gui_previous": 1610779656,
+    "gui_shim": 1610775528,
+    "command_fallback": 1613628004,
+    "bridges": {
+      "render_font_update": 120,
+      "render_glyph": 124,
+      "render_reader_aa": 128,
+      "render_reader_weight": 132,
+      "render_reader_command": 136,
+      "render_font_glyph": 140
+    },
+    "diagnostic_reserves": [
+      {
+        "start": 1610910368,
+        "end": 1610910428,
+        "text": "IdleDetect:Rtc_ChkPowerOff Enter set IdleSleep_flag=1;%d:%d",
+        "diagnostic_refs": [
+          1610909932
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610910440,
+        "end": 1610910488,
+        "text": "IdleDetect:SysAutoSleep Enter set IdleSleep_flag=1",
+        "diagnostic_refs": [
+          1610910136
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610912800,
+        "end": 1610912832,
+        "text": "IdleDetect: BackLightSet come on",
+        "diagnostic_refs": [
+          1610912488
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610912836,
+        "end": 1610912864,
+        "text": "IdleDetect: BackLightSet enter",
+        "diagnostic_refs": [
+          1610912496
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610912884,
+        "end": 1610912928,
+        "text": "BackLightSet:IdleDetect: SleepWin();running !",
+        "diagnostic_refs": [
+          1610912592
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610912932,
+        "end": 1610912960,
+        "text": "IdleDetect: BLmode;running !",
+        "diagnostic_refs": [
+          1610912644
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610912968,
+        "end": 1610913008,
+        "text": "IdleDetect: Lcd standby ok ! (armFreq=%d)",
+        "diagnostic_refs": [
+          1610912668
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610913012,
+        "end": 1610913048,
+        "text": "IdleDetect:backlight  is activity !",
+        "diagnostic_refs": [
+          1610912716
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610913292,
+        "end": 1610913324,
+        "text": "IdleDetect: Audio is activity !",
+        "diagnostic_refs": [
+          1610913064
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610913324,
+        "end": 1610913352,
+        "text": "IdleDetect: Vbus is activity !",
+        "diagnostic_refs": [
+          1610913088
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610913436,
+        "end": 1610913472,
+        "text": "IdleDetect: stop mode handler set ok !",
+        "diagnostic_refs": [
+          1610913180
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610913528,
+        "end": 1610913556,
+        "text": "IdleDetect: Lcd resume ok !",
+        "diagnostic_refs": [
+          1610913276
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1610914236,
+        "end": 1610914276,
+        "text": "IdleDetect:usb inster,can not power off",
+        "diagnostic_refs": [
+          1610913632
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1613627828,
+        "end": 1613627912,
+        "text": "IdleDetect: batt %d(L%d)[%d:%d:%d]RTCWakeUp [%d]h[%d]m later wake up [display sleep]",
+        "diagnostic_refs": [
+          1610911792
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1613627916,
+        "end": 1613628000,
+        "text": "IdleDetect: batt %d(L%d)[%d:%d:%d]RTCWakeUp [%d]h[%d]m later wake up [auto poweroff]",
+        "diagnostic_refs": [
+          1610911836
+        ],
+        "debug": 1611214864
+      },
+      {
+        "start": 1613628004,
+        "end": 1613628088,
+        "text": "IdleDetect: batt %d(L%d)[%d:%d:%d]RTCWakeUp [%d]h[%d]m later wake up [battry detect]",
+        "diagnostic_refs": [
+          1610911880
+        ],
+        "debug": 1611214864
+      }
+    ]
+  },
+  "sleep_v2_plan": {
+    "database": "offline-SYSTEM",
+    "variant": "SYSTEM",
+    "input_sha256": "ddd472368f7dd77bc0f02312b0665d22094a1bf917a1b681ff5dc83e310f7594",
+    "mapping": "VA = file_offset + 0x6000BE54",
+    "items": [
+      {
+        "addr": "0x60048df4",
+        "file_offset": "0x3cfa0",
+        "before": "8300000a",
+        "bytes": "8700000a",
+        "reason": "Preserve mode-zero active-screen updates; use long sleep policy only with an open sleep window"
+      },
+      {
+        "addr": "0x60048e00",
+        "file_offset": "0x3cfac",
+        "before": "381090e5",
+        "bytes": "880000ea",
+        "reason": "Select display deadline only when the sleep window is absent"
+      },
+      {
+        "addr": "0x60049014",
+        "file_offset": "0x3d1c0",
+        "before": "010056e3",
+        "bytes": "290000ea",
+        "reason": "Skip the no-op diagnostic dispatch; release its dead block for the helper"
+      },
+      {
+        "addr": "0x60049018",
+        "file_offset": "0x3d1c4",
+        "before": "0800001a24009de528109de533008de820309de5b010d7e19c039fe50820a0e1f42701eb1f0000ea020056e30800001a",
+        "bytes": "241090e5000051e3f8ffff0a73ffffea0080a0e1241090e5000051e387ffff1a381090e5040051e184ffff0a71ffffea",
+        "reason": "Active-screen guard and window-aware display-deadline helper in dead diagnostic block"
+      }
+    ]
+  }
+}

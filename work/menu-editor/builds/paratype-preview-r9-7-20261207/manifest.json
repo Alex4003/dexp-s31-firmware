@@ -1,0 +1,230 @@
+{
+  "image_filename": "DEXP-S31-paratype-preview-r9-7-20261207.img",
+  "output_sha256": "ddc3897434aa1b247766c2fb976ef5ecf5833feb93024c23f3904ed6f00a7670",
+  "size": 238175132,
+  "base_image": ".\\work\\menu-editor\\builds\\reading-fonts-r9-6-20261207\\DEXP-S31-reading-fonts-r9-6-20261207.img",
+  "base_sha256": "4543ba89050a37377c1f396ef81dd752c16185a33b040b810bf926476612a86b",
+  "base_boot_and_sleep_hardware_confirmed": true,
+  "hardware_tested": false,
+  "files": {
+    "SYSTEM/BASE.RKW": {
+      "sha256": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb",
+      "size": 4272428
+    },
+    "SYSTEM/SLEEP.BIN": {
+      "sha256": "6d26fdcdb301dbb94589de1c500a7e654196e51c73c14c520906babbfc6d4891",
+      "size": 32520
+    },
+    "SYSTEM00/BASE.RKW": {
+      "sha256": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380",
+      "size": 4273516
+    },
+    "SYSTEM00/SLEEP.BIN": {
+      "sha256": "3589c8602db1ef74fbeea5c8e747a01f471b938ca2180897ce2d78d3ae17ae99",
+      "size": 32520
+    }
+  },
+  "added_files": [],
+  "unchanged_files": 357,
+  "boot_prefix_unchanged": true,
+  "ui_font_init_uses_cache_only": true,
+  "no_configuration_io_during_boot": true,
+  "picker_load_trigger": "Options/main input, native shutdown or generic dialog creation",
+  "frame": "native rectangle fill 680x68 at x=32, rowY-14, border=3",
+  "normal_font": 26,
+  "selected_font": 29,
+  "setting": "Опции → Обои → Сон → Выбрать файл",
+  "formats": [
+    "BMP 758x1024 8-bit BI_RGB"
+  ],
+  "settings": [
+    "SLEEP.SET",
+    "SLEEP.PTH",
+    "POWEROFF.SET",
+    "POWEROFF.PTH",
+    "UIFONT.SET",
+    "UIFONT.PTH"
+  ],
+  "font_verification": {
+    "methods": 9,
+    "cpu": "ARM926EJ-S",
+    "native_ui_initializer": true,
+    "native_ttf_loader_wrapper": true,
+    "native_file_wrappers": true,
+    "freetype_face_parser_fixture": true,
+    "os_fixture": true,
+    "physical_device_tested": false,
+    "files": {
+      "SYSTEM": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb",
+      "SYSTEM00": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380"
+    }
+  },
+  "ui_font_setting": "Опции → Шрифты → Шрифт интерфейса",
+  "ui_font_default": "PressStart",
+  "ui_font_limit_bytes": 2097152,
+  "ui_font_path_encoding": "printable ASCII",
+  "ui_font_restore": "first main-menu key input after startup",
+  "reading_verification": {
+    "methods": 9,
+    "cpu": "ARM926EJ-S",
+    "native_descriptor_constructor_and_free": true,
+    "native_cpp_copy": true,
+    "native_file_wrappers": true,
+    "freetype_face_parser_fixture": true,
+    "physical_device_tested": false,
+    "files": {
+      "SYSTEM": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb",
+      "SYSTEM00": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380"
+    }
+  },
+  "battery_verification": {
+    "methods": 4,
+    "cpu": "ARM926EJ-S",
+    "native_dialog_create_and_fill": true,
+    "raster_and_font_fixtures": true,
+    "four_orientations": true,
+    "no_io_during_paint": true,
+    "power_logic_unchanged": true,
+    "physical_device_tested": false,
+    "files": {
+      "SYSTEM": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb",
+      "SYSTEM00": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380"
+    }
+  },
+  "backend_verification": {
+    "methods": 1,
+    "native_backends": [
+      "0x6015b9cc",
+      "0x60204638"
+    ],
+    "native_family_query": true,
+    "native_join": true,
+    "registration_vtable_and_freetype_fixtures": true,
+    "files": {
+      "SYSTEM": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb",
+      "SYSTEM00": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380"
+    }
+  },
+  "reading_settings": [
+    "READ0.CFG",
+    "READ1.CFG",
+    "READ2.CFG",
+    "READ3.CFG",
+    "READ4.CFG",
+    "READ5.CFG"
+  ],
+  "reading_menu": "Опции → Шрифты → Шрифты чтения",
+  "reading_slots": 6,
+  "reading_apply": "next book opening; selecting the same reading slot also reloads",
+  "low_battery_panel": [
+    640,
+    258
+  ],
+  "low_battery_border": 3,
+  "low_battery_header": 42,
+  "poweroff_verification": {
+    "cpu": "ARM926EJ-S",
+    "methods": 4,
+    "native_bitmap_and_damage_executed": true,
+    "native_refresh_gate_executed": true,
+    "late_io_rejected": true,
+    "hardware_tested": false,
+    "files": {
+      "SYSTEM": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb",
+      "SYSTEM00": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380"
+    }
+  },
+  "poweroff_menu_verification": {
+    "methods": 3,
+    "decoder_fixture_only": true,
+    "native_event_dispatcher": true,
+    "files": {
+      "SYSTEM": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb",
+      "SYSTEM00": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380"
+    }
+  },
+  "poweroff_native_bitmap": true,
+  "poweroff_setting": "Опции → Обои → Выключение → Выбрать файл",
+  "poweroff_default": "stock",
+  "menu_choices": [
+    "По умолчанию",
+    "Выбрать файл"
+  ],
+  "current_path_footer": true,
+  "native_rename_api_removed": true,
+  "final_destination_readback": true,
+  "persistence_verification": {
+    "methods": 3,
+    "actual_native_file_wrappers": true,
+    "final_destination_readback": true,
+    "files": {
+      "SYSTEM": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb",
+      "SYSTEM00": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380"
+    }
+  },
+  "backward_compatible_default": "Screens/sleep.bmp on D/E if SLEEP.PTH is absent",
+  "picker_verification": {
+    "cpu": "ARM926EJ-S",
+    "methods": 14,
+    "physical_device_tested": false,
+    "arm_invocations": 197,
+    "files": {
+      "SYSTEM": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb",
+      "SYSTEM00": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380"
+    }
+  },
+  "redraw_verification": {
+    "cpu": "ARM926EJ-S",
+    "methods": 4,
+    "r9_failure_reproduced": true,
+    "native_fill_and_dirty_bounds_executed": true,
+    "full_frame_comparisons": true,
+    "bitmap_source": "R9",
+    "font_source": "R9 PressStart",
+    "physical_eink_tested": false,
+    "files": {
+      "SYSTEM": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb",
+      "SYSTEM00": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380"
+    }
+  },
+  "regression_cases": 2148,
+  "bitmaps_and_fonts_identical_to_r9_6": true,
+  "paratype_verification": {
+    "methods": 7,
+    "assignment_combinations_per_variant": 12,
+    "native_alias_and_glyph_wrapper_executed": true,
+    "native_bitmap_damage_executed": true,
+    "face_parser_and_glyph_cache_fixtures": true,
+    "hardware_tested": false,
+    "user_fonts": {
+      "pt-root-ui_bold.ttf": {
+        "size": 381348,
+        "sha256": "ea302d91c40489ee210da709aac3928e8684d014f0e346927fa6bc51c245ff22"
+      },
+      "pt-root-ui_medium.ttf": {
+        "size": 381380,
+        "sha256": "fffac20e803b96065d01046f8d2661809e865b967ecbe1608266e1a7cb6e2ed0"
+      },
+      "pt-root-ui_regular.ttf": {
+        "size": 381212,
+        "sha256": "8bb5aebbc860ae7a509d31e122b25f4f2cfb9c83580213fb725cbd4c53ac0742"
+      }
+    },
+    "files": {
+      "SYSTEM": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb",
+      "SYSTEM00": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380"
+    }
+  },
+  "manual_role_assignment": true,
+  "reading_previews": true,
+  "user_ttf_files_modified": false,
+  "reading_native_family_aliases": [
+    "DEXP_READ_0",
+    "DEXP_READ_1",
+    "DEXP_READ_2",
+    "DEXP_READ_3",
+    "DEXP_READ_4",
+    "DEXP_READ_5"
+  ],
+  "ui_reading_and_wallpaper_records_backward_compatible": true
+}

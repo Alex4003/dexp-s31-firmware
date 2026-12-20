@@ -1,0 +1,302 @@
+{
+  "passed": true,
+  "methods": 7,
+  "cpu": "ARM926EJ-S",
+  "physical_device_tested": false,
+  "fixtures": [
+    "simulated GPIO states and settling delays",
+    "heap, OS locks, debug, queue consumer and idle calls on power-off",
+    "dispatcher tick input, disabled non-key slots",
+    "resume tail entered after hardware restoration"
+  ],
+  "variants": {
+    "SYSTEM": {
+      "before_sha256": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+      "after_sha256": "5f7c35d50706906b6cd73095d35f47bf9a71912be9dfe91410bcc1004d182ae0",
+      "table": "0x6041e6c0",
+      "wrapper": "0x60069444",
+      "gpio": "0x6008fc38",
+      "scan_codes": [
+        2,
+        5,
+        8,
+        1,
+        0,
+        7,
+        16,
+        15,
+        13,
+        14,
+        6,
+        3,
+        9,
+        11
+      ],
+      "all_physical_keys_pairs": 14,
+      "four_tick_pulse": {
+        "rows_remaining_ticks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "columns": [
+          "old_no_window",
+          "new_no_window",
+          "old_wallpaper",
+          "new_wallpaper"
+        ],
+        "detected": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ]
+        ]
+      },
+      "released_before_first_sample_has_no_event": true,
+      "native_scan_ticks": [
+        10,
+        19,
+        28,
+        37
+      ],
+      "poweroff_ticks_after_detection": 288,
+      "identical_ranges": {
+        "versions": [
+          "stock",
+          "R11",
+          "R11.1",
+          "R12.4",
+          "R12.5",
+          "R12.6"
+        ],
+        "start_and_size": [
+          [
+            "0x6007c474",
+            784
+          ],
+          [
+            "0x6008f8e4",
+            1792
+          ],
+          [
+            "0x6006941c",
+            56
+          ],
+          [
+            "0x602b44f8",
+            96
+          ],
+          [
+            "0x6041e6c0",
+            40
+          ],
+          [
+            "0x60011ba0",
+            132
+          ]
+        ]
+      },
+      "gates_checked": 6
+    },
+    "SYSTEM00": {
+      "before_sha256": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46",
+      "after_sha256": "b94a166b2764659dec6f1db8f357ccb9a7148cc44c52fa883f727f071608cecc",
+      "table": "0x6041eb00",
+      "wrapper": "0x60069428",
+      "gpio": "0x6008fce0",
+      "scan_codes": [
+        2,
+        5,
+        8,
+        1,
+        0,
+        7,
+        16,
+        15,
+        13,
+        14,
+        6,
+        3,
+        9,
+        11
+      ],
+      "all_physical_keys_pairs": 14,
+      "four_tick_pulse": {
+        "rows_remaining_ticks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "columns": [
+          "old_no_window",
+          "new_no_window",
+          "old_wallpaper",
+          "new_wallpaper"
+        ],
+        "detected": [
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ],
+          [
+            false,
+            true,
+            false,
+            false
+          ]
+        ]
+      },
+      "released_before_first_sample_has_no_event": true,
+      "native_scan_ticks": [
+        10,
+        19,
+        28,
+        37
+      ],
+      "poweroff_ticks_after_detection": 288,
+      "identical_ranges": {
+        "versions": [
+          "stock",
+          "R11",
+          "R11.1",
+          "R12.4",
+          "R12.5",
+          "R12.6"
+        ],
+        "start_and_size": [
+          [
+            "0x6007c458",
+            784
+          ],
+          [
+            "0x6008f98c",
+            1792
+          ],
+          [
+            "0x60069400",
+            56
+          ],
+          [
+            "0x602b473c",
+            96
+          ],
+          [
+            "0x6041eb00",
+            40
+          ],
+          [
+            "0x60011ba0",
+            132
+          ]
+        ]
+      },
+      "gates_checked": 6
+    }
+  }
+}

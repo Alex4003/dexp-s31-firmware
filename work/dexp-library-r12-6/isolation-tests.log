@@ -1,0 +1,7 @@
+test_clock_tools_events (__main__.Isolation.test_clock_tools_events) ... ok
+test_limit_to_explicit_spans_and_crc (__main__.Isolation.test_limit_to_explicit_spans_and_crc) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.823s
+
+OK

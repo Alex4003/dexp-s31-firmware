@@ -1,0 +1,16 @@
+{
+  "SYSTEM": {
+    "base_sha256": "6176e1cd6606eaf27d443be87d0b13862e01e7837b550faa35901e78b9e3b291",
+    "arm_cases": 1074,
+    "crc": true,
+    "allocations_nonoverlapping": true,
+    "new_window_ids_unused": true
+  },
+  "SYSTEM00": {
+    "base_sha256": "7766818e980de8f1de93b38a6dea75eeca558e5b5861ad8e5cca2e8e3ea97e91",
+    "arm_cases": 1074,
+    "crc": true,
+    "allocations_nonoverlapping": true,
+    "new_window_ids_unused": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "validated",
+  "plan": {
+    "items": [
+      {
+        "addr": "0x60048de4",
+        "bytes": "8700000a"
+      },
+      {
+        "addr": "0x60048df0",
+        "bytes": "880000ea"
+      },
+      {
+        "addr": "0x60049004",
+        "bytes": "290000ea"
+      },
+      {
+        "addr": "0x60049008",
+        "bytes": "241090e5000051e3f8ffff0a73ffffea0080a0e1241090e5000051e387ffff1a381090e5040051e184ffff0a71ffffea"
+      }
+    ],
+    "database": "offline-SYSTEM00"
+  }
+}

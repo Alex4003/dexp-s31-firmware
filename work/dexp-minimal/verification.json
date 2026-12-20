@@ -1,0 +1,26 @@
+{
+  "variants": {
+    "SYSTEM": {
+      "sha256": "c1d9867452e1f51b5e1b6e778b43723fa9f4d45d46143cd3317c3857c14a9929",
+      "screens": 43,
+      "text_and_bitmap_call_sites": 310,
+      "adapter_bytes": 4580,
+      "arm_execution_cases": 143,
+      "crc": true,
+      "key_actions_and_paint_tables_unchanged": true
+    },
+    "SYSTEM00": {
+      "sha256": "90672544ceaf02ba1e520f76ef02a6fa7ad5c80d4ec6fbb1d8e712ea85abdb86",
+      "screens": 43,
+      "text_and_bitmap_call_sites": 310,
+      "adapter_bytes": 4580,
+      "arm_execution_cases": 143,
+      "crc": true,
+      "key_actions_and_paint_tables_unchanged": true
+    }
+  },
+  "runtime_tested": false,
+  "reskinned_resources": 184,
+  "bitmap_sha256": "a185d0ec326741aac9a1e6a5ad163a8ce29bb9b367844e7c5eb9ad21ac4f0456",
+  "blank_old_selection_erases_frame": true
+}

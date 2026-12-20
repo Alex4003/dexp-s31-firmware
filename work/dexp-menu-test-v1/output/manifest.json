@@ -1,0 +1,178 @@
+{
+  "name": "DEXP main menu test v1",
+  "runtime_tested": false,
+  "menu": [
+    "История",
+    "Книги",
+    "Поиск книг",
+    "Файлы",
+    "Опции"
+  ],
+  "style": "White background, left aligned text, dotted dividers, original font and underline focus",
+  "patches": {
+    "SYSTEM/BASE.RKW": {
+      "source_sha256": "951ab3cd255ca6054f6ca1c87ce61cbe9c8372837848030c6f86ff351d7c2a0d",
+      "output_sha256": "8bb0627527beee07878b784e06355d72a6acfa42b7d994432463f8fd19f4b410",
+      "edits": [
+        {
+          "offset": "0x34d7ac",
+          "va": "0x60359600",
+          "before": "f2b1000059016c003da2000000000000f4b100005901e0000fa300000100000004b200005901540116a300000a000000feb100005901c70112a300000300000003b2000059013a0214a3000002000000",
+          "after": "f2b1000000006c003da2000000000000f4b100000000e0000fa300000100000004b200000000540116a300000a000000feb100000000c70112a3000003000000feb1000000003a0231a0000005000000",
+          "purpose": "Five full menu records, x=0; text offset added by renderer"
+        },
+        {
+          "offset": "0x43b0c",
+          "va": "0x6004f960",
+          "before": "0820a0e3",
+          "after": "0520a0e3",
+          "purpose": "Menu count 8 to 5"
+        },
+        {
+          "offset": "0x44104",
+          "va": "0x6004ff58",
+          "before": "5f1080e2",
+          "after": "301080e2",
+          "purpose": "Text left inset 95 to 48"
+        },
+        {
+          "offset": "0x44140",
+          "va": "0x6004ff94",
+          "before": "280080e2",
+          "after": "300080e2",
+          "purpose": "Underline left inset 40 to 48"
+        },
+        {
+          "offset": "0x44500",
+          "va": "0x60050354",
+          "before": "00005ee3",
+          "after": "320000ea",
+          "purpose": "Ignore removed coordinate rows 6-8; return normally"
+        },
+        {
+          "offset": "0x413124",
+          "va": "0x6041ef78",
+          "before": "7d301487",
+          "after": "c4324611",
+          "purpose": "Refresh body CRC"
+        },
+        {
+          "offset": "0x413128",
+          "va": "0x6041ef7c",
+          "before": "02464235",
+          "after": "9b9d408a",
+          "purpose": "Refresh file CRC"
+        }
+      ],
+      "checksums": {
+        "header": {
+          "computed": "0xcf08689",
+          "stored": "0xcf08689",
+          "field_offset": "0x7c"
+        },
+        "body": {
+          "computed": "0x114632c4",
+          "stored": "0x114632c4",
+          "field_offset": "0x413124"
+        },
+        "whole_file": {
+          "computed": "0x8a409d9b",
+          "stored": "0x8a409d9b",
+          "field_offset": "0x413128"
+        }
+      }
+    },
+    "SYSTEM00/BASE.RKW": {
+      "source_sha256": "8f9b6092372fd234766241c5cbcdc4ee95b6bc4286ff8fde5f53ca965df05a8a",
+      "output_sha256": "0e5811804bcacd60a961ca8011a8296c0fe8b0f743334b6b7bf76058076fc15d",
+      "edits": [
+        {
+          "offset": "0x34da00",
+          "va": "0x60359854",
+          "before": "f2b1000059016c003da2000000000000f4b100005901e0000fa300000100000004b200005901540116a300000a000000feb100005901c70112a300000300000003b2000059013a0214a3000002000000",
+          "after": "f2b1000000006c003da2000000000000f4b100000000e0000fa300000100000004b200000000540116a300000a000000feb100000000c70112a3000003000000feb1000000003a0231a0000005000000",
+          "purpose": "Five full menu records, x=0; text offset added by renderer"
+        },
+        {
+          "offset": "0x43af0",
+          "va": "0x6004f944",
+          "before": "0820a0e3",
+          "after": "0520a0e3",
+          "purpose": "Menu count 8 to 5"
+        },
+        {
+          "offset": "0x440e8",
+          "va": "0x6004ff3c",
+          "before": "5f1080e2",
+          "after": "301080e2",
+          "purpose": "Text left inset 95 to 48"
+        },
+        {
+          "offset": "0x44124",
+          "va": "0x6004ff78",
+          "before": "280080e2",
+          "after": "300080e2",
+          "purpose": "Underline left inset 40 to 48"
+        },
+        {
+          "offset": "0x444e4",
+          "va": "0x60050338",
+          "before": "00005ee3",
+          "after": "320000ea",
+          "purpose": "Ignore removed coordinate rows 6-8; return normally"
+        },
+        {
+          "offset": "0x413564",
+          "va": "0x6041f3b8",
+          "before": "fc5d39c7",
+          "after": "7744776b",
+          "purpose": "Refresh body CRC"
+        },
+        {
+          "offset": "0x413568",
+          "va": "0x6041f3bc",
+          "before": "a767f7d9",
+          "after": "e3db47f2",
+          "purpose": "Refresh file CRC"
+        }
+      ],
+      "checksums": {
+        "header": {
+          "computed": "0x843809d0",
+          "stored": "0x843809d0",
+          "field_offset": "0x7c"
+        },
+        "body": {
+          "computed": "0x6b774477",
+          "stored": "0x6b774477",
+          "field_offset": "0x413564"
+        },
+        "whole_file": {
+          "computed": "0xf247dbe3",
+          "stored": "0xf247dbe3",
+          "field_offset": "0x413568"
+        }
+      }
+    },
+    "RESOURCE/BID/BMP0.BIN": {
+      "source_sha256": "cecf7ebb7fe1c0fa707cd93c39b1da1eb4d98da050c3991b0d82c6d9b3ced29c",
+      "output_sha256": "7d0ff376c09696e6710bcf2dd8667fd618e27d0f48d16b66ca008bbf3049aeda",
+      "resource_id": "0xB1F8",
+      "changed_pixel_span": [
+        "0x3ec14a2",
+        "0x3f7eca2"
+      ],
+      "all_other_bytes_identical": true
+    }
+  },
+  "verification": {
+    "re_extracted_files_equal": true,
+    "only_selected_file_clusters_changed": true,
+    "boot_and_container_headers_unchanged": true,
+    "bitmap_other_resources_unchanged": true,
+    "outer_md5": "46783d52135583dc4bf3840535739315",
+    "size": 238175132,
+    "source_img_sha256": "6d187e5f0dfdc27d7a35308e603d02c68e91afb28fc91215e9615c080e357649",
+    "output_img_sha256": "02fefbdcc61485fed36a15901e8ded5ca85bfc745dd583de350fe8648138bb70"
+  }
+}

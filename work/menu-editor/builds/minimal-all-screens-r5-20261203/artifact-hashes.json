@@ -1,0 +1,23 @@
+{
+  ".\\work\\menu-editor\\builds\\minimal-all-screens-r5-20261203\\manifest.json": "f8d516efa2c0e8a46fa3583c7e1cc365e978cebe4f44ebc857e6cb663f9147ce",
+  ".\\work\\menu-editor\\builds\\minimal-all-screens-r5-20261203\\theme-verification.json": "fb0589a73c249bbf9af6e008a063a7ead06f9d1ba6286028c2ad14cfcab673df",
+  ".\\work\\menu-editor\\builds\\minimal-all-screens-r5-20261203\\font-verification.json": "4324b7234425c2aa615843da00eceed66054b27c0976d535afc9c7a605f71bed",
+  ".\\work\\menu-editor\\builds\\minimal-all-screens-r5-20261203\\unit-tests.json": "d98232853637c3af8f44473b9d6d0c39fa27402d55699f889a569064606d31b2",
+  ".\\work\\menu-editor\\builds\\minimal-all-screens-r5-20261203\\dexp-menu-project-minimal.json": "6df4a272c4342c3e4d0cd3068cb3bbf1aaf37318902b0ab0d4dbafd87045ab9e",
+  ".\\work\\menu-editor\\builds\\minimal-all-screens-r5-20261203\\DEXP-S31-minimal-all-screens-r5-20261203.img": "dd7ae20f670918c4067a84544050100baef6153c0433551baf3e70ba96eec919",
+  ".\\work\\menu-editor\\builds\\minimal-all-screens-r5-20261203\\2026-12-03_reverse-dexp-minimal-r5-report.md": "65d777c4e790aca3e9dbf5a799fc6bf9d47c00f295ddc28eb615ab3c880123f6",
+  ".\\work\\menu-editor\\builds\\minimal-all-screens-r5-20261203\\scope.md": "a1d4a58865d3f4b062a4206b1b8a2c93ca3bfffe4d2b6af680ed8c3c055c1d61",
+  ".\\work\\menu-editor\\builds\\minimal-all-screens-r5-20261203\\timeline.md": "6743d3ee3985529f75f1a31ec3edc58b34c5baf7ff63f7305b7825310fba6dc1",
+  ".\\work\\dexp-minimal-r5\\build_refinements.py": "55257ef70d093dc755195f1c3e93630159b6a9a3b8eb14dc4900b36b8c2ed3ef",
+  ".\\work\\dexp-minimal-r5\\check_context.py": "23b3e86ec33ff2d84214c20492fcaa6fee08333fd8bd8b81cd90c0383d347b9f",
+  ".\\work\\dexp-minimal-r5\\preview_context.py": "ff7be4abb9451ab408ee445d351a5b00187e6cb456937d0cf6d048f76b90b71e",
+  ".\\work\\dexp-minimal-r5\\preview_reader.py": "79dcf4fa8e445743e0879012b51f1e37cb37ec7a1f413adb304a0ccc1c6554f1",
+  ".\\work\\dexp-minimal-r5\\verify_refinements.py": "3813ae5cb0be9554f578580369a84387a1298474ac1b18b1cb56eccd59ee7b2d",
+  ".\\work\\menu-editor\\minimal_theme.py": "375662d39e06f5c7cfbd746fc458e61e0fb687c0749c139d6a48098b2c5604a2",
+  ".\\work\\menu-editor\\minimal_repairs.py": "42b62e74465ea73078bcdb2d335ee0ce838c8aff70a5df92d03ebeeddcc561b1",
+  ".\\work\\menu-editor\\minimal_refinements.py": "e61fd2398b3a4df8e1b98b5ce6c25b93b82aefdacbf4be355081e8f095426837",
+  ".\\work\\menu-editor\\reader_dialogs.py": "4b8ed71de8d55f4ad9253c3d5593dd4bdd823b1660a9bb8bc2a9d83402e1162c",
+  ".\\work\\menu-editor\\browser_dialogs.py": "be1c6484bf919432c7f81a7109c5c9eaaa7963d02edc38a2190efe8628c401d8",
+  ".\\work\\menu-editor\\performance_firmware.py": "509e87dd7683d43b93ad8f7c54b709b82fb9ba1743569612d9ff250e4a5f74fe",
+  ".\\work\\menu-editor\\firmware.py": "4f143d440dd67a203ed13ed66b4a1cac8f8a7fa247a932fc0bad00dbc39c3953"
+}

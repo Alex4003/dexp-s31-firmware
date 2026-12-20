@@ -1,0 +1,20 @@
+{
+  "base": ".\\work\\menu-editor\\builds\\customization-r10-20261207\\DEXP-S31-customization-r10-20261207.img",
+  "base_sha256": "94cbbc481186fb67642c8d633946c8bec0938faf024843221b5c0ad430a88e65",
+  "files": {
+    "SYSTEM": {
+      "idle_detect_matches_stock": true,
+      "incoming_references_to_reused_log_block": [],
+      "before_sha256": "e652ebaf2215363ecc90d8ea47ed89bd3e0d49a5111504bb97021d0cc5882a34",
+      "after_sha256": "90bf56b2f2548ab37c123f2f346a4daa2cecf2a408f6f82ea8e578bdbf8bfc45",
+      "size": 4272428
+    },
+    "SYSTEM00": {
+      "idle_detect_matches_stock": true,
+      "incoming_references_to_reused_log_block": [],
+      "before_sha256": "63ee28d4ae282a006a1caf7a31d29e71fa3f9998e36f486a0848daa6c3c18bea",
+      "after_sha256": "0a5073eaa3ec40faf9ba3f5c9b0ffb7e68c01b0566cc540af1c29500a4b9f8e8",
+      "size": 4273516
+    }
+  }
+}

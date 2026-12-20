@@ -1,0 +1,1894 @@
+{
+  "sha256": {
+    "R11": "e41f55d541f3a28611d6027a9c41aed52eba9bc3bb26a8db06cb0fb63e8cd56c",
+    "R11.1": "025b59051a45273f7f1fa57291a30963745a3916d12c1e25c247983279bfce80",
+    "R12.4": "ac059ae43d34781f425e846d6646bfc4938f27b92ae9b3dd4da13ccec1844525"
+  },
+  "files_differing_from_R11": {
+    "R11": [],
+    "R11.1": [
+      "SYSTEM/BASE.RKW",
+      "SYSTEM/SLEEP.BIN",
+      "SYSTEM00/BASE.RKW",
+      "SYSTEM00/SLEEP.BIN"
+    ],
+    "R12.4": [
+      "SYSTEM/BASE.RKW",
+      "SYSTEM/SLEEP.BIN",
+      "SYSTEM00/BASE.RKW",
+      "SYSTEM00/SLEEP.BIN"
+    ]
+  },
+  "identical_ranges_end_exclusive": {
+    "SYSTEM": [
+      [
+        "0x6004868c",
+        "0x60048edc"
+      ],
+      [
+        "0x60048f34",
+        "0x600493d4"
+      ],
+      [
+        "0x60049518",
+        "0x6004960c"
+      ],
+      [
+        "0x60049714",
+        "0x600499bc"
+      ],
+      [
+        "0x600499ec",
+        "0x60049b58"
+      ],
+      [
+        "0x60049c08",
+        "0x60049db4"
+      ],
+      [
+        "0x60049e60",
+        "0x60049f0c"
+      ],
+      [
+        "0x6005446c",
+        "0x60054bb4"
+      ],
+      [
+        "0x60055e9c",
+        "0x60055ffc"
+      ],
+      [
+        "0x60080398",
+        "0x60080454"
+      ],
+      [
+        "0x600e74ec",
+        "0x600e7560"
+      ],
+      [
+        "0x6006900c",
+        "0x6006937c"
+      ],
+      [
+        "0x6005eeb0",
+        "0x6005f784"
+      ]
+    ],
+    "SYSTEM00": [
+      [
+        "0x6004867c",
+        "0x60048ecc"
+      ],
+      [
+        "0x60048f24",
+        "0x600493c4"
+      ],
+      [
+        "0x60049508",
+        "0x600495fc"
+      ],
+      [
+        "0x60049704",
+        "0x600499ac"
+      ],
+      [
+        "0x600499dc",
+        "0x60049b48"
+      ],
+      [
+        "0x60049bf8",
+        "0x60049da4"
+      ],
+      [
+        "0x60049e50",
+        "0x60049efc"
+      ],
+      [
+        "0x60054450",
+        "0x60054b98"
+      ],
+      [
+        "0x60055e80",
+        "0x60055fe0"
+      ],
+      [
+        "0x6008037c",
+        "0x60080438"
+      ],
+      [
+        "0x600e7594",
+        "0x600e7608"
+      ],
+      [
+        "0x60068ff0",
+        "0x60069360"
+      ],
+      [
+        "0x6005ee94",
+        "0x6005f768"
+      ]
+    ]
+  },
+  "results": {
+    "R11": {
+      "SYSTEM": {
+        "registration_ticks": {
+          "0x6004974c": 720000,
+          "0x600492e4": 1000,
+          "0x60049c24": 0,
+          "0x60049c48": 200,
+          "0x600489b4": 60000
+        },
+        "normal": {
+          "key": {
+            "request_ticks": [
+              1000,
+              2000
+            ],
+            "rtc": [
+              [
+                "alarm_min",
+                300
+              ],
+              [
+                "alarm_min",
+                300
+              ]
+            ]
+          },
+          "auto": {
+            "request_ticks": [
+              1000,
+              2000
+            ],
+            "rtc": [
+              [
+                "alarm_min",
+                300
+              ],
+              [
+                "alarm_min",
+                300
+              ]
+            ]
+          }
+        },
+        "off_one_hour": {
+          "rtc": [
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "event": "0xce"
+        },
+        "failed_frequency_one_hour_active_off_timer": {
+          "key": {
+            "event": "0xce",
+            "tick": 720000,
+            "stop_calls": 0,
+            "retry_after_timeout": false
+          },
+          "auto": {
+            "event": "0xce",
+            "tick": 720000,
+            "stop_calls": 0,
+            "retry_after_timeout": false
+          }
+        },
+        "failed_once_60s_later": {
+          "frequency": {
+            "counts": {
+              "BackLightSet": 1,
+              "frequency": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "audio": {
+            "counts": {
+              "BackLightSet": 1,
+              "audio": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "light": {
+            "counts": {
+              "BackLightSet": 1,
+              "light": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "USB": {
+            "counts": {
+              "BackLightSet": 1,
+              "USB": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "low_power": {
+            "counts": {
+              "BackLightSet": 1,
+              "low_power": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          }
+        },
+        "reader_30s_active_ticks": {
+          "(0, 2, 3)": {
+            "counts": {
+              "battery_poll": 30,
+              "BackLightSet": 6,
+              "IdleDetect": 6,
+              "resume": 6
+            },
+            "enabled": 1,
+            "stop_calls": 6
+          },
+          "(1, 2, 3)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          },
+          "(0, 1, 3)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          },
+          "(0, 2, 0)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          }
+        },
+        "rtc_two_cycles_at_fixed_adc": {
+          "0": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "535": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "560": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "561": [
+            [
+              "alarm_min",
+              10
+            ],
+            [
+              "alarm_min",
+              10
+            ]
+          ],
+          "567": [
+            [
+              "alarm_min",
+              10
+            ],
+            [
+              "alarm_min",
+              10
+            ]
+          ],
+          "568": [
+            [
+              "alarm_min",
+              30
+            ],
+            [
+              "alarm_min",
+              30
+            ]
+          ],
+          "589": [
+            [
+              "alarm_min",
+              30
+            ],
+            [
+              "alarm_min",
+              30
+            ]
+          ],
+          "590": [
+            [
+              "alarm_min",
+              60
+            ],
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "600": [
+            [
+              "alarm_min",
+              60
+            ],
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "601": [
+            [
+              "alarm_min",
+              120
+            ],
+            [
+              "alarm_min",
+              120
+            ]
+          ],
+          "610": [
+            [
+              "alarm_min",
+              120
+            ],
+            [
+              "alarm_min",
+              120
+            ]
+          ],
+          "611": [
+            [
+              "alarm_min",
+              300
+            ],
+            [
+              "alarm_min",
+              300
+            ]
+          ],
+          "628": [
+            [
+              "alarm_min",
+              300
+            ],
+            [
+              "alarm_min",
+              300
+            ]
+          ]
+        }
+      },
+      "SYSTEM00": {
+        "registration_ticks": {
+          "0x6004973c": 720000,
+          "0x600492d4": 1000,
+          "0x60049c14": 0,
+          "0x60049c38": 200,
+          "0x600489a4": 60000
+        },
+        "normal": {
+          "key": {
+            "request_ticks": [
+              1000,
+              2000
+            ],
+            "rtc": [
+              [
+                "alarm_min",
+                300
+              ],
+              [
+                "alarm_min",
+                300
+              ]
+            ]
+          },
+          "auto": {
+            "request_ticks": [
+              1000,
+              2000
+            ],
+            "rtc": [
+              [
+                "alarm_min",
+                300
+              ],
+              [
+                "alarm_min",
+                300
+              ]
+            ]
+          }
+        },
+        "off_one_hour": {
+          "rtc": [
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "event": "0xce"
+        },
+        "failed_frequency_one_hour_active_off_timer": {
+          "key": {
+            "event": "0xce",
+            "tick": 720000,
+            "stop_calls": 0,
+            "retry_after_timeout": false
+          },
+          "auto": {
+            "event": "0xce",
+            "tick": 720000,
+            "stop_calls": 0,
+            "retry_after_timeout": false
+          }
+        },
+        "failed_once_60s_later": {
+          "frequency": {
+            "counts": {
+              "BackLightSet": 1,
+              "frequency": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "audio": {
+            "counts": {
+              "BackLightSet": 1,
+              "audio": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "light": {
+            "counts": {
+              "BackLightSet": 1,
+              "light": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "USB": {
+            "counts": {
+              "BackLightSet": 1,
+              "USB": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "low_power": {
+            "counts": {
+              "BackLightSet": 1,
+              "low_power": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          }
+        },
+        "reader_30s_active_ticks": {
+          "(0, 2, 3)": {
+            "counts": {
+              "battery_poll": 30,
+              "BackLightSet": 6,
+              "IdleDetect": 6,
+              "resume": 6
+            },
+            "enabled": 1,
+            "stop_calls": 6
+          },
+          "(1, 2, 3)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          },
+          "(0, 1, 3)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          },
+          "(0, 2, 0)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          }
+        },
+        "rtc_two_cycles_at_fixed_adc": {
+          "0": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "535": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "560": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "561": [
+            [
+              "alarm_min",
+              10
+            ],
+            [
+              "alarm_min",
+              10
+            ]
+          ],
+          "567": [
+            [
+              "alarm_min",
+              10
+            ],
+            [
+              "alarm_min",
+              10
+            ]
+          ],
+          "568": [
+            [
+              "alarm_min",
+              30
+            ],
+            [
+              "alarm_min",
+              30
+            ]
+          ],
+          "589": [
+            [
+              "alarm_min",
+              30
+            ],
+            [
+              "alarm_min",
+              30
+            ]
+          ],
+          "590": [
+            [
+              "alarm_min",
+              60
+            ],
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "600": [
+            [
+              "alarm_min",
+              60
+            ],
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "601": [
+            [
+              "alarm_min",
+              120
+            ],
+            [
+              "alarm_min",
+              120
+            ]
+          ],
+          "610": [
+            [
+              "alarm_min",
+              120
+            ],
+            [
+              "alarm_min",
+              120
+            ]
+          ],
+          "611": [
+            [
+              "alarm_min",
+              300
+            ],
+            [
+              "alarm_min",
+              300
+            ]
+          ],
+          "628": [
+            [
+              "alarm_min",
+              300
+            ],
+            [
+              "alarm_min",
+              300
+            ]
+          ]
+        }
+      }
+    },
+    "R11.1": {
+      "SYSTEM": {
+        "registration_ticks": {
+          "0x6004974c": 720000,
+          "0x600492e4": 1000,
+          "0x60049c24": 0,
+          "0x60049c48": 200,
+          "0x600489b4": 60000
+        },
+        "normal": {
+          "key": {
+            "request_ticks": [
+              1000,
+              2000
+            ],
+            "rtc": [
+              [
+                "alarm_min",
+                300
+              ],
+              [
+                "alarm_min",
+                300
+              ]
+            ]
+          },
+          "auto": {
+            "request_ticks": [
+              1000,
+              2000
+            ],
+            "rtc": [
+              [
+                "alarm_min",
+                300
+              ],
+              [
+                "alarm_min",
+                300
+              ]
+            ]
+          }
+        },
+        "off_one_hour": {
+          "rtc": [
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "event": "0xce"
+        },
+        "failed_frequency_one_hour_active_off_timer": {
+          "key": {
+            "event": "0xce",
+            "tick": 720000,
+            "stop_calls": 0,
+            "retry_after_timeout": false
+          },
+          "auto": {
+            "event": "0xce",
+            "tick": 720000,
+            "stop_calls": 0,
+            "retry_after_timeout": false
+          }
+        },
+        "failed_once_60s_later": {
+          "frequency": {
+            "counts": {
+              "BackLightSet": 1,
+              "frequency": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "audio": {
+            "counts": {
+              "BackLightSet": 1,
+              "audio": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "light": {
+            "counts": {
+              "BackLightSet": 1,
+              "light": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "USB": {
+            "counts": {
+              "BackLightSet": 1,
+              "USB": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "low_power": {
+            "counts": {
+              "BackLightSet": 1,
+              "low_power": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          }
+        },
+        "reader_30s_active_ticks": {
+          "(0, 2, 3)": {
+            "counts": {
+              "battery_poll": 30,
+              "BackLightSet": 6,
+              "IdleDetect": 6,
+              "resume": 6
+            },
+            "enabled": 1,
+            "stop_calls": 6
+          },
+          "(1, 2, 3)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          },
+          "(0, 1, 3)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          },
+          "(0, 2, 0)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          }
+        },
+        "rtc_two_cycles_at_fixed_adc": {
+          "0": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "535": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "560": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "561": [
+            [
+              "alarm_min",
+              10
+            ],
+            [
+              "alarm_min",
+              10
+            ]
+          ],
+          "567": [
+            [
+              "alarm_min",
+              10
+            ],
+            [
+              "alarm_min",
+              10
+            ]
+          ],
+          "568": [
+            [
+              "alarm_min",
+              30
+            ],
+            [
+              "alarm_min",
+              30
+            ]
+          ],
+          "589": [
+            [
+              "alarm_min",
+              30
+            ],
+            [
+              "alarm_min",
+              30
+            ]
+          ],
+          "590": [
+            [
+              "alarm_min",
+              60
+            ],
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "600": [
+            [
+              "alarm_min",
+              60
+            ],
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "601": [
+            [
+              "alarm_min",
+              120
+            ],
+            [
+              "alarm_min",
+              120
+            ]
+          ],
+          "610": [
+            [
+              "alarm_min",
+              120
+            ],
+            [
+              "alarm_min",
+              120
+            ]
+          ],
+          "611": [
+            [
+              "alarm_min",
+              300
+            ],
+            [
+              "alarm_min",
+              300
+            ]
+          ],
+          "628": [
+            [
+              "alarm_min",
+              300
+            ],
+            [
+              "alarm_min",
+              300
+            ]
+          ]
+        }
+      },
+      "SYSTEM00": {
+        "registration_ticks": {
+          "0x6004973c": 720000,
+          "0x600492d4": 1000,
+          "0x60049c14": 0,
+          "0x60049c38": 200,
+          "0x600489a4": 60000
+        },
+        "normal": {
+          "key": {
+            "request_ticks": [
+              1000,
+              2000
+            ],
+            "rtc": [
+              [
+                "alarm_min",
+                300
+              ],
+              [
+                "alarm_min",
+                300
+              ]
+            ]
+          },
+          "auto": {
+            "request_ticks": [
+              1000,
+              2000
+            ],
+            "rtc": [
+              [
+                "alarm_min",
+                300
+              ],
+              [
+                "alarm_min",
+                300
+              ]
+            ]
+          }
+        },
+        "off_one_hour": {
+          "rtc": [
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "event": "0xce"
+        },
+        "failed_frequency_one_hour_active_off_timer": {
+          "key": {
+            "event": "0xce",
+            "tick": 720000,
+            "stop_calls": 0,
+            "retry_after_timeout": false
+          },
+          "auto": {
+            "event": "0xce",
+            "tick": 720000,
+            "stop_calls": 0,
+            "retry_after_timeout": false
+          }
+        },
+        "failed_once_60s_later": {
+          "frequency": {
+            "counts": {
+              "BackLightSet": 1,
+              "frequency": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "audio": {
+            "counts": {
+              "BackLightSet": 1,
+              "audio": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "light": {
+            "counts": {
+              "BackLightSet": 1,
+              "light": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "USB": {
+            "counts": {
+              "BackLightSet": 1,
+              "USB": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "low_power": {
+            "counts": {
+              "BackLightSet": 1,
+              "low_power": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          }
+        },
+        "reader_30s_active_ticks": {
+          "(0, 2, 3)": {
+            "counts": {
+              "battery_poll": 30,
+              "BackLightSet": 6,
+              "IdleDetect": 6,
+              "resume": 6
+            },
+            "enabled": 1,
+            "stop_calls": 6
+          },
+          "(1, 2, 3)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          },
+          "(0, 1, 3)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          },
+          "(0, 2, 0)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          }
+        },
+        "rtc_two_cycles_at_fixed_adc": {
+          "0": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "535": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "560": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "561": [
+            [
+              "alarm_min",
+              10
+            ],
+            [
+              "alarm_min",
+              10
+            ]
+          ],
+          "567": [
+            [
+              "alarm_min",
+              10
+            ],
+            [
+              "alarm_min",
+              10
+            ]
+          ],
+          "568": [
+            [
+              "alarm_min",
+              30
+            ],
+            [
+              "alarm_min",
+              30
+            ]
+          ],
+          "589": [
+            [
+              "alarm_min",
+              30
+            ],
+            [
+              "alarm_min",
+              30
+            ]
+          ],
+          "590": [
+            [
+              "alarm_min",
+              60
+            ],
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "600": [
+            [
+              "alarm_min",
+              60
+            ],
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "601": [
+            [
+              "alarm_min",
+              120
+            ],
+            [
+              "alarm_min",
+              120
+            ]
+          ],
+          "610": [
+            [
+              "alarm_min",
+              120
+            ],
+            [
+              "alarm_min",
+              120
+            ]
+          ],
+          "611": [
+            [
+              "alarm_min",
+              300
+            ],
+            [
+              "alarm_min",
+              300
+            ]
+          ],
+          "628": [
+            [
+              "alarm_min",
+              300
+            ],
+            [
+              "alarm_min",
+              300
+            ]
+          ]
+        }
+      }
+    },
+    "R12.4": {
+      "SYSTEM": {
+        "registration_ticks": {
+          "0x6004974c": 720000,
+          "0x600492e4": 1000,
+          "0x60049c24": 0,
+          "0x60049c48": 200,
+          "0x600489b4": 60000
+        },
+        "normal": {
+          "key": {
+            "request_ticks": [
+              1000,
+              2000
+            ],
+            "rtc": [
+              [
+                "alarm_min",
+                300
+              ],
+              [
+                "alarm_min",
+                300
+              ]
+            ]
+          },
+          "auto": {
+            "request_ticks": [
+              1000,
+              2000
+            ],
+            "rtc": [
+              [
+                "alarm_min",
+                300
+              ],
+              [
+                "alarm_min",
+                300
+              ]
+            ]
+          }
+        },
+        "off_one_hour": {
+          "rtc": [
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "event": "0xce"
+        },
+        "failed_frequency_one_hour_active_off_timer": {
+          "key": {
+            "event": "0xce",
+            "tick": 720000,
+            "stop_calls": 0,
+            "retry_after_timeout": false
+          },
+          "auto": {
+            "event": "0xce",
+            "tick": 720000,
+            "stop_calls": 0,
+            "retry_after_timeout": false
+          }
+        },
+        "failed_once_60s_later": {
+          "frequency": {
+            "counts": {
+              "BackLightSet": 1,
+              "frequency": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "audio": {
+            "counts": {
+              "BackLightSet": 1,
+              "audio": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "light": {
+            "counts": {
+              "BackLightSet": 1,
+              "light": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "USB": {
+            "counts": {
+              "BackLightSet": 1,
+              "USB": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "low_power": {
+            "counts": {
+              "BackLightSet": 1,
+              "low_power": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          }
+        },
+        "reader_30s_active_ticks": {
+          "(0, 2, 3)": {
+            "counts": {
+              "battery_poll": 30,
+              "BackLightSet": 6,
+              "IdleDetect": 6,
+              "resume": 6
+            },
+            "enabled": 1,
+            "stop_calls": 6
+          },
+          "(1, 2, 3)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          },
+          "(0, 1, 3)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          },
+          "(0, 2, 0)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          }
+        },
+        "rtc_two_cycles_at_fixed_adc": {
+          "0": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "535": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "560": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "561": [
+            [
+              "alarm_min",
+              10
+            ],
+            [
+              "alarm_min",
+              10
+            ]
+          ],
+          "567": [
+            [
+              "alarm_min",
+              10
+            ],
+            [
+              "alarm_min",
+              10
+            ]
+          ],
+          "568": [
+            [
+              "alarm_min",
+              30
+            ],
+            [
+              "alarm_min",
+              30
+            ]
+          ],
+          "589": [
+            [
+              "alarm_min",
+              30
+            ],
+            [
+              "alarm_min",
+              30
+            ]
+          ],
+          "590": [
+            [
+              "alarm_min",
+              60
+            ],
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "600": [
+            [
+              "alarm_min",
+              60
+            ],
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "601": [
+            [
+              "alarm_min",
+              120
+            ],
+            [
+              "alarm_min",
+              120
+            ]
+          ],
+          "610": [
+            [
+              "alarm_min",
+              120
+            ],
+            [
+              "alarm_min",
+              120
+            ]
+          ],
+          "611": [
+            [
+              "alarm_min",
+              300
+            ],
+            [
+              "alarm_min",
+              300
+            ]
+          ],
+          "628": [
+            [
+              "alarm_min",
+              300
+            ],
+            [
+              "alarm_min",
+              300
+            ]
+          ]
+        }
+      },
+      "SYSTEM00": {
+        "registration_ticks": {
+          "0x6004973c": 720000,
+          "0x600492d4": 1000,
+          "0x60049c14": 0,
+          "0x60049c38": 200,
+          "0x600489a4": 60000
+        },
+        "normal": {
+          "key": {
+            "request_ticks": [
+              1000,
+              2000
+            ],
+            "rtc": [
+              [
+                "alarm_min",
+                300
+              ],
+              [
+                "alarm_min",
+                300
+              ]
+            ]
+          },
+          "auto": {
+            "request_ticks": [
+              1000,
+              2000
+            ],
+            "rtc": [
+              [
+                "alarm_min",
+                300
+              ],
+              [
+                "alarm_min",
+                300
+              ]
+            ]
+          }
+        },
+        "off_one_hour": {
+          "rtc": [
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "event": "0xce"
+        },
+        "failed_frequency_one_hour_active_off_timer": {
+          "key": {
+            "event": "0xce",
+            "tick": 720000,
+            "stop_calls": 0,
+            "retry_after_timeout": false
+          },
+          "auto": {
+            "event": "0xce",
+            "tick": 720000,
+            "stop_calls": 0,
+            "retry_after_timeout": false
+          }
+        },
+        "failed_once_60s_later": {
+          "frequency": {
+            "counts": {
+              "BackLightSet": 1,
+              "frequency": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "audio": {
+            "counts": {
+              "BackLightSet": 1,
+              "audio": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "light": {
+            "counts": {
+              "BackLightSet": 1,
+              "light": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "USB": {
+            "counts": {
+              "BackLightSet": 1,
+              "USB": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          },
+          "low_power": {
+            "counts": {
+              "BackLightSet": 1,
+              "low_power": 1,
+              "battery_poll": 60
+            },
+            "enabled": 0,
+            "stop_calls": 0,
+            "rtc_writes": 0,
+            "stop_after_explicit_reenable_1000_ticks": true
+          }
+        },
+        "reader_30s_active_ticks": {
+          "(0, 2, 3)": {
+            "counts": {
+              "battery_poll": 30,
+              "BackLightSet": 6,
+              "IdleDetect": 6,
+              "resume": 6
+            },
+            "enabled": 1,
+            "stop_calls": 6
+          },
+          "(1, 2, 3)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          },
+          "(0, 1, 3)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          },
+          "(0, 2, 0)": {
+            "counts": {
+              "busy_reset": 30,
+              "battery_poll": 30
+            },
+            "enabled": 1,
+            "stop_calls": 0
+          }
+        },
+        "rtc_two_cycles_at_fixed_adc": {
+          "0": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "535": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "560": [
+            [
+              "countdown_s",
+              28
+            ],
+            [
+              "countdown_s",
+              55
+            ]
+          ],
+          "561": [
+            [
+              "alarm_min",
+              10
+            ],
+            [
+              "alarm_min",
+              10
+            ]
+          ],
+          "567": [
+            [
+              "alarm_min",
+              10
+            ],
+            [
+              "alarm_min",
+              10
+            ]
+          ],
+          "568": [
+            [
+              "alarm_min",
+              30
+            ],
+            [
+              "alarm_min",
+              30
+            ]
+          ],
+          "589": [
+            [
+              "alarm_min",
+              30
+            ],
+            [
+              "alarm_min",
+              30
+            ]
+          ],
+          "590": [
+            [
+              "alarm_min",
+              60
+            ],
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "600": [
+            [
+              "alarm_min",
+              60
+            ],
+            [
+              "alarm_min",
+              60
+            ]
+          ],
+          "601": [
+            [
+              "alarm_min",
+              120
+            ],
+            [
+              "alarm_min",
+              120
+            ]
+          ],
+          "610": [
+            [
+              "alarm_min",
+              120
+            ],
+            [
+              "alarm_min",
+              120
+            ]
+          ],
+          "611": [
+            [
+              "alarm_min",
+              300
+            ],
+            [
+              "alarm_min",
+              300
+            ]
+          ],
+          "628": [
+            [
+              "alarm_min",
+              300
+            ],
+            [
+              "alarm_min",
+              300
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "physical_device": false,
+  "fixtures": [
+    "GUI and I/O endpoints",
+    "SCU request returns at programmed RTC target",
+    "PMU and ADC inputs",
+    "synthetic flags and elapsed ticks",
+    "no asynchronous OS events or user activity"
+  ]
+}

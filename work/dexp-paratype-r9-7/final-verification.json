@@ -1,0 +1,20 @@
+{
+  "image_sha256": "ddc3897434aa1b247766c2fb976ef5ecf5833feb93024c23f3904ed6f00a7670",
+  "size": 238175132,
+  "base_preserved": true,
+  "user_ttf_preserved": true,
+  "artifact_hashes_verified": 77,
+  "both_fat_tables_unchanged_from_baseline": true,
+  "boot_prefix_unchanged": true,
+  "crc_and_outer_md5": true,
+  "changed_files": [
+    "SYSTEM/BASE.RKW",
+    "SYSTEM/SLEEP.BIN",
+    "SYSTEM00/BASE.RKW",
+    "SYSTEM00/SLEEP.BIN"
+  ],
+  "unchanged_files": 357,
+  "test_methods": 58,
+  "legacy_cases": 2148,
+  "hardware_tested": false
+}

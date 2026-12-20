@@ -1,0 +1,52 @@
+{
+  "SYSTEM": {
+    "base_sha256": "6d90894a9aa9c4aeec4320e434aeffd3c45f92cf6b6ec6101ae6e03c7ac7948d",
+    "cases": {
+      "lists": 251,
+      "refinements": 123,
+      "reader": 491,
+      "context": 152,
+      "rotation": 57
+    },
+    "arm_cases": 1074,
+    "legacy_view_restores_only": [
+      {
+        "address": 1610783488,
+        "before": 3912060400,
+        "after": 3926073832,
+        "adapter": 1611604648
+      },
+      {
+        "address": 1610771076,
+        "before": 3912060920,
+        "after": 3926076824,
+        "adapter": 1611604204
+      }
+    ]
+  },
+  "SYSTEM00": {
+    "base_sha256": "949ddc520c5a7e8f804e96f4c0189d4b5b7ffc6bbd956b75b1da29fdd4c9bb9a",
+    "cases": {
+      "lists": 251,
+      "refinements": 123,
+      "reader": 491,
+      "context": 152,
+      "rotation": 57
+    },
+    "arm_cases": 1074,
+    "legacy_view_restores_only": [
+      {
+        "address": 1610783476,
+        "before": 3912060400,
+        "after": 3926073980,
+        "adapter": 1611605228
+      },
+      {
+        "address": 1610771064,
+        "before": 3912060920,
+        "after": 3926076972,
+        "adapter": 1611604784
+      }
+    ]
+  }
+}

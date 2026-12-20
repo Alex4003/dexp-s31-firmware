@@ -1,0 +1,374 @@
+{
+  "options": {
+    "screen": "options",
+    "window": {
+      "x": 0,
+      "y": 0,
+      "width": 758,
+      "height": 1024,
+      "visible": true,
+      "fill": 255,
+      "tone": 0,
+      "stroke": 1
+    },
+    "states": 7,
+    "multiplier": 1,
+    "base": 1024,
+    "checked": 0,
+    "foreground": 0,
+    "foreground_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": 0,
+    "mask_box": [
+      0,
+      0,
+      758,
+      1024
+    ]
+  },
+  "power": {
+    "screen": "power",
+    "window": {
+      "x": 0,
+      "y": 0,
+      "width": 758,
+      "height": 1024,
+      "visible": true,
+      "fill": 255,
+      "tone": 0,
+      "stroke": 1
+    },
+    "states": 2,
+    "multiplier": 1,
+    "base": 1031,
+    "checked": 0,
+    "foreground": 0,
+    "foreground_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": 0,
+    "mask_box": [
+      0,
+      0,
+      758,
+      1024
+    ]
+  },
+  "clock": {
+    "screen": "clock",
+    "window": {
+      "x": 0,
+      "y": 0,
+      "width": 758,
+      "height": 1024,
+      "visible": true,
+      "fill": 255,
+      "tone": 0,
+      "stroke": 1
+    },
+    "states": 2,
+    "multiplier": 1,
+    "base": 1033,
+    "checked": 0,
+    "foreground": 0,
+    "foreground_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": 0,
+    "mask_box": [
+      0,
+      0,
+      758,
+      1024
+    ]
+  },
+  "refresh": {
+    "screen": "refresh",
+    "window": {
+      "x": 99,
+      "y": 324,
+      "width": 560,
+      "height": 376,
+      "visible": true,
+      "fill": 255,
+      "tone": 0,
+      "stroke": 2
+    },
+    "states": 4,
+    "multiplier": 1,
+    "base": 1035,
+    "checked": 1039,
+    "foreground": 0,
+    "foreground_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": 0,
+    "mask_box": [
+      91,
+      316,
+      667,
+      1020
+    ]
+  },
+  "shutdown": {
+    "screen": "shutdown",
+    "window": {
+      "x": 99,
+      "y": 356,
+      "width": 560,
+      "height": 312,
+      "visible": true,
+      "fill": 255,
+      "tone": 0,
+      "stroke": 2
+    },
+    "states": 5,
+    "multiplier": 1,
+    "base": 1045,
+    "checked": 1050,
+    "foreground": 0,
+    "foreground_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": 0,
+    "mask_box": [
+      91,
+      348,
+      667,
+      988
+    ]
+  },
+  "economy": {
+    "screen": "economy",
+    "window": {
+      "x": 99,
+      "y": 356,
+      "width": 560,
+      "height": 312,
+      "visible": true,
+      "fill": 255,
+      "tone": 0,
+      "stroke": 2
+    },
+    "states": 6,
+    "multiplier": 1,
+    "base": 1060,
+    "checked": 1066,
+    "foreground": 0,
+    "foreground_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": 0,
+    "mask_box": [
+      91,
+      348,
+      667,
+      988
+    ]
+  },
+  "language": {
+    "screen": "language",
+    "window": {
+      "x": 99,
+      "y": 292,
+      "width": 560,
+      "height": 440,
+      "visible": true,
+      "fill": 255,
+      "tone": 0,
+      "stroke": 2
+    },
+    "states": 10,
+    "multiplier": 1,
+    "base": 1078,
+    "checked": 1088,
+    "foreground": 0,
+    "foreground_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": 0,
+    "mask_box": [
+      91,
+      284,
+      667,
+      1024
+    ]
+  },
+  "format": {
+    "screen": "format",
+    "window": {
+      "x": 99,
+      "y": 356,
+      "width": 560,
+      "height": 312,
+      "visible": true,
+      "fill": 255,
+      "tone": 0,
+      "stroke": 2
+    },
+    "states": 2,
+    "multiplier": 1,
+    "base": 1108,
+    "checked": 0,
+    "foreground": 0,
+    "foreground_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": 0,
+    "mask_box": [
+      91,
+      348,
+      667,
+      988
+    ]
+  },
+  "reset": {
+    "screen": "reset",
+    "window": {
+      "x": 99,
+      "y": 356,
+      "width": 560,
+      "height": 312,
+      "visible": true,
+      "fill": 255,
+      "tone": 0,
+      "stroke": 2
+    },
+    "states": 2,
+    "multiplier": 1,
+    "base": 1110,
+    "checked": 0,
+    "foreground": 0,
+    "foreground_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": 0,
+    "mask_box": [
+      91,
+      348,
+      667,
+      988
+    ]
+  },
+  "information": {
+    "screen": "information",
+    "window": {
+      "x": 99,
+      "y": 284,
+      "width": 560,
+      "height": 456,
+      "visible": true,
+      "fill": 255,
+      "tone": 0,
+      "stroke": 2
+    },
+    "states": 1,
+    "multiplier": 1,
+    "base": 1112,
+    "checked": 0,
+    "foreground": 0,
+    "foreground_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": 0,
+    "mask_box": [
+      91,
+      276,
+      667,
+      1024
+    ]
+  },
+  "time": {
+    "screen": "time",
+    "window": {
+      "x": 99,
+      "y": 327,
+      "width": 560,
+      "height": 370,
+      "visible": true,
+      "fill": 255,
+      "tone": 0,
+      "stroke": 2
+    },
+    "states": 5,
+    "multiplier": 2,
+    "base": 1113,
+    "checked": 0,
+    "foreground": 0,
+    "foreground_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": 0,
+    "mask_box": [
+      91,
+      319,
+      667,
+      1017
+    ]
+  },
+  "date": {
+    "screen": "date",
+    "window": {
+      "x": 99,
+      "y": 327,
+      "width": 560,
+      "height": 370,
+      "visible": true,
+      "fill": 255,
+      "tone": 0,
+      "stroke": 2
+    },
+    "states": 5,
+    "multiplier": 1,
+    "base": 1123,
+    "checked": 0,
+    "foreground": 0,
+    "foreground_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": 0,
+    "mask_box": [
+      91,
+      319,
+      667,
+      1017
+    ]
+  }
+}

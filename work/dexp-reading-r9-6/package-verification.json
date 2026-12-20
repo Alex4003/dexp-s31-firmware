@@ -1,0 +1,19 @@
+{
+  "inventory_hashes_verified": 69,
+  "image_sha256": "4543ba89050a37377c1f396ef81dd752c16185a33b040b810bf926476612a86b",
+  "size": 238175132,
+  "unchanged_files": 357,
+  "changed_files": [
+    "SYSTEM/BASE.RKW",
+    "SYSTEM/SLEEP.BIN",
+    "SYSTEM00/BASE.RKW",
+    "SYSTEM00/SLEEP.BIN"
+  ],
+  "baseline_r9_5_unchanged": true,
+  "boot_prefix_unchanged": true,
+  "native_crcs_valid": true,
+  "image_md5_valid": true,
+  "new_fat_links_both_copies": true,
+  "ui_fonts_and_rasters_identical": true,
+  "all_test_report_base_hashes_match": true
+}

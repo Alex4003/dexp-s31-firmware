@@ -1,0 +1,1726 @@
+{
+  "variant": "SYSTEM00",
+  "base_sha256": "2aac930dafa04a84e017da4e910f346714614669f77bf6fbcbc2768247c28595",
+  "output_sha256": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380",
+  "allocations": [
+    {
+      "name": "sleep setting paths",
+      "address": 1611688036,
+      "size": 56
+    },
+    {
+      "name": "sleep setting rb",
+      "address": 1610786164,
+      "size": 4
+    },
+    {
+      "name": "sleep title",
+      "address": 1610881800,
+      "size": 28
+    },
+    {
+      "name": "sleep read setting fragment 0",
+      "address": 1611578600,
+      "size": 180
+    },
+    {
+      "name": "sleep native 0x60029af4",
+      "address": 1610773832,
+      "size": 8
+    },
+    {
+      "name": "sleep native 0x60026a78",
+      "address": 1610779668,
+      "size": 8
+    },
+    {
+      "name": "sleep key fragment 0",
+      "address": 1611604784,
+      "size": 272
+    },
+    {
+      "name": "sleep key fragment 1",
+      "address": 1611605056,
+      "size": 172
+    },
+    {
+      "name": "sleep choose decoder fragment 0",
+      "address": 1611578780,
+      "size": 44
+    },
+    {
+      "name": "sleep label fragment 0",
+      "address": 1610783308,
+      "size": 116
+    },
+    {
+      "name": "choice paint dispatch",
+      "address": 1611710628,
+      "size": 64
+    },
+    {
+      "name": "choice explicit module load",
+      "address": 1611614120,
+      "size": 48
+    },
+    {
+      "name": "picker safe opendir",
+      "address": 1610783424,
+      "size": 12
+    },
+    {
+      "name": "picker strict BMP fragment 0",
+      "address": 1611605228,
+      "size": 280
+    },
+    {
+      "name": "picker strict BMP fragment 1",
+      "address": 1611565520,
+      "size": 264
+    },
+    {
+      "name": "picker strict BMP fragment 2",
+      "address": 1610775136,
+      "size": 276
+    },
+    {
+      "name": "picker strict BMP fragment 3",
+      "address": 1611565456,
+      "size": 52
+    },
+    {
+      "name": "coordinate focus frame",
+      "address": 1611565784,
+      "size": 116
+    },
+    {
+      "name": "sleep path record name",
+      "address": 1611729992,
+      "size": 28
+    },
+    {
+      "name": "configured sleep BMP fragment 0",
+      "address": 1611578056,
+      "size": 272
+    },
+    {
+      "name": "configured sleep BMP fragment 1",
+      "address": 1610775412,
+      "size": 104
+    },
+    {
+      "name": "picker module cache",
+      "address": 1610755224,
+      "size": 4
+    },
+    {
+      "name": "picker internal module path",
+      "address": 1611675120,
+      "size": 24
+    },
+    {
+      "name": "poweroff creator dispatch",
+      "address": 1610772932,
+      "size": 56
+    },
+    {
+      "name": "poweroff paint dispatch",
+      "address": 1611724296,
+      "size": 28
+    },
+    {
+      "name": "poweroff destroy dispatch",
+      "address": 1611565900,
+      "size": 28
+    },
+    {
+      "name": "poweroff resource dispatch",
+      "address": 1611605508,
+      "size": 52
+    },
+    {
+      "name": "legacy menu writer dispatch",
+      "address": 1611708936,
+      "size": 32
+    },
+    {
+      "name": "original poweroff create",
+      "address": 1610760820,
+      "size": 8
+    },
+    {
+      "name": "original poweroff paint",
+      "address": 1611565508,
+      "size": 8
+    },
+    {
+      "name": "original poweroff destroy",
+      "address": 1611565928,
+      "size": 8
+    },
+    {
+      "name": "original poweroff resource",
+      "address": 1610772988,
+      "size": 8
+    },
+    {
+      "name": "original reading descriptor",
+      "address": 1610772996,
+      "size": 8
+    },
+    {
+      "name": "original reading join",
+      "address": 1611447748,
+      "size": 8
+    },
+    {
+      "name": "original reading label",
+      "address": 1611447756,
+      "size": 8
+    },
+    {
+      "name": "original reading battery_paint",
+      "address": 1611610100,
+      "size": 8
+    },
+    {
+      "name": "original reading dialog_create",
+      "address": 1611610108,
+      "size": 8
+    },
+    {
+      "name": "original reading ft_new",
+      "address": 1611695804,
+      "size": 8
+    },
+    {
+      "name": "original reading ft_destroy",
+      "address": 1611695812,
+      "size": 8
+    },
+    {
+      "name": "reading label SIDs",
+      "address": 1611730020,
+      "size": 12
+    },
+    {
+      "name": "screens explicit load fragment 0",
+      "address": 1611578328,
+      "size": 272
+    },
+    {
+      "name": "screens explicit load fragment 1",
+      "address": 1610774980,
+      "size": 92
+    },
+    {
+      "name": "poweroff option select fragment 0",
+      "address": 1610775072,
+      "size": 48
+    },
+    {
+      "name": "poweroff option label",
+      "address": 1610775120,
+      "size": 16
+    },
+    {
+      "name": "screens root paint fragment 0",
+      "address": 1610785680,
+      "size": 260
+    },
+    {
+      "name": "screens root paint fragment 1",
+      "address": 1611675144,
+      "size": 24
+    },
+    {
+      "name": "cached UI font dispatch fragment 0",
+      "address": 1610775516,
+      "size": 32
+    },
+    {
+      "name": "deferred UI first main input fragment 0",
+      "address": 1610775548,
+      "size": 40
+    },
+    {
+      "name": "reading cached descriptor fragment 0",
+      "address": 1611710452,
+      "size": 32
+    },
+    {
+      "name": "reading cached join fragment 0",
+      "address": 1611710484,
+      "size": 32
+    },
+    {
+      "name": "reading cached label fragment 0",
+      "address": 1611710516,
+      "size": 32
+    },
+    {
+      "name": "reading cached battery_paint fragment 0",
+      "address": 1611710548,
+      "size": 32
+    },
+    {
+      "name": "reading cached ft_new fragment 0",
+      "address": 1611710580,
+      "size": 32
+    },
+    {
+      "name": "reading cached ft_destroy fragment 0",
+      "address": 1611605560,
+      "size": 28
+    },
+    {
+      "name": "reading cached ft_destroy fragment 1",
+      "address": 1610775588,
+      "size": 8
+    },
+    {
+      "name": "dialog module preload fragment 0",
+      "address": 1611710612,
+      "size": 16
+    },
+    {
+      "name": "dialog module preload fragment 1",
+      "address": 1610775596,
+      "size": 8
+    }
+  ],
+  "reserves": [
+    [
+      1610786164,
+      1610786168
+    ],
+    [
+      1610773832,
+      1610773840
+    ],
+    [
+      1610774980,
+      1610775604
+    ],
+    [
+      1610778624,
+      1610778628
+    ],
+    [
+      1610779668,
+      1610779676
+    ],
+    [
+      1610781488,
+      1610781492
+    ],
+    [
+      1610783308,
+      1610783436
+    ],
+    [
+      1610788464,
+      1610788468
+    ],
+    [
+      1610760820,
+      1610760828
+    ],
+    [
+      1610757920,
+      1610757924
+    ],
+    [
+      1610755224,
+      1610755228
+    ],
+    [
+      1610881800,
+      1610881828
+    ],
+    [
+      1611447748,
+      1611447764
+    ],
+    [
+      1611565456,
+      1611565516
+    ],
+    [
+      1611565908,
+      1611565936
+    ],
+    [
+      1611578600,
+      1611578824
+    ],
+    [
+      1611604784,
+      1611605588
+    ],
+    [
+      1611610100,
+      1611610116
+    ],
+    [
+      1611614120,
+      1611614168
+    ],
+    [
+      1611675120,
+      1611675168
+    ],
+    [
+      1611688036,
+      1611688092
+    ],
+    [
+      1611694912,
+      1611694916
+    ],
+    [
+      1611695804,
+      1611695820
+    ],
+    [
+      1611699256,
+      1611699260
+    ],
+    [
+      1611708936,
+      1611708972
+    ],
+    [
+      1611710452,
+      1611710696
+    ],
+    [
+      1611724296,
+      1611724328
+    ],
+    [
+      1611729992,
+      1611730036
+    ]
+  ],
+  "released": [
+    {
+      "name": "poweroff window BMP pointer",
+      "address": 1611694912,
+      "size": 4
+    },
+    {
+      "name": "external poweroff BMP path",
+      "address": 1611614120,
+      "size": 48
+    },
+    {
+      "name": "external poweroff paint",
+      "address": 1611710452,
+      "size": 216
+    },
+    {
+      "name": "external poweroff preload",
+      "address": 1611565456,
+      "size": 60
+    },
+    {
+      "name": "external poweroff release",
+      "address": 1611729992,
+      "size": 44
+    }
+  ],
+  "restored_shutdown": [
+    {
+      "address": 1610686168,
+      "before": 3926124613,
+      "after": 3912056880
+    },
+    {
+      "address": 1610685748,
+      "before": 3926088469,
+      "after": 3844988932
+    },
+    {
+      "address": 1610685656,
+      "before": 3926129626,
+      "after": 3912056848
+    }
+  ],
+  "hooks": [
+    {
+      "address": 1610783476,
+      "before": 3912060400,
+      "after": 3926073980,
+      "adapter": 1611605228
+    },
+    {
+      "address": 1610771064,
+      "before": 3912060920,
+      "after": 3926076972,
+      "adapter": 1611604784
+    },
+    {
+      "address": 1611580304,
+      "before": 3942642061,
+      "after": 3942645377,
+      "adapter": 1611578780
+    }
+  ],
+  "api": {
+    "open": 1611931868,
+    "close": 1611929428,
+    "malloc": 1611049352,
+    "free": 1611051480,
+    "gray": 1611710264,
+    "clear": 1611136364,
+    "read": 1611929524,
+    "write": 1611929580,
+    "create": 1611140588,
+    "close_win": 1611133640,
+    "invalidate": 1611133156,
+    "normalize": 1611204140,
+    "select": 1610770556,
+    "bitmap": 1611705580,
+    "label": 1611708776,
+    "fill": 1611099288,
+    "sid_draw": 1611706196,
+    "utf_draw": 1611705956,
+    "sid_width": 1611107612,
+    "utf_width": 1611104108,
+    "angle_get": 1611705256,
+    "format_get": 1611552748,
+    "getitem": 1611216752,
+    "frame": 1611565784,
+    "decode": 1611605228,
+    "mode_write": 1611708936,
+    "opendir": 1611929996,
+    "readdir": 1611930432,
+    "closedir": 1611930540,
+    "unlink": 1611932188,
+    "seek": 1611929636,
+    "tell": 1611929812,
+    "font_make": 1611153244,
+    "font_free": 1611153484,
+    "font_load": 1611153668,
+    "ui_init": 1611151216,
+    "ft_error": 1614137824,
+    "ft_face": 1614137628,
+    "original_poweroff_create": 1610760820,
+    "original_poweroff_paint": 1611565508,
+    "original_poweroff_destroy": 1611565928,
+    "window_bitmap": 1611105176,
+    "window_bitmap90": 1611087156,
+    "window_bitmap180": 1611083860,
+    "window_bitmap270": 1611082772,
+    "bitmap_header": 1615454728,
+    "original_descriptor": 1610772996,
+    "descriptor_new": 1612024988,
+    "descriptor_free": 1612025264,
+    "original_join": 1611447748,
+    "string_copy": 1613561432,
+    "original_label": 1611447756,
+    "original_battery_paint": 1611610100,
+    "reading_table": 1614173484,
+    "reading_sids": 1611730020,
+    "original_ft_new": 1611695804,
+    "original_ft_destroy": 1611695812,
+    "ft_done": 1611955100,
+    "font_face": 1611154460,
+    "font_update": 1611154656,
+    "font_cmap": 1611154820,
+    "font_glyph": 1611155416,
+    "glyph_done": 1611990096
+  },
+  "root": 10113,
+  "choice": 27168,
+  "count": 8,
+  "sids": [
+    41558,
+    41682,
+    41686,
+    41684,
+    41761,
+    41798,
+    41683,
+    41057
+  ],
+  "prototype": 1614115144,
+  "table": 1614114576,
+  "read": 1611578600,
+  "write": 1611708936,
+  "paint": 1611710628,
+  "key": 1611604784,
+  "create": 1611614120,
+  "draw": 1610783308,
+  "oldpaint": 1610773832,
+  "oldkey": 1610779668,
+  "oldload": 1611565516,
+  "sleep": 1611578780,
+  "paths": 1611688036,
+  "strings": {
+    "title": 1610881800,
+    "stock": 1611708936,
+    "disk": 1611724296,
+    "error": 1611565908
+  },
+  "file": "SLEEP.SET",
+  "format": {
+    "stock": "S0",
+    "disk": "S1",
+    "default": "disk"
+  },
+  "boot_io": false,
+  "external_poweroff": false,
+  "custom_module": false,
+  "extra_touch_reserves": false,
+  "code_bytes": 1724,
+  "free_bytes": 40,
+  "paint_fix_hooks": [
+    {
+      "address": 1610783476,
+      "before": 3942643673,
+      "after": 3926073980,
+      "adapter": 1611605228
+    }
+  ],
+  "paint_fix_allocations": [
+    {
+      "name": "sleep label fragment 0",
+      "address": 1610783308,
+      "size": 116
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1611605228,
+      "size": 308
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1610775136,
+      "size": 132
+    }
+  ],
+  "released_paint": [
+    {
+      "name": "sleep label fragment 0",
+      "address": 1610783308,
+      "size": 92
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1610775136,
+      "size": 308
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1610775444,
+      "size": 108
+    }
+  ],
+  "native_full_fill": true,
+  "normal_font": 26,
+  "selected_font": 29,
+  "text_left": 48,
+  "frame_x": 32,
+  "first_y": 112,
+  "pitch": 96,
+  "unchanged_sleep_logic": true,
+  "released_menu_code": [
+    {
+      "name": "sleep stock label",
+      "address": 1611447748,
+      "size": 16
+    },
+    {
+      "name": "sleep disk label",
+      "address": 1611610100,
+      "size": 16
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1611605228,
+      "size": 308
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1610775136,
+      "size": 132
+    }
+  ],
+  "new_allocations": [
+    {
+      "name": "poweroff creator dispatch",
+      "address": 1610772932,
+      "size": 56
+    },
+    {
+      "name": "poweroff paint dispatch",
+      "address": 1611724296,
+      "size": 28
+    },
+    {
+      "name": "poweroff destroy dispatch",
+      "address": 1611565900,
+      "size": 28
+    },
+    {
+      "name": "poweroff resource dispatch",
+      "address": 1611605508,
+      "size": 52
+    },
+    {
+      "name": "legacy menu writer dispatch",
+      "address": 1611708936,
+      "size": 32
+    },
+    {
+      "name": "original poweroff create",
+      "address": 1610760820,
+      "size": 8
+    },
+    {
+      "name": "original poweroff paint",
+      "address": 1611565508,
+      "size": 8
+    },
+    {
+      "name": "original poweroff destroy",
+      "address": 1611565928,
+      "size": 8
+    },
+    {
+      "name": "original poweroff resource",
+      "address": 1610772988,
+      "size": 8
+    },
+    {
+      "name": "original reading descriptor",
+      "address": 1610772996,
+      "size": 8
+    },
+    {
+      "name": "original reading join",
+      "address": 1611447748,
+      "size": 8
+    },
+    {
+      "name": "original reading label",
+      "address": 1611447756,
+      "size": 8
+    },
+    {
+      "name": "original reading battery_paint",
+      "address": 1611610100,
+      "size": 8
+    },
+    {
+      "name": "original reading dialog_create",
+      "address": 1611610108,
+      "size": 8
+    },
+    {
+      "name": "original reading ft_new",
+      "address": 1611695804,
+      "size": 8
+    },
+    {
+      "name": "original reading ft_destroy",
+      "address": 1611695812,
+      "size": 8
+    },
+    {
+      "name": "reading label SIDs",
+      "address": 1611730020,
+      "size": 12
+    },
+    {
+      "name": "screens explicit load fragment 0",
+      "address": 1611578328,
+      "size": 272
+    },
+    {
+      "name": "screens explicit load fragment 1",
+      "address": 1610774980,
+      "size": 92
+    },
+    {
+      "name": "poweroff option select fragment 0",
+      "address": 1610775072,
+      "size": 48
+    },
+    {
+      "name": "poweroff option label",
+      "address": 1610775120,
+      "size": 16
+    },
+    {
+      "name": "screens root paint fragment 0",
+      "address": 1610785680,
+      "size": 260
+    },
+    {
+      "name": "screens root paint fragment 1",
+      "address": 1611675144,
+      "size": 24
+    },
+    {
+      "name": "cached UI font dispatch fragment 0",
+      "address": 1610775516,
+      "size": 32
+    },
+    {
+      "name": "deferred UI first main input fragment 0",
+      "address": 1610775548,
+      "size": 40
+    },
+    {
+      "name": "reading cached descriptor fragment 0",
+      "address": 1611710452,
+      "size": 32
+    },
+    {
+      "name": "reading cached join fragment 0",
+      "address": 1611710484,
+      "size": 32
+    },
+    {
+      "name": "reading cached label fragment 0",
+      "address": 1611710516,
+      "size": 32
+    },
+    {
+      "name": "reading cached battery_paint fragment 0",
+      "address": 1611710548,
+      "size": 32
+    },
+    {
+      "name": "reading cached ft_new fragment 0",
+      "address": 1611710580,
+      "size": 32
+    },
+    {
+      "name": "reading cached ft_destroy fragment 0",
+      "address": 1611605560,
+      "size": 28
+    },
+    {
+      "name": "reading cached ft_destroy fragment 1",
+      "address": 1610775588,
+      "size": 8
+    },
+    {
+      "name": "dialog module preload fragment 0",
+      "address": 1611710612,
+      "size": 16
+    },
+    {
+      "name": "dialog module preload fragment 1",
+      "address": 1610775596,
+      "size": 8
+    }
+  ],
+  "new_reserves": [
+    [
+      1610757920,
+      1610757924
+    ],
+    [
+      1610760820,
+      1610760828
+    ],
+    [
+      1610772932,
+      1610773004
+    ],
+    [
+      1610774980,
+      1610775136
+    ],
+    [
+      1610775516,
+      1610775604
+    ],
+    [
+      1610778624,
+      1610778628
+    ],
+    [
+      1610781488,
+      1610781492
+    ],
+    [
+      1610785680,
+      1610785940
+    ],
+    [
+      1610788464,
+      1610788468
+    ],
+    [
+      1611447748,
+      1611447764
+    ],
+    [
+      1611565508,
+      1611565516
+    ],
+    [
+      1611565900,
+      1611565936
+    ],
+    [
+      1611578328,
+      1611578600
+    ],
+    [
+      1611605508,
+      1611605588
+    ],
+    [
+      1611610100,
+      1611610116
+    ],
+    [
+      1611675144,
+      1611675168
+    ],
+    [
+      1611694912,
+      1611694916
+    ],
+    [
+      1611695804,
+      1611695820
+    ],
+    [
+      1611699256,
+      1611699260
+    ],
+    [
+      1611708936,
+      1611708972
+    ],
+    [
+      1611710452,
+      1611710628
+    ],
+    [
+      1611710692,
+      1611710696
+    ],
+    [
+      1611724296,
+      1611724328
+    ],
+    [
+      1611730020,
+      1611730036
+    ]
+  ],
+  "released_picker_code": [
+    {
+      "name": "external BMP decoder fragment 0",
+      "address": 1611565516,
+      "size": 280
+    },
+    {
+      "name": "external BMP decoder fragment 1",
+      "address": 1611578056,
+      "size": 268
+    },
+    {
+      "name": "external BMP decoder fragment 2",
+      "address": 1611578324,
+      "size": 276
+    },
+    {
+      "name": "external BMP decoder fragment 3",
+      "address": 1611565796,
+      "size": 112
+    }
+  ],
+  "released_options_data": [
+    {
+      "name": "descriptor options",
+      "address": 1610772932,
+      "size": 72
+    },
+    {
+      "name": "localized fields options",
+      "address": 1610785680,
+      "size": 260
+    }
+  ],
+  "edits": [
+    {
+      "address": 1610685748,
+      "before": 3844988932,
+      "after": 3925890338
+    },
+    {
+      "address": 1610686168,
+      "before": 3912056880,
+      "after": 3926128074
+    },
+    {
+      "address": 1610685656,
+      "before": 3912056848,
+      "after": 3926088603
+    },
+    {
+      "address": 1611093888,
+      "before": 3912057848,
+      "after": 3925996447
+    },
+    {
+      "address": 1611605148,
+      "before": 3942438350,
+      "after": 3925868557
+    },
+    {
+      "address": 1611605056,
+      "before": 3818917897,
+      "after": 3818917898
+    },
+    {
+      "address": 1611605132,
+      "before": 3959214330,
+      "after": 3959215459
+    },
+    {
+      "address": 1611710628,
+      "before": 3788554936,
+      "after": 3788554936
+    },
+    {
+      "address": 1611710632,
+      "before": 3852415008,
+      "after": 3852415008
+    },
+    {
+      "address": 1611710636,
+      "before": 3780902915,
+      "after": 3780902915
+    },
+    {
+      "address": 1611710640,
+      "before": 452753613,
+      "after": 452753590
+    },
+    {
+      "address": 1611710644,
+      "before": 3852451864,
+      "after": 3852451864
+    },
+    {
+      "address": 1611710648,
+      "before": 3852255232,
+      "after": 3852255232
+    },
+    {
+      "address": 1611710652,
+      "before": 3814457344,
+      "after": 3814457344
+    },
+    {
+      "address": 1611710656,
+      "before": 184318153,
+      "after": 184318130
+    },
+    {
+      "address": 1611710660,
+      "before": 3852414988,
+      "after": 3852414988
+    },
+    {
+      "address": 1611710664,
+      "before": 3767320579,
+      "after": 3767320579
+    },
+    {
+      "address": 1611710668,
+      "before": 3778019100,
+      "after": 3778019100
+    },
+    {
+      "address": 1611710672,
+      "before": 27168,
+      "after": 27168
+    },
+    {
+      "address": 1611710676,
+      "before": 1610755224,
+      "after": 1610755224
+    },
+    {
+      "address": 1611710680,
+      "before": 152,
+      "after": 212
+    },
+    {
+      "address": 1611151384,
+      "before": 3942646329,
+      "after": 3959329007
+    },
+    {
+      "address": 1611151412,
+      "before": 3942646322,
+      "after": 3959329000
+    },
+    {
+      "address": 1610941464,
+      "before": 3912057328,
+      "after": 3942604279
+    },
+    {
+      "address": 1611550332,
+      "before": 3912056840,
+      "after": 3925908572
+    },
+    {
+      "address": 1613537828,
+      "before": 3912057328,
+      "after": 3942188922
+    },
+    {
+      "address": 1611708776,
+      "before": 3912057840,
+      "after": 3925868977
+    },
+    {
+      "address": 1611225648,
+      "before": 3912057072,
+      "after": 3925989767
+    },
+    {
+      "address": 1611960340,
+      "before": 3813736448,
+      "after": 3942583318
+    },
+    {
+      "address": 1611954244,
+      "before": 3912057328,
+      "after": 3942558587
+    },
+    {
+      "address": 1611226800,
+      "before": 3912056944,
+      "after": 3925989495
+    },
+    {
+      "address": 1611581704,
+      "before": 167772173,
+      "after": 3785359360
+    }
+  ],
+  "native_paint": 1610785680,
+  "entry_key": 1611604784,
+  "picker_apply": 1611605208,
+  "frame": 1611565784,
+  "configured": 1611578056,
+  "strict": 1611605228,
+  "module_loader": 1611578328,
+  "module_cache": 1610755224,
+  "module": {
+    "exports": {
+      "$a.0": 96,
+      "selected_path": 1536,
+      "$d.1": 1460,
+      "ui_active": 23816,
+      "ui_path": 23817,
+      "$a.2": 1536,
+      "$d.3": 2068,
+      "filename.names": 31304,
+      "$a.4": 2092,
+      "open_menu": 2108,
+      "$d.5": 2104,
+      "$a.6": 2108,
+      "$d.7": 3400,
+      "prototype": 31436,
+      "$a.8": 3440,
+      "record": 3492,
+      "$d.9": 3484,
+      "$a.10": 3492,
+      "$d.11": 3788,
+      "$a.12": 3804,
+      "ui_apply": 4128,
+      "$d.13": 4100,
+      "ui_transaction": 30968,
+      "ui_previous": 30969,
+      "$a.14": 4128,
+      "narrow": 15260,
+      "$d.15": 4372,
+      "$a.16": 4392,
+      "choice_window": 4400,
+      "setting_for": 5940,
+      "$d.17": 4668,
+      "off_prototype": 31528,
+      "$a.18": 4688,
+      "open_group": 4716,
+      "$d.19": 4924,
+      "group_prototype": 31620,
+      "$a.20": 4944,
+      "$d.21": 5064,
+      "$a.22": 5080,
+      "reading_ready": 5216,
+      "ui_validate": 6300,
+      "$d.23": 5208,
+      "ui_seen": 24060,
+      "$a.24": 5216,
+      "$d.25": 5896,
+      "reading_seen": 30716,
+      "reading": 24068,
+      "reading_files": 30724,
+      "reading_valid": 30596,
+      "$a.26": 5940,
+      "$d.27": 6284,
+      "$a.28": 6300,
+      "cmap_has": 20956,
+      "$d.29": 7808,
+      "font_family": 30620,
+      "$a.30": 7860,
+      "$d.31": 8328,
+      "alias_faces": 24064,
+      "alias_family": 31212,
+      "$a.32": 8348,
+      "$d.33": 8480,
+      "$a.34": 8492,
+      "$d.35": 9196,
+      "$a.36": 9236,
+      "$d.37": 9324,
+      "$a.38": 9332,
+      "$d.39": 9544,
+      "$a.40": 9564,
+      "panel_rect": 10280,
+      "$d.41": 10236,
+      "$a.42": 10280,
+      "$d.43": 10468,
+      "$a.44": 10472,
+      "$d.45": 10636,
+      "off_pixels": 30720,
+      "$a.46": 10652,
+      "$d.47": 10760,
+      "$a.48": 10772,
+      "$d.49": 10828,
+      "$a.50": 10840,
+      "$d.51": 10960,
+      "sample_active": 30964,
+      "init": 10980,
+      "$a.52": 10980,
+      "destroy": 10992,
+      "$d.53": 11056,
+      "paint": 11060,
+      "$a.54": 11060,
+      "$d.55": 11968,
+      "key": 12016,
+      "$a.56": 12016,
+      "reading_save_file": 13012,
+      "save": 13284,
+      "reading_prepare_sample": 13976,
+      "$d.57": 12972,
+      "$a.58": 13012,
+      "reading_commit": 15360,
+      "$d.59": 13276,
+      "$a.60": 13284,
+      "$d.61": 13952,
+      "$a.62": 13976,
+      "reading_release_samples": 15944,
+      "sample_path": 16040,
+      "$d.63": 15228,
+      "$a.64": 15260,
+      "$d.65": 15908,
+      "$a.66": 15944,
+      "$d.67": 16036,
+      "$a.68": 16040,
+      "$d.69": 16248,
+      "off_destroy": 16260,
+      "$a.70": 16260,
+      "$d.71": 16304,
+      "off_key": 16308,
+      "$a.72": 16308,
+      "$d.73": 16552,
+      "group_paint": 16564,
+      "$a.74": 16564,
+      "$d.75": 17048,
+      "group_key": 17096,
+      "$a.76": 17096,
+      "reading_window": 17372,
+      "$d.77": 17364,
+      "$a.78": 17372,
+      "$d.79": 17724,
+      "reading_prototype": 31712,
+      "reading_destroy": 17752,
+      "$a.80": 17752,
+      "$d.81": 17812,
+      "reading_paint": 17816,
+      "$a.82": 17816,
+      "$d.83": 18500,
+      "$a.84": 18516,
+      "reading_draw_sample": 20756,
+      "$d.85": 19724,
+      "stock_names": 31352,
+      "face_names": 31376,
+      "reading_key": 19816,
+      "$a.86": 19816,
+      "$d.87": 20732,
+      "$a.88": 20756,
+      "$d.89": 20936,
+      "$a.90": 20956,
+      "events": 31448,
+      "off_events": 31540,
+      "group_events": 31632,
+      "reading_events": 31724,
+      "__aeabi_memclr4": 96,
+      "memcpy": 124,
+      "__aeabi_memcpy": 156,
+      "__aeabi_memcpy4": 184,
+      "paint_choice": 212,
+      "open_picker": 2092,
+      "mode_write": 3440,
+      "choice_enter": 3804,
+      "open_sleep_choice": 4392,
+      "open_poweroff_choice": 4688,
+      "open_ui_choice": 4696,
+      "open_wallpapers": 4704,
+      "open_fonts": 4944,
+      "ui_font_load": 4956,
+      "ui_ready": 5080,
+      "reading_ft_new": 7860,
+      "reading_ft_destroy": 8348,
+      "reading_descriptor": 8492,
+      "absolute_font_join": 9236,
+      "reading_label": 9332,
+      "battery_paint": 9564,
+      "poweroff_create": 10472,
+      "poweroff_paint": 10652,
+      "poweroff_destroy": 10772,
+      "poweroff_resource": 10840
+    },
+    "bridges": {
+      "poweroff_create": 32,
+      "poweroff_paint": 36,
+      "poweroff_destroy": 40,
+      "poweroff_resource": 44,
+      "choice_enter": 48,
+      "open_fonts": 52,
+      "mode_write": 56,
+      "ui_font_load": 60,
+      "ui_ready": 64,
+      "open_wallpapers": 68,
+      "reading_descriptor": 72,
+      "absolute_font_join": 76,
+      "reading_label": 80,
+      "battery_paint": 84,
+      "reading_ft_new": 88,
+      "reading_ft_destroy": 92
+    },
+    "relocations": [
+      1476,
+      1480,
+      1484,
+      1492,
+      1496,
+      1500,
+      1504,
+      1508,
+      1512,
+      1516,
+      1520,
+      1524,
+      1528,
+      1532,
+      2068,
+      2080,
+      2088,
+      2104,
+      3416,
+      3420,
+      3424,
+      3484,
+      3488,
+      3788,
+      3800,
+      4104,
+      4108,
+      4112,
+      4116,
+      4124,
+      4372,
+      4376,
+      4380,
+      4388,
+      4672,
+      4928,
+      5064,
+      5068,
+      5076,
+      5208,
+      5212,
+      5896,
+      5900,
+      5912,
+      5916,
+      5920,
+      5924,
+      6284,
+      6288,
+      7808,
+      7836,
+      7844,
+      8336,
+      8340,
+      8480,
+      9196,
+      9204,
+      9208,
+      9212,
+      9220,
+      9224,
+      9228,
+      9544,
+      9548,
+      9556,
+      10256,
+      10264,
+      10268,
+      10272,
+      10636,
+      10760,
+      10828,
+      10964,
+      10968,
+      10972,
+      10976,
+      11984,
+      11988,
+      11996,
+      12000,
+      12004,
+      12008,
+      12012,
+      12988,
+      12992,
+      12996,
+      13004,
+      13008,
+      13276,
+      13280,
+      13952,
+      13964,
+      13972,
+      15256,
+      15912,
+      15924,
+      15928,
+      15940,
+      16248,
+      16256,
+      17064,
+      17068,
+      17076,
+      17080,
+      17084,
+      17088,
+      17092,
+      17728,
+      17732,
+      17736,
+      18500,
+      18504,
+      18508,
+      18512,
+      19736,
+      19740,
+      19744,
+      19748,
+      19756,
+      19760,
+      19764,
+      19768,
+      19772,
+      19780,
+      19784,
+      19788,
+      19792,
+      19796,
+      19800,
+      19804,
+      19808,
+      19812,
+      20736,
+      20744,
+      20752,
+      20936,
+      20948,
+      31304,
+      31308,
+      31312,
+      31316,
+      31320,
+      31324,
+      31328,
+      31332,
+      31336,
+      31340,
+      31344,
+      31348,
+      31352,
+      31356,
+      31360,
+      31364,
+      31368,
+      31372,
+      31376,
+      31380,
+      31384,
+      31388,
+      31440,
+      31460,
+      31476,
+      31492,
+      31508,
+      31532,
+      31552,
+      31568,
+      31584,
+      31600,
+      31624,
+      31644,
+      31660,
+      31676,
+      31692,
+      31716,
+      31736,
+      31752,
+      31768,
+      31784
+    ],
+    "relocation_offset": 31804,
+    "size": 32520,
+    "api": {
+      "open": 1611931868,
+      "close": 1611929428,
+      "malloc": 1611049352,
+      "free": 1611051480,
+      "gray": 1611710264,
+      "clear": 1611136364,
+      "read": 1611929524,
+      "write": 1611929580,
+      "create": 1611140588,
+      "close_win": 1611133640,
+      "invalidate": 1611133156,
+      "normalize": 1611204140,
+      "select": 1610770556,
+      "bitmap": 1611705580,
+      "label": 1611708776,
+      "fill": 1611099288,
+      "sid_draw": 1611706196,
+      "utf_draw": 1611705956,
+      "sid_width": 1611107612,
+      "utf_width": 1611104108,
+      "angle_get": 1611705256,
+      "format_get": 1611552748,
+      "getitem": 1611216752,
+      "frame": 1611565784,
+      "decode": 1611605228,
+      "mode_write": 1611708936,
+      "opendir": 1611929996,
+      "readdir": 1611930432,
+      "closedir": 1611930540,
+      "unlink": 1611932188,
+      "seek": 1611929636,
+      "tell": 1611929812,
+      "font_make": 1611153244,
+      "font_free": 1611153484,
+      "font_load": 1611153668,
+      "ui_init": 1611151216,
+      "ft_error": 1614137824,
+      "ft_face": 1614137628,
+      "original_poweroff_create": 1610760820,
+      "original_poweroff_paint": 1611565508,
+      "original_poweroff_destroy": 1611565928,
+      "window_bitmap": 1611105176,
+      "window_bitmap90": 1611087156,
+      "window_bitmap180": 1611083860,
+      "window_bitmap270": 1611082772,
+      "bitmap_header": 1615454728,
+      "original_descriptor": 1610772996,
+      "descriptor_new": 1612024988,
+      "descriptor_free": 1612025264,
+      "original_join": 1611447748,
+      "string_copy": 1613561432,
+      "original_label": 1611447756,
+      "original_battery_paint": 1611610100,
+      "reading_table": 1614173484,
+      "reading_sids": 1611730020,
+      "original_ft_new": 1611695804,
+      "original_ft_destroy": 1611695812,
+      "ft_done": 1611955100,
+      "font_face": 1611154460,
+      "font_update": 1611154656,
+      "font_cmap": 1611154820,
+      "font_glyph": 1611155416,
+      "glyph_done": 1611990096
+    },
+    "command": [
+      ".\\work\\toolchain\\ziglang\\zig.exe",
+      "cc",
+      "-target",
+      "arm-freestanding-eabi",
+      "-mcpu=arm926ej_s",
+      "-marm",
+      "-Oz",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-stack-protector",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-I",
+      ".\\work\\dexp-paratype-r9-7\\SYSTEM00",
+      "-c",
+      ".\\work\\dexp-paratype-r9-7\\picker.c",
+      "-o",
+      ".\\work\\dexp-paratype-r9-7\\SYSTEM00\\picker.o"
+    ],
+    "sha256": "3589c8602db1ef74fbeea5c8e747a01f471b938ca2180897ce2d78d3ae17ae99",
+    "fnv": 187466584
+  },
+  "pick_label": 1611724296,
+  "no_boot_hooks": true,
+  "picker_loaded_only_on_explicit_input": true,
+  "choice_rows": 2,
+  "choice_footer": true,
+  "no_rename_api": true,
+  "released_r9_3": [
+    {
+      "name": "sleep setting wb",
+      "address": 1610778624,
+      "size": 4
+    },
+    {
+      "name": "sleep write error",
+      "address": 1611565908,
+      "size": 28
+    },
+    {
+      "name": "sleep write setting fragment 0",
+      "address": 1611710452,
+      "size": 176
+    },
+    {
+      "name": "sleep create window fragment 0",
+      "address": 1610774980,
+      "size": 156
+    },
+    {
+      "name": "picker choice label",
+      "address": 1611724296,
+      "size": 28
+    },
+    {
+      "name": "sleep default label",
+      "address": 1611708936,
+      "size": 28
+    },
+    {
+      "name": "picker explicit load fragment 0",
+      "address": 1611578328,
+      "size": 272
+    },
+    {
+      "name": "picker explicit load fragment 1",
+      "address": 1610785680,
+      "size": 92
+    },
+    {
+      "name": "picker explicit choice fragment 0",
+      "address": 1610775516,
+      "size": 84
+    },
+    {
+      "name": "sleep paint fragment 0",
+      "address": 1610785772,
+      "size": 168
+    },
+    {
+      "name": "sleep paint fragment 1",
+      "address": 1611605508,
+      "size": 80
+    },
+    {
+      "name": "sleep paint fragment 2",
+      "address": 1611675144,
+      "size": 20
+    }
+  ],
+  "ui": {
+    "main_entry": 1610941464,
+    "shim": 1610775548,
+    "load_sites": [
+      1611151384,
+      1611151412
+    ],
+    "load_tail": 1610775516,
+    "apply_after_main_input": true
+  },
+  "data_edits": [
+    {
+      "address": 1610881800,
+      "size": 10
+    },
+    {
+      "address": 1611614120,
+      "size": 48
+    }
+  ],
+  "reading": {
+    "entries": {
+      "descriptor": 1611550332,
+      "join": 1613537828,
+      "label": 1611708776,
+      "battery_paint": 1611225648,
+      "dialog_create": 1611226800,
+      "ft_new": 1611960340,
+      "ft_destroy": 1611954244
+    },
+    "trampolines": {
+      "descriptor": 1610772996,
+      "join": 1611447748,
+      "label": 1611447756,
+      "battery_paint": 1611610100,
+      "dialog_create": 1611610108,
+      "ft_new": 1611695804,
+      "ft_destroy": 1611695812
+    },
+    "same_slot": 1611581704,
+    "dialog_preload": 1611710612
+  },
+  "root_rows": 10,
+  "root_pitch": 84,
+  "off": {
+    "entries": {
+      "create": 1610685748,
+      "paint": 1610686168,
+      "destroy": 1610685656,
+      "resource": 1611093888
+    },
+    "trampolines": {
+      "create": 1610760820,
+      "paint": 1611565508,
+      "destroy": 1611565928,
+      "resource": 1610772988
+    },
+    "creator": 1610772932,
+    "paint": 1611724296,
+    "destroy": 1611565900,
+    "resource": 1611605508,
+    "choice_select": 1610775072,
+    "resource_id": 32766,
+    "settings": [
+      "POWEROFF.SET",
+      "POWEROFF.PTH"
+    ],
+    "native_bitmap_pipeline": true
+  }
+}

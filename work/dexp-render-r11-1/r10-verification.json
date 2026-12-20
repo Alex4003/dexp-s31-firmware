@@ -1,0 +1,22 @@
+{
+  "methods": 11,
+  "cpu": "ARM926EJ-S",
+  "css_formats": [
+    3,
+    2,
+    7,
+    4,
+    1,
+    5,
+    11,
+    10
+  ],
+  "native_file_wrappers": true,
+  "native_brightness_key_handler": true,
+  "cpp_and_css_default_and_hardware_fixtures": true,
+  "hardware_tested": false,
+  "files": {
+    "SYSTEM": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c",
+    "SYSTEM00": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "images": {
+    "stock-v21.06.02": {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02/Dexp_S31_xcd_v21.06.02.img",
+      "size": 238175132,
+      "sha256": "6d187e5f0dfdc27d7a35308e603d02c68e91afb28fc91215e9615c080e357649"
+    },
+    "r11.1": {
+      "path": "work/menu-editor/builds/render-controls-r11-1-20261208/DEXP-S31-render-controls-r11-1-20261208.img",
+      "size": 238175132,
+      "sha256": "025b59051a45273f7f1fa57291a30963745a3916d12c1e25c247983279bfce80"
+    },
+    "r12.8-test": {
+      "path": "work/menu-editor/builds/performance-r12-8-20261217/DEXP-S31-performance-r12-8-20261217.img",
+      "size": 238175132,
+      "sha256": "8c298b167a491e80946dc96a4117d0a1faf097804039a2dfcfd5e822f04ab3e9"
+    }
+  },
+  "archive": {
+    "path": "dexp-build-inputs.zip",
+    "size": 93447268,
+    "sha256": "99014144b2b2b21367d0892b8ff000e7a248b000d143419179a500fe0214afdd"
+  },
+  "inputs": [
+    {
+      "path": "work/menu-editor/builds/sleep-picker-r9-3-20261204/DEXP-S31-sleep-picker-r9-3-20261204.img",
+      "size": 238175132,
+      "sha256": "e18032848d8c8b4d89a07cdd968bd73f7e8ff51b152a0b9355061dccd8a467fb"
+    },
+    {
+      "path": "work/menu-editor/builds/customization-r10-20261207/DEXP-S31-customization-r10-20261207.img",
+      "size": 238175132,
+      "sha256": "94cbbc481186fb67642c8d633946c8bec0938faf024843221b5c0ad430a88e65"
+    },
+    {
+      "path": "work/menu-editor/builds/render-controls-r11-20261208/DEXP-S31-render-controls-r11-20261208.img",
+      "size": 238175132,
+      "sha256": "e41f55d541f3a28611d6027a9c41aed52eba9bc3bb26a8db06cb0fb63e8cd56c"
+    },
+    {
+      "path": "work/menu-editor/builds/library-catalog-r12-4-20261214/DEXP-S31-library-catalog-r12-4-20261214.img",
+      "size": 238175132,
+      "sha256": "ac059ae43d34781f425e846d6646bfc4938f27b92ae9b3dd4da13ccec1844525"
+    },
+    {
+      "path": "work/menu-editor/builds/sleep-keys-r12-5-20261215/DEXP-S31-sleep-keys-r12-5-20261215.img",
+      "size": 238175132,
+      "sha256": "7018d3147573bb0a4c76d4c8f558a9f208dd46028fe5466c86e310b1043feb2c"
+    },
+    {
+      "path": "work/menu-editor/builds/adaptive-wake-r12-6-20261216/DEXP-S31-adaptive-wake-r12-6-20261216.img",
+      "size": 238175132,
+      "sha256": "df9034529f7bd831b163ac70e0a0c4b35b9c1a5e1d168dc863ee6319be1be778"
+    },
+    {
+      "path": "work/menu-editor/builds/info-r12-7-20261216/DEXP-S31-info-r12-7-20261216.img",
+      "size": 238175132,
+      "sha256": "c0e74c03abd151cd2b6aff7dfee93d3d55ba9e20d106a5831d520c70ddf0ca97"
+    },
+    {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02/firmware/FONT/chm.CSS",
+      "size": 2197,
+      "sha256": "ace9dac425e34cab76bcd6b9fad2777d96167fd4ac93fd54ecd88ea1a9be0057"
+    },
+    {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02/firmware/FONT/epub.CSS",
+      "size": 5657,
+      "sha256": "ab259367a371a5e139a65c536f8a17e7d44253fe976cec8ffe23cc21d6325ab8"
+    },
+    {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02/firmware/FONT/fb2.CSS",
+      "size": 5403,
+      "sha256": "409965a39d213b23cc7842acf3a4130e316c92b9c85bf25fef4b41cfedb2f087"
+    },
+    {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02/firmware/FONT/htm.CSS",
+      "size": 2638,
+      "sha256": "e093cfe9559b78de3e1170be8a0fa48169b21dc068077788a7467863165337f9"
+    },
+    {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02/firmware/FONT/mobi.CSS",
+      "size": 5410,
+      "sha256": "14437c634dd704c45b8ee6279d6c7d981316e8d01ad4c7745fa37bc2c2884d29"
+    },
+    {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02/firmware/FONT/pdb.CSS",
+      "size": 2988,
+      "sha256": "0525b5adc16e2bfd8065e71c5824dfc7dc479cf2c61bf3c3f50d393f51daeb7b"
+    },
+    {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02/firmware/FONT/rtf.CSS",
+      "size": 5614,
+      "sha256": "c63d0da79b172e48f6579535f34e03cb9842b8fe13a7dd539d0e1854360fe9ed"
+    },
+    {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02/firmware/FONT/txt.CSS",
+      "size": 2991,
+      "sha256": "544d6df464a5b5a1242e1196561850f91faf057a02ff68fc7a489d2f1ffa4f95"
+    },
+    {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02/firmware/RESOURCE/BID/BMP0.BIN",
+      "size": 81059732,
+      "sha256": "cecf7ebb7fe1c0fa707cd93c39b1da1eb4d98da050c3991b0d82c6d9b3ced29c"
+    },
+    {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02/firmware/SYSTEM/BASE.RKW",
+      "size": 4272428,
+      "sha256": "951ab3cd255ca6054f6ca1c87ce61cbe9c8372837848030c6f86ff351d7c2a0d"
+    },
+    {
+      "path": "FW_L31&amp;amp;S31_xcd_v21.06.02/firmware/SYSTEM00/BASE.RKW",
+      "size": 4273516,
+      "sha256": "8f9b6092372fd234766241c5cbcdc4ee95b6bc4286ff8fde5f53ca965df05a8a"
+    },
+    {
+      "path": "work/dexp-library-r12/SYSTEM-SLEEP.BIN",
+      "size": 75540,
+      "sha256": "5930e4066db2ad9c224a2e718d2011bf47c5b25f00e88011ac6c20b34af17cd7"
+    },
+    {
+      "path": "work/dexp-library-r12/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "b8ad34534c12f52cbffe69e0f26f8a186f1cdbd4de2196176ceff35b62dd9124"
+    },
+    {
+      "path": "work/dexp-library-r12/SYSTEM00-SLEEP.BIN",
+      "size": 75540,
+      "sha256": "ef4dece4963e8dae352be657c9a1b84bf38fc09ccd34660e84c8e9dc1377819c"
+    },
+    {
+      "path": "work/dexp-library-r12/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "db81b5a8e4e47fe2ec9689d5ff26b8cb68feaf0f459bf906563435e50e8cf7c1"
+    },
+    {
+      "path": "work/dexp-library-r12-2/SYSTEM-SLEEP.BIN",
+      "size": 75752,
+      "sha256": "6b3b8074eed37498630dd442585c55709140b9be1a71edd7172b0058fb0fa12b"
+    },
+    {
+      "path": "work/dexp-library-r12-2/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "62e24f019a60425709fa17a12d87be047df1302fa5e33161a329e17bbd2f4e70"
+    },
+    {
+      "path": "work/dexp-library-r12-2/SYSTEM00-SLEEP.BIN",
+      "size": 75752,
+      "sha256": "ae4bbf406bf78c3c8a162f494e555ae29fa2669422f8abc64d5b4fb744bd0f74"
+    },
+    {
+      "path": "work/dexp-library-r12-2/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "1d571034376b09f6b951111cb606063c428d62271c9b5d4f221b5ddf0b921618"
+    },
+    {
+      "path": "work/dexp-library-r12-3/SYSTEM-SLEEP.BIN",
+      "size": 87680,
+      "sha256": "c4e3591f6ba346ffb275738d9fbaa157c1893f272cd05ca4f85cbf18f30dd0e1"
+    },
+    {
+      "path": "work/dexp-library-r12-3/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "b6fb2f31beb5d919a0820ed4b2e5d3f29889b65b8f392c94d4b22d89f065bc03"
+    },
+    {
+      "path": "work/dexp-library-r12-3/SYSTEM00-SLEEP.BIN",
+      "size": 87680,
+      "sha256": "78175499684854e33012dd982e08276ff935221d12c36fd01aca3a8e347203da"
+    },
+    {
+      "path": "work/dexp-library-r12-3/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "31b9766f61fd0644029f2a52096db5be8ffa7d4957761ffef55ac0d5161d6295"
+    },
+    {
+      "path": "work/dexp-library-r12-4/sleep-check/SYSTEM-input.rkw",
+      "size": 4272428,
+      "sha256": "0d3c812e44fdb4e952b08be7602f0c667772deaf499e65dfcc322f9f5895274c"
+    },
+    {
+      "path": "work/dexp-library-r12-4/sleep-check/SYSTEM00-input.rkw",
+      "size": 4273516,
+      "sha256": "7f0c4e01f0d5938d78b3a93d2678693dbec76555f4532d56ac05f76b5556380b"
+    },
+    {
+      "path": "work/dexp-library-r12-4/SYSTEM-SLEEP.BIN",
+      "size": 87668,
+      "sha256": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962"
+    },
+    {
+      "path": "work/dexp-library-r12-4/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b"
+    },
+    {
+      "path": "work/dexp-library-r12-4/SYSTEM00-SLEEP.BIN",
+      "size": 87668,
+      "sha256": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+    },
+    {
+      "path": "work/dexp-library-r12-4/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46"
+    },
+    {
+      "path": "work/dexp-library-r12-5/SYSTEM-SLEEP.BIN",
+      "size": 87668,
+      "sha256": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962"
+    },
+    {
+      "path": "work/dexp-library-r12-5/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d"
+    },
+    {
+      "path": "work/dexp-library-r12-5/SYSTEM00-SLEEP.BIN",
+      "size": 87668,
+      "sha256": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+    },
+    {
+      "path": "work/dexp-library-r12-5/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+    },
+    {
+      "path": "work/dexp-library-r12-6/SYSTEM-SLEEP.BIN",
+      "size": 87668,
+      "sha256": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962"
+    },
+    {
+      "path": "work/dexp-library-r12-6/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "5f7c35d50706906b6cd73095d35f47bf9a71912be9dfe91410bcc1004d182ae0"
+    },
+    {
+      "path": "work/dexp-library-r12-6/SYSTEM00-SLEEP.BIN",
+      "size": 87668,
+      "sha256": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+    },
+    {
+      "path": "work/dexp-library-r12-6/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "b94a166b2764659dec6f1db8f357ccb9a7148cc44c52fa883f727f071608cecc"
+    },
+    {
+      "path": "work/dexp-library-r12-7/SYSTEM-SLEEP.BIN",
+      "size": 87668,
+      "sha256": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962"
+    },
+    {
+      "path": "work/dexp-library-r12-7/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "949f2f063ebc5cfebc74c78ecb73a0274ea86adfe634d7c663e07037a95b4ede"
+    },
+    {
+      "path": "work/dexp-library-r12-7/SYSTEM00-SLEEP.BIN",
+      "size": 87668,
+      "sha256": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+    },
+    {
+      "path": "work/dexp-library-r12-7/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "8191ca2359d8a36637fcf8806913239e9b1fe181d49bd0f58cee76d55e2790d8"
+    },
+    {
+      "path": "work/dexp-library-r12-8/SYSTEM-SLEEP.BIN",
+      "size": 88256,
+      "sha256": "dce8952da09c39d58dbadd6f763b738933fb94379ba7de8d14cddb205151cf05"
+    },
+    {
+      "path": "work/dexp-library-r12-8/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "bb97cd6dafca0e5a6deac9d10ec147b050436820212195f9e87c7e02285c85d0"
+    },
+    {
+      "path": "work/dexp-library-r12-8/SYSTEM00-SLEEP.BIN",
+      "size": 88256,
+      "sha256": "1aed1fe44696f905a8c1aa685497e397bec0e095fe7f01e7db95df7a8144ca2d"
+    },
+    {
+      "path": "work/dexp-library-r12-8/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "b408c443f57542b78adc87fc82459a0cccd76ecf1f1cf450e45c53d0151fd272"
+    },
+    {
+      "path": "work/dexp-paratype-r9-7/SYSTEM-SLEEP.BIN",
+      "size": 32520,
+      "sha256": "6d26fdcdb301dbb94589de1c500a7e654196e51c73c14c520906babbfc6d4891"
+    },
+    {
+      "path": "work/dexp-paratype-r9-7/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "038a67345e989298f9ef5b87c2a5872f143e7547f313ffd9a72702d8c970b2cb"
+    },
+    {
+      "path": "work/dexp-paratype-r9-7/SYSTEM00-SLEEP.BIN",
+      "size": 32520,
+      "sha256": "3589c8602db1ef74fbeea5c8e747a01f471b938ca2180897ce2d78d3ae17ae99"
+    },
+    {
+      "path": "work/dexp-paratype-r9-7/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "1739839e146252315d88dcae9353b966f1df6d21b23d4dce0915302572543380"
+    },
+    {
+      "path": "work/dexp-render-r11/SYSTEM-SLEEP.BIN",
+      "size": 53112,
+      "sha256": "7ecba91d251a5633d3e912fd1cec7a95c97b21887fd2becd31fc1d37c5593a32"
+    },
+    {
+      "path": "work/dexp-render-r11/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "09c3424ef955f4f029a1bc6401cedd65bc5159de85c17c03b1a872e99bb662f3"
+    },
+    {
+      "path": "work/dexp-render-r11/SYSTEM00-SLEEP.BIN",
+      "size": 53112,
+      "sha256": "7a648fff563c1169c24a5ff556c40e3fdf987ef41f4b39b903ce84a4cf9ee97e"
+    },
+    {
+      "path": "work/dexp-render-r11/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "9f6b7b8ed87d3ab1b9bf6601507dad141ad2a7b961b82b0231c61274e110c498"
+    },
+    {
+      "path": "work/dexp-render-r11-1/sleep-check/SYSTEM-input.rkw",
+      "size": 4272428,
+      "sha256": "ddd472368f7dd77bc0f02312b0665d22094a1bf917a1b681ff5dc83e310f7594"
+    },
+    {
+      "path": "work/dexp-render-r11-1/sleep-check/SYSTEM00-input.rkw",
+      "size": 4273516,
+      "sha256": "9b047651880db19e536fd7a68499c7451bcaf84692821a5febb9e002b22be0d7"
+    },
+    {
+      "path": "work/dexp-render-r11-1/SYSTEM-SLEEP.BIN",
+      "size": 53588,
+      "sha256": "a8829bb8053d8daed049df2b881126a954c3a9a481b0f2e988a6d746ad72252c"
+    },
+    {
+      "path": "work/dexp-render-r11-1/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "e08c81c3d248f1e1589ebdda7ed9e25d1913c5f88ce229c08fdf5c15327d632c"
+    },
+    {
+      "path": "work/dexp-render-r11-1/SYSTEM00-SLEEP.BIN",
+      "size": 53588,
+      "sha256": "a78d2df6cb56665cad54365b1127ce680c02661fc40ac7f276aa75e61cc106b4"
+    },
+    {
+      "path": "work/dexp-render-r11-1/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "c9d5bc157b5e055aff4ed54c80d63668c76b0f43bb1ec81decd6304982222ff3"
+    },
+    {
+      "path": "work/dexp-sleep-r9/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "04d933a0c3a106a71325f8df7b1faa0630439104b44178ab4c48ef45cca70766"
+    },
+    {
+      "path": "work/dexp-sleep-r9/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "0a155c1f7c90b2598e6a28ad419cb52331e35d665d87566b384058fdf6a65c70"
+    },
+    {
+      "path": "work/dexp-sleep-r9-1/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "03d9eca5a44df48ebf6f7b286ebd81081ca72102f7a8051e666808dc4131f2ea"
+    },
+    {
+      "path": "work/dexp-sleep-r9-1/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "708d06f5da0647c0ddf29daa7e1374af7597afe0a22404f416ecc42a7f3c9d80"
+    },
+    {
+      "path": "work/dexp-sleep-r9-2/SYSTEM-SLEEP.BIN",
+      "size": 4404,
+      "sha256": "51e70a6cfbda107827d032c11d1ae7d1d43aabd08a97494f01409b47966dfe65"
+    },
+    {
+      "path": "work/dexp-sleep-r9-2/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "d550e495a5d15315b8c7158b3eeef0242d96862ff023db6bea159cb8a0fff682"
+    },
+    {
+      "path": "work/dexp-sleep-r9-2/SYSTEM00-SLEEP.BIN",
+      "size": 4404,
+      "sha256": "34e11c2137879222bc25fd55019e6a4f60ffc49d589b71b4969af4d5c0784a3c"
+    },
+    {
+      "path": "work/dexp-sleep-r9-2/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "cd7c0668a4ec9218dbd8f8fb15f84b0c7564339c99b46092c19f3fd82e77ebba"
+    },
+    {
+      "path": "work/dexp-sleep-r9-3/SYSTEM-SLEEP.BIN",
+      "size": 6176,
+      "sha256": "125955abd5fdf3133f0bc8efbaa205185e7ad2ccdc7bd9ace5b5c6fa2c25997d"
+    },
+    {
+      "path": "work/dexp-sleep-r9-3/SYSTEM.rkw",
+      "size": 4272428,
+      "sha256": "b51773ee82154d391f8fd2b77f80697c8ca9b832b33eba38ce411e467c502b5a"
+    },
+    {
+      "path": "work/dexp-sleep-r9-3/SYSTEM00-SLEEP.BIN",
+      "size": 6176,
+      "sha256": "cdc9bd39bd9bd55d428aa6b4373a91c7548bce18f4add433ca80c81887bec139"
+    },
+    {
+      "path": "work/dexp-sleep-r9-3/SYSTEM00.rkw",
+      "size": 4273516,
+      "sha256": "2aac930dafa04a84e017da4e910f346714614669f77bf6fbcbc2768247c28595"
+    },
+    {
+      "path": "work/dexp-sleep-timers/r10-1/SYSTEM-patched.rkw",
+      "size": 4272428,
+      "sha256": "27ba15ae6fe719b1e25b79c1cd3dc17ab6bb18868385a8b0882d0416548f9f2c"
+    },
+    {
+      "path": "work/dexp-sleep-timers/r10-1/SYSTEM00-patched.rkw",
+      "size": 4273516,
+      "sha256": "f873e6877fc34318a5410933e8c12317d5f766b107bb25d32b185cf2ee5bc7a9"
+    },
+    {
+      "path": "work/menu-editor/customization/runtime.o",
+      "size": 61952,
+      "sha256": "88f25344f917e75779b935b5abac7e3a30742fdcf177a6a55becaa352577e837"
+    }
+  ]
+}

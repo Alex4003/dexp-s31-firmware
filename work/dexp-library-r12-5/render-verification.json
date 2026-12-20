@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "methods": 15,
+  "cpu": "ARM926EJ-S",
+  "ARM_calls": 838,
+  "files": {
+    "SYSTEM": "e8b55240641fb8eb3cc45729363d069ee97d18199e1ef37515a90ffdcce11f2d",
+    "SYSTEM00": "6291b6fc03f511d93fddbbaf1fb14d2fd5f38cd08df4afbe4385ec0b548e2f0b"
+  },
+  "modules": {
+    "SYSTEM": "c965b56f546ca1c4fc0f661b6398381aa8bab8b8943395b1d2e6cf180dd5c962",
+    "SYSTEM00": "633b4845a98ac05d63bbd1194e313c345fe918c42206e9e2315f211de3001f43"
+  },
+  "physical_device_tested": false,
+  "native_file_wrappers": true,
+  "native_gui_dispatcher": true,
+  "native_font_update": true,
+  "native_reader_AA_and_weight": true,
+  "native_font_reset_wrapper": true,
+  "native_font_menu_constructor": true,
+  "fixtures": [
+    "filesystem backend",
+    "GUI creation/raster",
+    "reader cache cleanup",
+    "book font-reset event delivery",
+    "font parser"
+  ]
+}

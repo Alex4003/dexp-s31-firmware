@@ -1,0 +1,6 @@
+test_10000_cached_books_groups_folders_and_last_page (__main__.StressTests.test_10000_cached_books_groups_folders_and_last_page) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 24.191s
+
+OK

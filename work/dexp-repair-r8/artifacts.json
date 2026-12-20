@@ -1,0 +1,49 @@
+{
+  "stable": {
+    "directory": ".\\work\\menu-editor\\builds\\minimal-r6-1-poweroff-usb-20261204",
+    "image": "DEXP-S31-minimal-r6-1-poweroff-usb-20261204.img",
+    "sha256": "c791a6692d3d57c6af49a3809c8fd8896b011f7844bcbd40000bef85e87e269e",
+    "size": 238175132,
+    "verification": {
+      "arm_tests": 56,
+      "regression_cases": 2202,
+      "builder_tests": 59,
+      "hardware_tested": false,
+      "r6_identical_bitmaps": 1532,
+      "changed_rasters": [
+        "0xb21f",
+        "0xb220",
+        "0xb221",
+        "0xb561"
+      ],
+      "gray_dirty_bounds": true,
+      "r6_fixed_screens_without_ini": true,
+      "no_custom_module": true,
+      "no_module_io_during_boot": true
+    }
+  },
+  "custom": {
+    "directory": ".\\work\\menu-editor\\builds\\customization-r8-20261204",
+    "image": "DEXP-S31-customization-r8-20261204.img",
+    "sha256": "0e4bb37d338e24b291e7e55ceaa8621a86ee8e387e9e21f44daddd300be0699e",
+    "size": 238175132,
+    "verification": {
+      "arm_tests": 56,
+      "regression_cases": 2148,
+      "builder_tests": 59,
+      "hardware_tested": false,
+      "r6_identical_bitmaps": 1531,
+      "changed_rasters": [
+        "0xb21f",
+        "0xb220",
+        "0xb221",
+        "0xb560",
+        "0xb561"
+      ],
+      "gray_dirty_bounds": true,
+      "r6_fixed_screens_without_ini": true,
+      "no_custom_module": false,
+      "no_module_io_during_boot": true
+    }
+  }
+}

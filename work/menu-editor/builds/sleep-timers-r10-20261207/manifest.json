@@ -1,0 +1,66 @@
+{
+  "image_filename": "DEXP-S31-sleep-timers-r10-20261207.img",
+  "output_sha256": "5ec0d16d229241eb94c4cd13ebbd5e6170cb28caa77c539d2e9f18f605bff2ad",
+  "size": 238175132,
+  "base_image": ".\\work\\menu-editor\\builds\\customization-r10-20261207\\DEXP-S31-customization-r10-20261207.img",
+  "base_sha256": "94cbbc481186fb67642c8d633946c8bec0938faf024843221b5c0ad430a88e65",
+  "base_version": "r10",
+  "hardware_tested": false,
+  "boot_prefix_unchanged": true,
+  "fat_and_directory_unchanged": true,
+  "changed_files": [
+    "SYSTEM/BASE.RKW",
+    "SYSTEM00/BASE.RKW"
+  ],
+  "unchanged_files": 359,
+  "code_patch_bytes_per_variant": 44,
+  "crc_bytes_per_variant": 8,
+  "sleep_verification": {
+    "passed": true,
+    "methods": 10,
+    "arm_invocations": 544,
+    "cpu": "ARM926EJ-S",
+    "native_rtc_drivers": true,
+    "native_divider": true,
+    "native_deadline_checker": true,
+    "native_idle_dispatcher": true,
+    "fixtures": [
+      "I2C register transport",
+      "OS locks",
+      "poweroff event delivery",
+      "idle callback capture"
+    ],
+    "physical_device_tested": false,
+    "files": {
+      "SYSTEM": {
+        "before": "e652ebaf2215363ecc90d8ea47ed89bd3e0d49a5111504bb97021d0cc5882a34",
+        "after": "90bf56b2f2548ab37c123f2f346a4daa2cecf2a408f6f82ea8e578bdbf8bfc45"
+      },
+      "SYSTEM00": {
+        "before": "63ee28d4ae282a006a1caf7a31d29e71fa3f9998e36f486a0848daa6c3c18bea",
+        "after": "0a5073eaa3ec40faf9ba3f5c9b0ffb7e68c01b0566cc540af1c29500a4b9f8e8"
+      }
+    }
+  },
+  "input_analysis": {
+    "SYSTEM": {
+      "idle_detect_matches_stock": true,
+      "incoming_references_to_reused_log_block": [],
+      "before_sha256": "e652ebaf2215363ecc90d8ea47ed89bd3e0d49a5111504bb97021d0cc5882a34",
+      "after_sha256": "90bf56b2f2548ab37c123f2f346a4daa2cecf2a408f6f82ea8e578bdbf8bfc45",
+      "size": 4272428
+    },
+    "SYSTEM00": {
+      "idle_detect_matches_stock": true,
+      "incoming_references_to_reused_log_block": [],
+      "before_sha256": "63ee28d4ae282a006a1caf7a31d29e71fa3f9998e36f486a0848daa6c3c18bea",
+      "after_sha256": "0a5073eaa3ec40faf9ba3f5c9b0ffb7e68c01b0566cc540af1c29500a4b9f8e8",
+      "size": 4273516
+    }
+  },
+  "behavior": [
+    "No forced minute update in manual sleep",
+    "No repeated display deadline with an open sleep window",
+    "Native battery intervals and RTC auto poweroff preserved"
+  ]
+}

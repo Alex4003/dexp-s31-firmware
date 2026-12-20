@@ -1,0 +1,47 @@
+{
+  "scope": "First nonempty query over 128 candidate books. Metadata retrieval, parsing and match result are fixtures. Every fourth card reports a miss. All comparisons report no match. No device timing or measured I/O.",
+  "variants": {
+    "SYSTEM": {
+      "search": "0x600ff794",
+      "calls": {
+        "get": 128,
+        "book_new": 128,
+        "copy": 128,
+        "book_info": 128,
+        "compare": 128,
+        "book_free": 128,
+        "book_parse": 32
+      },
+      "sites": {
+        "get": "0x60101600",
+        "book_new": "0x60156a50",
+        "copy": "0x60156964",
+        "book_info": "0x600fee78",
+        "book_parse": "0x60157c1c",
+        "compare": "0x601567e0",
+        "book_free": "0x60156a90"
+      }
+    },
+    "SYSTEM00": {
+      "search": "0x600ff9d8",
+      "calls": {
+        "get": 128,
+        "book_new": 128,
+        "copy": 128,
+        "book_info": 128,
+        "compare": 128,
+        "book_free": 128,
+        "book_parse": 32
+      },
+      "sites": {
+        "get": "0x60101844",
+        "book_new": "0x60156c94",
+        "copy": "0x60156ba8",
+        "book_info": "0x600ff0bc",
+        "book_parse": "0x60157e60",
+        "compare": "0x60156a24",
+        "book_free": "0x60156cd4"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "methods": 3,
+  "actual_native_file_wrappers": true,
+  "final_destination_readback": true,
+  "files": {
+    "SYSTEM": "b51773ee82154d391f8fd2b77f80697c8ca9b832b33eba38ce411e467c502b5a",
+    "SYSTEM00": "2aac930dafa04a84e017da4e910f346714614669f77bf6fbcbc2768247c28595"
+  }
+}

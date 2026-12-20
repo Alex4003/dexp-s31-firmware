@@ -1,0 +1,264 @@
+{
+  "passed": true,
+  "methods": 7,
+  "physical_device_tested": false,
+  "cpu": "ARM926EJ-S",
+  "hardware_tested": false,
+  "inputs": "Synthetic clock, guard conditions and PMU requests. SCU STOP intercepted.",
+  "files": {
+    "SYSTEM": "5f7c35d50706906b6cd73095d35f47bf9a71912be9dfe91410bcc1004d182ae0",
+    "SYSTEM00": "b94a166b2764659dec6f1db8f357ccb9a7148cc44c52fa883f727f071608cecc"
+  },
+  "traces": {
+    "SYSTEM": {
+      "before_sha256": "737af66ea86af0af132cdefb1320507f05a16b10b2eb1c602f3419ae23d2341b",
+      "after_sha256": "5f7c35d50706906b6cd73095d35f47bf9a71912be9dfe91410bcc1004d182ae0",
+      "changed_code_bytes": 56,
+      "manual_and_auto_recovered": [
+        "light",
+        "audio",
+        "USB",
+        "frequency"
+      ],
+      "unguarded_manual_and_auto_rtc": {
+        "0": [
+          "countdown_s",
+          28
+        ],
+        "535": [
+          "countdown_s",
+          28
+        ],
+        "560": [
+          "countdown_s",
+          28
+        ],
+        "561": [
+          "alarm_min",
+          10
+        ],
+        "567": [
+          "alarm_min",
+          10
+        ],
+        "568": [
+          "alarm_min",
+          30
+        ],
+        "589": [
+          "alarm_min",
+          30
+        ],
+        "590": [
+          "alarm_min",
+          60
+        ],
+        "600": [
+          "alarm_min",
+          60
+        ],
+        "601": [
+          "alarm_min",
+          120
+        ],
+        "610": [
+          "alarm_min",
+          120
+        ],
+        "611": [
+          "alarm_min",
+          300
+        ],
+        "628": [
+          "alarm_min",
+          300
+        ]
+      },
+      "established_rtc_deadline": {
+        "target": "13:34",
+        "after_release_at_13_06": [
+          "alarm_min",
+          28
+        ],
+        "event": "0xce"
+      },
+      "native_pmu_trace": [
+        [
+          "PMUStopAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          426
+        ],
+        [
+          "frequency_guard",
+          450
+        ],
+        [
+          "frequency_guard",
+          450
+        ],
+        [
+          "PMUStopAPP",
+          2
+        ],
+        [
+          "raw_frequency_request",
+          0
+        ],
+        [
+          "switch_ARM",
+          24
+        ],
+        [
+          "frequency_guard",
+          24
+        ],
+        [
+          "SCU_STOP_requested",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ]
+      ],
+      "active_auto_off_tick": 720000,
+      "blocked_13000_ticks": {
+        "battery_poll": 13,
+        "BackLightSet": 13,
+        "frequency": 13
+      }
+    },
+    "SYSTEM00": {
+      "before_sha256": "68e864c7d4ea3b673539be6e30de8fc99e6492ae8f2f806d37e22d03e6f2ea46",
+      "after_sha256": "b94a166b2764659dec6f1db8f357ccb9a7148cc44c52fa883f727f071608cecc",
+      "changed_code_bytes": 56,
+      "manual_and_auto_recovered": [
+        "light",
+        "audio",
+        "USB",
+        "frequency"
+      ],
+      "unguarded_manual_and_auto_rtc": {
+        "0": [
+          "countdown_s",
+          28
+        ],
+        "535": [
+          "countdown_s",
+          28
+        ],
+        "560": [
+          "countdown_s",
+          28
+        ],
+        "561": [
+          "alarm_min",
+          10
+        ],
+        "567": [
+          "alarm_min",
+          10
+        ],
+        "568": [
+          "alarm_min",
+          30
+        ],
+        "589": [
+          "alarm_min",
+          30
+        ],
+        "590": [
+          "alarm_min",
+          60
+        ],
+        "600": [
+          "alarm_min",
+          60
+        ],
+        "601": [
+          "alarm_min",
+          120
+        ],
+        "610": [
+          "alarm_min",
+          120
+        ],
+        "611": [
+          "alarm_min",
+          300
+        ],
+        "628": [
+          "alarm_min",
+          300
+        ]
+      },
+      "established_rtc_deadline": {
+        "target": "13:34",
+        "after_release_at_13_06": [
+          "alarm_min",
+          28
+        ],
+        "event": "0xce"
+      },
+      "native_pmu_trace": [
+        [
+          "PMUStopAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          426
+        ],
+        [
+          "frequency_guard",
+          450
+        ],
+        [
+          "frequency_guard",
+          450
+        ],
+        [
+          "PMUStopAPP",
+          2
+        ],
+        [
+          "raw_frequency_request",
+          0
+        ],
+        [
+          "switch_ARM",
+          24
+        ],
+        [
+          "frequency_guard",
+          24
+        ],
+        [
+          "SCU_STOP_requested",
+          24
+        ],
+        [
+          "PMUStartAPP",
+          37
+        ],
+        [
+          "raw_frequency_request",
+          24
+        ]
+      ],
+      "active_auto_off_tick": 720000,
+      "blocked_13000_ticks": {
+        "battery_poll": 13,
+        "BackLightSet": 13,
+        "frequency": 13
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+test_confirm_after_crossing (__main__.ListTests.test_confirm_after_crossing) ... ok
+test_directory_crossings (__main__.ListTests.test_directory_crossings) ... ok
+test_large_indices (__main__.ListTests.test_large_indices) ... ok
+test_native_pages_and_volume_guard (__main__.ListTests.test_native_pages_and_volume_guard) ... ok
+test_old_wrap (__main__.ListTests.test_old_wrap) ... ok
+test_only_list_edits_module_constants_and_crc_changed_in_native_code (__main__.ListTests.test_only_list_edits_module_constants_and_crc_changed_in_native_code) ... ok
+test_stock_lists (__main__.ListTests.test_stock_lists) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 8.303s
+
+OK
